@@ -10,7 +10,7 @@ export function Proofs({ compact = false }: { compact?: boolean }) {
         <ul className="mt-6 grid gap-4 md:grid-cols-2">
           {PROOFS.map((p) => (
             <li key={p.url} className="rounded-2xl border border-ink/10 bg-white p-6">
-              <span className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-accent">
+              <span className="flex items-center gap-2 text-sm font-medium text-accent">
                 {p.kind === "Conférence" ? <Mic className="h-4 w-4" /> : <BookOpen className="h-4 w-4" />}
                 {p.kind}
                 {p.dateLabel && ` · ${p.dateLabel}`}
@@ -26,7 +26,7 @@ export function Proofs({ compact = false }: { compact?: boolean }) {
         </ul>
         <div className="mt-6 grid gap-4 md:grid-cols-2">
           <div className="rounded-2xl border border-ink/10 bg-white p-6 md:col-span-2">
-            <h3 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-accent">
+            <h3 className="flex items-center gap-2 text-sm font-medium text-accent">
               <BadgeCheck className="h-4 w-4" /> Certifications
             </h3>
             <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -50,7 +50,7 @@ export function Proofs({ compact = false }: { compact?: boolean }) {
             </ul>
           </div>
           <div className="rounded-2xl border border-ink/10 bg-white p-6 md:col-span-2">
-            <h3 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-accent">
+            <h3 className="flex items-center gap-2 text-sm font-medium text-accent">
               <Wrench className="h-4 w-4" /> Outils au quotidien
             </h3>
             <ul className="mt-3 flex flex-wrap gap-2">

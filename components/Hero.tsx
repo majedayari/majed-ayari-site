@@ -1,156 +1,53 @@
-"use client";
-
-import { useRef } from "react";
-import { createScope, createTimeline, animate, stagger, utils, type Scope } from "animejs";
-import { ArrowRight, Star, Sparkles } from "lucide-react";
+import { getCase } from "@/lib/cases";
 import { SITE } from "@/lib/data";
-import { useIsomorphicLayoutEffect } from "@/lib/anime/useIsomorphicLayoutEffect";
-import { useMagnetic } from "@/lib/anime/useMagnetic";
-import { prefersReducedMotion } from "@/lib/anime/reducedMotion";
 
-// H1 = positionnement : consultant basé en Tunisie, pour les entreprises françaises et canadiennes
-const TITLE_TOKENS: { t: string; grad?: boolean }[] = [
-  { t: "Consultant" },
-  { t: "SEO," },
-  { t: "Google" },
-  { t: "Ads" },
-  { t: "et" },
-  { t: "IA" },
-  { t: "basé" },
-  { t: "en" },
-  { t: "Tunisie,", grad: true },
-  { t: "pour" },
-  { t: "les" },
-  { t: "entreprises" },
-  { t: "françaises", grad: true },
-  { t: "et" },
-  { t: "canadiennes", grad: true },
-];
-
+/** Hero : titre + preuve + CTA à gauche, portrait sur cercle teinté à droite.
+ *  Chiffres = étude de cas C02 (Search Console du client, mois complets), jamais inventés. */
 export function Hero() {
-  const rootRef = useRef<HTMLElement>(null);
-  const scopeRef = useRef<Scope | null>(null);
-  const ctaRef = useMagnetic<HTMLAnchorElement>(0.5);
-
-  useIsomorphicLayoutEffect(() => {
-    const root = rootRef.current;
-    if (!root) return;
-    if (prefersReducedMotion()) return; // contenu visible, aucune animation
-
-    scopeRef.current = createScope({ root }).add(() => {
-      // État initial (avant peinture) pour éviter tout flash
-      utils.set(
-        [".hero-eyebrow", ".hero-word", ".hero-sub", ".hero-cta", ".hero-star"],
-        { opacity: 0 }
-      );
-
-      const tl = createTimeline({
-        defaults: { ease: "outExpo", duration: 850 },
-      });
-
-      tl.add(".hero-eyebrow", { opacity: [0, 1], translateY: [16, 0], duration: 600 })
-        .add(
-          ".hero-word",
-          {
-            opacity: [0, 1],
-            translateY: [44, 0],
-            filter: ["blur(10px)", "blur(0px)"],
-            duration: 950,
-            delay: stagger(58),
-          },
-          "-=350"
-        )
-        .add(".hero-sub", { opacity: [0, 1], translateY: [22, 0] }, "-=500")
-        .add(".hero-cta", { opacity: [0, 1], translateY: [22, 0] }, "-=600")
-        .add(
-          ".hero-star",
-          {
-            opacity: [0, 1],
-            scale: [0, 1],
-            duration: 550,
-            delay: stagger(85),
-            ease: "outBack",
-          },
-          "-=350"
-        );
-
-      // Orbe flottant — boucle organique sur 2 axes
-      animate(".hero-orb", {
-        translateY: [0, -24, 0],
-        translateX: [0, 16, 0],
-        duration: 9000,
-        loop: true,
-        ease: "inOutSine",
-      });
-    });
-
-    return () => {
-      scopeRef.current?.revert();
-    };
-  }, []);
-
+  const cs = getCase("C02")!;
   return (
-    <section
-      ref={rootRef}
-      id="top"
-      className="relative overflow-hidden bg-ink pb-24 pt-36 text-white sm:pb-32 sm:pt-44"
-    >
-      {/* Fond animé */}
-      <div className="absolute inset-0 grid-bg opacity-60" />
-      <div className="pointer-events-none absolute -left-32 top-10 h-96 w-96 rounded-full bg-accent/25 blur-[120px]" />
-      <div className="pointer-events-none absolute -right-32 top-40 h-[28rem] w-[28rem] rounded-full bg-accent-bright/20 blur-[130px]" />
-      <span className="hero-orb pointer-events-none absolute right-[12%] top-[30%] h-3 w-3 rounded-full bg-accent-bright shadow-[0_0_40px_8px_rgba(34,211,238,0.6)]" />
+    <section className="hero" id="top">
+      <div className="container">
+        <div className="hero__base">
+          <p className="hero__place">Hammamet, Tunisie, et Scott, Québec.</p>
+          <h1>Consultant en marketing digital.</h1>
+          <p className="lead">SEO, Google Ads, Meta Ads et référencement IA, mesurés sur vos ventes.</p>
 
-      <div className="container-content relative">
-        <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
-          <span className="hero-eyebrow eyebrow">
-            <Sparkles className="h-3.5 w-3.5" />
-            {SITE.zones}
-          </span>
-
-          <h1 className="mt-6 font-display text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl md:text-5xl">
-            {TITLE_TOKENS.map((tok, i) => (
-              <span
-                key={i}
-                className={`hero-word mr-[0.26em] inline-block ${
-                  tok.grad ? "text-gradient" : ""
-                }`}
-                style={{ willChange: "transform, opacity, filter" }}
-              >
-                {tok.t}
-              </span>
-            ))}
-          </h1>
-
-          <p className="hero-sub mt-6 max-w-2xl text-base leading-relaxed text-white/70 sm:text-lg">
-            Arrêtez de choisir entre visibilité et rentabilité. Depuis Hammamet, à
-            une heure de Paris au plus, je pilote votre SEO, vos campagnes Google
-            Ads et votre visibilité dans les IA, sur vos comptes et en français.
-          </p>
-
-          <div className="hero-cta mt-9 flex flex-col items-center gap-4 sm:flex-row">
-            <a ref={ctaRef} href="#contact" className="btn-primary">
-              Parlez-moi de votre projet
-              <ArrowRight className="h-4 w-4" />
-            </a>
-            <a href="#etudes-de-cas" className="btn-ghost">
-              Voir les résultats
-            </a>
-          </div>
-
-          <div className="mt-10 flex items-center gap-3 text-sm text-white/60">
-            <div className="flex">
-              {Array.from({ length: 5 }).map((_, i) => (
-                <Star
-                  key={i}
-                  className="hero-star h-4 w-4 fill-accent-bright text-accent-bright"
-                />
-              ))}
+          <figure className="hero__proof sheet" aria-labelledby="hero-cas">
+            <div className="sheet__head">
+              <h2 id="hero-cas" className="sheet__title" style={{ fontSize: "var(--text-lg)", maxWidth: "none" }}>Un client, un an de SEO</h2>
+              <span className="sheet__period">sept. 2025 à sept. 2026</span>
             </div>
-            <span>
-              <span className="font-semibold text-white">Approche data-driven</span> ·
-              clients au QC, en France & en Tunisie
-            </span>
+            <table className="tbl">
+              <thead>
+                <tr>
+                  <th scope="col">Search Console</th>
+                  <th scope="col" className="num">2025</th>
+                  <th scope="col" className="num">2026</th>
+                  <th scope="col" className="num">Écart</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Clics Google</td><td className="num">2 417</td><td className="num">3 941</td><td className="num">+63 %</td></tr>
+                <tr><td>Impressions</td><td className="num">88 143</td><td className="num">164 965</td><td className="num">+87 %</td></tr>
+                <tr className="is-point"><td>Position moyenne</td><td className="num">14,0</td><td className="num">8,1</td><td className="num">−5,9</td></tr>
+              </tbody>
+            </table>
+            <figcaption>
+              {cs.client.split(" · ")[1]}, mois complets. <a href="/etudes-de-cas/seo-habilitation-electrique/">Lire l’étude de cas</a>.
+            </figcaption>
+          </figure>
+
+          <div className="actions">
+            <a href="/contact/" className="btn btn--primary">Réserver un diagnostic</a>
+            <a href="/etudes-de-cas/" className="btn">Voir les études de cas</a>
+          </div>
+        </div>
+
+        <div className="hero__visual">
+          <div className="portrait" data-slot="portrait" data-alt="Portrait de Majed Ayari">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={SITE.photo} alt="Portrait de Majed Ayari" width={400} height={500} />
           </div>
         </div>
       </div>

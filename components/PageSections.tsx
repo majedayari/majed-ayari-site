@@ -44,7 +44,7 @@ function BlockView({ b }: { b: Block }) {
       return (
         <div className="mt-5 overflow-x-auto rounded-2xl border border-ink/10">
           <table className="w-full min-w-[32rem] text-left text-sm">
-            <thead className="bg-cream text-xs uppercase tracking-[0.12em] text-ink/70">
+            <thead className="bg-cream text-sm text-ink/70">
               <tr>{b.head.map((h, i) => <th key={i} scope="col" className="px-4 py-3 font-semibold">{h}</th>)}</tr>
             </thead>
             <tbody>

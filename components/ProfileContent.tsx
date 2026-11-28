@@ -38,18 +38,18 @@ export function ProfileContent() {
           <h2 id="parcours" className="font-display text-2xl font-bold">Parcours vérifiable</h2>
           <ol className="mt-4 space-y-4 border-l-2 border-accent/30 pl-5">
             <li>
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">11 janvier 2019</p>
+              <p className="text-sm font-medium text-accent">11 janvier 2019</p>
               <p className="mt-1 text-sm leading-relaxed text-ink">Intervenant au SEO CAMP Day de Lille (compte rendu d'Axecibles).</p>
             </li>
             <li>
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">Livre blanc</p>
+              <p className="text-sm font-medium text-accent">Livre blanc</p>
               <p className="mt-1 text-sm leading-relaxed text-ink">Co-auteur de « Les secrets du netlinking révélés par 9 experts SEO » (Rocketlinks).</p>
             </li>
             {CASES.map((c) => {
               const page = PAGES.find((p) => p.id === c.id);
               return (
                 <li key={c.id}>
-                  <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">{c.period}</p>
+                  <p className="text-sm font-medium text-accent">{c.period}</p>
                   <p className="mt-1 text-sm leading-relaxed text-ink">
                     {c.service} pour {c.client}.{" "}
                     <a href={page?.url ?? "/etudes-de-cas/"} className="font-medium text-accent hover:underline">Lire l'étude de cas</a>

@@ -1,4 +1,3 @@
-import { ArrowRight, ChevronRight } from "lucide-react";
 import { backlinksOf, breadcrumbsOf, childrenOf, contextualLinks, isPublished, PERSONAS, type SitePage } from "@/lib/structure";
 import { assertNoPlaceholders, getContent } from "@/lib/pageContent";
 import { PageSections } from "@/components/PageSections";
@@ -31,29 +30,26 @@ export function PageTemplate({ page }: { page: SitePage }) {
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd(page)) }} />
 
-      <section className="bg-ink pb-16 pt-32 text-white sm:pb-20 sm:pt-40">
-        <div className="container-content">
+      <section className="pagehead">
+        <div className="container">
           <nav aria-label="Fil d'Ariane">
-            <ol className="flex flex-wrap items-center gap-1.5 text-xs text-white/50">
+            <ol className="crumbs">
               {crumbs.map((c, i) => (
-                <li key={c.url} className="flex items-center gap-1.5">
-                  {i > 0 && <ChevronRight className="h-3 w-3" />}
+                <li key={c.url}>
                   {i < crumbs.length - 1 ? (
-                    <a href={c.url} className="transition-colors hover:text-white">{c.label}</a>
+                    <a href={c.url}>{c.label}</a>
                   ) : (
-                    <span aria-current="page" className="text-white/80">{c.label}</span>
+                    <span aria-current="page">{c.label}</span>
                   )}
                 </li>
               ))}
             </ol>
           </nav>
-          <p className="mt-8 text-xs font-semibold uppercase tracking-[0.18em] text-accent-bright">{page.label}</p>
-          <h1 className="mt-4 max-w-4xl font-display text-3xl font-bold leading-[1.1] tracking-tight sm:text-5xl">{page.h1}</h1>
+          <h1>{page.h1}</h1>
           {!isContact && page.cluster !== "Légal" && (
-            <a href="/contact/" className="btn-primary mt-9">
-              Réserver un diagnostic
-              <ArrowRight className="h-4 w-4" />
-            </a>
+            <div className="actions">
+              <a href="/contact/" className="btn btn--primary">Réserver un diagnostic</a>
+            </div>
           )}
         </div>
       </section>
@@ -61,7 +57,7 @@ export function PageTemplate({ page }: { page: SitePage }) {
       {isContact ? (
         <QuoteForm />
       ) : (
-        <section className="container-content py-16">
+        <section className="container-content pagebody">
           {cs && <CaseStudyContent cs={cs} />}
           {page.id === "H02" && <ProfileContent />}
           {showContent && <PageSections content={content} />}

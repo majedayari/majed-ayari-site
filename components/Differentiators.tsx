@@ -13,7 +13,7 @@ export function Differentiators({ compact = false }: { compact?: boolean }) {
             <li key={u.id} className="flex flex-col rounded-2xl border border-ink/10 bg-white p-6">
               <p className="font-display text-lg font-semibold">{u.title}</p>
               <p className="mt-3 text-sm leading-relaxed text-muted">{u.text}</p>
-              <p className="mt-4 text-xs font-semibold uppercase tracking-[0.12em] text-accent">{u.proof}</p>
+              <p className="mt-4 text-sm font-medium text-accent">{u.proof}</p>
               {u.href && (
                 <a href={u.href} className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline">
                   Voir la preuve <ArrowUpRight className="h-4 w-4" />

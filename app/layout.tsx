@@ -1,25 +1,27 @@
 import type { Metadata } from "next";
-import { Inter, Sora } from "next/font/google";
+import { Poppins, Roboto } from "next/font/google";
 import "./globals.css";
 import { SITE } from "@/lib/data";
 import { siteJsonLd } from "@/lib/jsonld";
 
-const inter = Inter({
+const poppins = Poppins({
   subsets: ["latin"],
-  variable: "--font-inter",
+  weight: ["500", "600", "700"],
+  variable: "--font-poppins",
   display: "swap",
 });
 
-const sora = Sora({
+const roboto = Roboto({
   subsets: ["latin"],
-  variable: "--font-sora",
+  weight: ["400", "500", "700"],
+  variable: "--font-roboto",
   display: "swap",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: `${SITE.name} · Consultant SEO et Google Ads basé en Tunisie`,
+    default: `${SITE.name} · Consultant marketing digital, SEO et Google Ads`,
     template: `%s · ${SITE.name}`,
   },
   description:
@@ -41,13 +43,13 @@ export const metadata: Metadata = {
     locale: "fr_FR",
     url: SITE.url,
     siteName: SITE.name,
-    title: `${SITE.name} · Consultant SEO et Google Ads basé en Tunisie`,
+    title: `${SITE.name} · Consultant marketing digital, SEO et Google Ads`,
     description:
       "Consultant SEO, Google Ads et IA basé en Tunisie, pour les entreprises françaises et canadiennes.",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE.name} · Consultant SEO et Google Ads basé en Tunisie`,
+    title: `${SITE.name} · Consultant marketing digital, SEO et Google Ads`,
     description:
       "Consultant SEO, Google Ads et IA basé en Tunisie, pour les entreprises françaises et canadiennes.",
   },
@@ -60,8 +62,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="fr" className={`${inter.variable} ${sora.variable}`}>
-      <body className="font-sans antialiased">
+    <html lang="fr" className={`${poppins.variable} ${roboto.variable}`}>
+      <body>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd) }}
