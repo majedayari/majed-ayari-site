@@ -1,0 +1,108 @@
+/* Style cloné depuis monsieur-est-freelance.com (design v2 : sombre, néo-brutaliste, vert citron).
+   Valeurs lues dans les feuilles inline du site (.mfv). Tout est scopé sous .mfv pour ne pas
+   toucher au reste du site. Polices : Lexend (titres) + Inter (texte), chargées dans page.tsx. */
+.mfv{--g:#D2F65A;--k:#191919;--w:#efefef;--m:#b4b4b4;--line:#3a3a3a;--card:#232323;
+  --f-head:var(--font-lexend),Lexend,system-ui,sans-serif;--f-body:var(--font-inter),Inter,system-ui,sans-serif;
+  font-family:var(--f-body);background:var(--k);color:var(--w);-webkit-font-smoothing:antialiased;overflow:clip;line-height:1.5}
+.mfv *,.mfv *::before,.mfv *::after{box-sizing:border-box}
+.mfv a{color:inherit;text-decoration:none}
+.mfv h1,.mfv h2,.mfv h3,.mfv h4{font-family:var(--f-head);margin:0}
+.mfv p{margin:0}
+.mfv .wrap{max-width:1320px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+
+/* Boutons : ombre dure + légère rotation */
+.mfv .btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--f-head);font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:.08em;padding:16px 26px;border:2px solid #000;border-radius:6px;box-shadow:5px 5px 0 var(--g);transform:rotate(-1.5deg);transition:transform .12s,box-shadow .12s}
+.mfv .btn:hover{transform:rotate(0) translate(2px,2px);box-shadow:3px 3px 0 var(--g)}
+.mfv .btn.g{background:var(--g);color:#000;border-color:var(--g);box-shadow:5px 5px 0 #fff}
+.mfv .btn.g:hover{box-shadow:3px 3px 0 #fff}
+.mfv .btn.w{background:#fff;color:#000;border-color:#fff;transform:rotate(1deg)}
+.mfv .btn.w:hover{transform:rotate(0) translate(2px,2px)}
+.mfv .btn:focus-visible,.mfv a:focus-visible{outline:2px solid var(--g);outline-offset:3px}
+
+/* Navigation */
+.mfv .top{position:sticky;top:0;z-index:20;background:rgba(25,25,25,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.mfv .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:68px}
+.mfv .top .logo{font-family:var(--f-head);font-weight:900;font-size:20px;letter-spacing:-.02em}
+.mfv .top .logo i{color:var(--g);font-style:normal}
+.mfv .top nav{display:flex;gap:28px;font-size:15px;color:var(--m)}
+.mfv .top nav a:hover{color:var(--g)}
+@media (max-width:860px){.mfv .top nav{display:none}}
+
+/* Hero centré */
+.mfv .hero-c{text-align:center;padding:clamp(40px,6vw,80px) 0 clamp(64px,8vw,110px)}
+.mfv .badge-top{display:inline-flex;align-items:center;gap:10px;border:1.5px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 18px;font-family:var(--f-head);font-weight:600;font-size:15px}
+.mfv .badge-top::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--g)}
+.mfv .hero-c h1{font-weight:900;font-size:clamp(44px,7.2vw,112px);letter-spacing:-.045em;line-height:.92;text-transform:uppercase;margin:28px auto 0;max-width:1100px}
+.mfv .hero-c h1 em{font-style:normal;color:var(--g)}
+.mfv .hero-c .lead{margin:28px auto 0;max-width:640px;font-size:clamp(17px,1.5vw,20px);color:var(--m)}
+.mfv .ctas{display:flex;flex-wrap:wrap;gap:22px;justify-content:center;margin-top:40px}
+
+/* Blocs */
+.mfv .blk{padding:clamp(56px,8vw,112px) 0;border-top:1px solid var(--line)}
+.mfv .kick{font-family:var(--f-head);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--g);margin-bottom:16px}
+.mfv .blk h2{font-weight:900;font-size:clamp(34px,5vw,72px);letter-spacing:-.04em;line-height:.98;text-transform:uppercase;max-width:960px}
+.mfv .blk .sub{margin-top:20px;max-width:620px;color:var(--m);font-size:18px}
+
+/* Bandeau chiffres */
+.mfv .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:48px}
+.mfv .stats b{display:block;font-family:var(--f-head);font-weight:900;font-size:clamp(40px,5vw,72px);color:var(--g);line-height:1}
+.mfv .stats span{display:block;margin-top:8px;color:var(--m);font-size:15px}
+@media (max-width:860px){.mfv .stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Cartes (fond clair sur section claire) */
+.mfv .w-sec{background:var(--g);color:#000;border-top:0}
+.mfv .w-sec .kick{color:#000}
+.mfv .w-sec .sub{color:rgba(0,0,0,.7)}
+.mfv .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:48px}
+@media (max-width:1000px){.mfv .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.mfv .grid{grid-template-columns:1fr}}
+.mfv .card{background:#000;color:#fff;border-radius:22px;padding:28px 24px;display:flex;flex-direction:column;gap:14px;min-height:400px;transition:transform .15s}
+.mfv .card:hover{transform:translateY(-4px)}
+.mfv .card .n{font-family:var(--f-head);font-weight:900;font-size:56px;color:var(--g);line-height:1}
+.mfv .card h3{font-weight:800;font-size:28px;line-height:1.05}
+.mfv .card p{font-size:16px;color:rgba(255,255,255,.66)}
+.mfv .card .go{margin-top:auto;font-family:var(--f-head);font-weight:600;color:var(--g);font-size:15px}
+.mfv .card .badge{align-self:flex-start;background:var(--g);color:#000;border-radius:999px;padding:5px 12px;font-family:var(--f-head);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+@media (max-width:640px){.mfv .card{min-height:0}}
+
+/* Citation plein cadre */
+.mfv .hq{background:#000;padding:clamp(56px,8vw,112px) 0}
+.mfv .hq blockquote{margin:0;padding:0;border:0;max-width:1000px}
+.mfv .hq blockquote p{font-family:var(--f-head);font-weight:800;font-size:clamp(30px,3.9vw,60px);line-height:1.08;letter-spacing:-.03em;color:#fff}
+.mfv .hq .hq-sig{margin-top:30px;font-size:17px;color:rgba(255,255,255,.7)}
+.mfv .hq .hq-sig b{color:var(--g);font-weight:600}
+
+/* Tarifs */
+.mfv .price-box{background:#000;color:#fff;border-radius:22px;padding:30px 32px;display:flex;flex-direction:column;gap:16px}
+.mfv .price-box.hl{outline:2px solid var(--g)}
+.mfv .price-box .big{font-family:var(--f-head);font-weight:900;color:var(--g);font-size:clamp(44px,4.4vw,68px);line-height:1}
+.mfv .price-box .big small{display:block;margin-top:8px;color:#fff;font-family:var(--f-body);font-weight:600;font-size:16px}
+.mfv .price-box ul{list-style:none;margin:0;padding:16px 0 0;border-top:1px solid rgba(255,255,255,.18);display:grid;gap:8px;font-size:15px;color:rgba(255,255,255,.78)}
+.mfv .price-box li::before{content:"→ ";color:var(--g)}
+
+/* FAQ */
+.mfv .faqs details{border-top:1px solid var(--line);padding:22px 0}
+.mfv .faqs details:last-of-type{border-bottom:1px solid var(--line)}
+.mfv .faqs summary{cursor:pointer;list-style:none;font-family:var(--f-head);font-weight:800;font-size:clamp(18px,2vw,26px);display:flex;justify-content:space-between;gap:20px}
+.mfv .faqs summary::-webkit-details-marker{display:none}
+.mfv .faqs summary::after{content:"+";color:var(--g);font-size:30px;line-height:1}
+.mfv .faqs details[open] summary::after{content:"−"}
+.mfv .faqs details p{margin-top:14px;color:var(--m);max-width:760px}
+
+/* CTA final */
+.mfv .cta{background:var(--g);color:#000;text-align:center;border-top:0}
+.mfv .cta h2{font-size:clamp(44px,6vw,84px);line-height:.95;margin:0 auto}
+.mfv .cta p{margin:22px auto 0;max-width:620px;color:rgba(0,0,0,.72);font-size:18px}
+.mfv .cta .btn{border-color:#000;background:#000;color:#fff;box-shadow:5px 5px 0 #fff}
+
+/* Pied de page */
+.mfv .ft{padding:clamp(56px,7vw,96px) 0 32px;border-top:1px solid var(--line)}
+.mfv .ft-big{font-family:var(--f-head);font-weight:900;font-size:clamp(40px,7.2vw,112px);letter-spacing:-.045em;line-height:.9;text-transform:uppercase}
+.mfv .ft-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:clamp(40px,5vw,64px);padding-top:32px;border-top:1px solid rgba(255,255,255,.18)}
+.mfv .ft-grid h4{font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--g);margin-bottom:14px}
+.mfv .ft-grid a,.mfv .ft-grid p{display:block;font-size:15px;color:var(--m);padding:5px 0}
+.mfv .ft-grid a:hover{color:var(--g)}
+.mfv .ft-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:40px;font-size:14px;color:var(--m)}
+@media (max-width:640px){.mfv .ft-grid{grid-template-columns:1fr}}
+
+@media (prefers-reduced-motion:reduce){.mfv .btn,.mfv .card{transition:none}.mfv .btn,.mfv .btn.w{transform:none}}

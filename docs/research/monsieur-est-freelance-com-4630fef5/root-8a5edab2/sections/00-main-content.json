@@ -1,0 +1,180 @@
+{
+ "idx": 0,
+ "tag": "div",
+ "id": "main-content",
+ "box": [
+  1440,
+  21292
+ ],
+ "styles": {
+  "fontSize": "16px",
+  "fontWeight": "500",
+  "fontFamily": "Inter, sans-serif",
+  "lineHeight": "27.2px",
+  "color": "rgb(38, 52, 75)",
+  "textAlign": "start",
+  "width": "1440px",
+  "height": "21292.4px",
+  "display": "block",
+  "flexDirection": "row",
+  "border": "0px none rgb(38, 52, 75)",
+  "transition": "all",
+  "objectFit": "fill"
+ },
+ "children": [
+  {
+   "tag": "article",
+   "id": "post-11291",
+   "cls": "post-11291 page type-page status-publish has-post-thumbnail hentry",
+   "box": [
+    1440,
+    21292
+   ],
+   "styles": {
+    "fontSize": "16px",
+    "fontWeight": "500",
+    "fontFamily": "Inter, sans-serif",
+    "lineHeight": "27.2px",
+    "color": "rgb(38, 52, 75)",
+    "textAlign": "start",
+    "width": "1440px",
+    "height": "21292.4px",
+    "display": "block",
+    "flexDirection": "row",
+    "border": "0px none rgb(38, 52, 75)",
+    "transition": "all",
+    "objectFit": "fill"
+   },
+   "children": [
+    {
+     "tag": "div",
+     "cls": "entry-content",
+     "box": [
+      1440,
+      21292
+     ],
+     "styles": {
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "fontFamily": "Inter, sans-serif",
+      "lineHeight": "27.2px",
+      "color": "rgb(38, 52, 75)",
+      "textAlign": "start",
+      "width": "1440px",
+      "height": "21292.4px",
+      "display": "block",
+      "flexDirection": "row",
+      "border": "0px none rgb(38, 52, 75)",
+      "transition": "all",
+      "objectFit": "fill"
+     },
+     "children": [
+      {
+       "tag": "div",
+       "cls": "et-l et-l--post",
+       "box": [
+        1440,
+        21292
+       ],
+       "styles": {
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "fontFamily": "Inter, sans-serif",
+        "lineHeight": "27.2px",
+        "color": "rgb(38, 52, 75)",
+        "textAlign": "start",
+        "width": "1440px",
+        "height": "21292.4px",
+        "display": "block",
+        "flexDirection": "row",
+        "border": "0px none rgb(38, 52, 75)",
+        "transition": "all",
+        "objectFit": "fill"
+       },
+       "children": [
+        {
+         "tag": "div",
+         "cls": "et_builder_inner_content et_pb_gutters3",
+         "box": [
+          1440,
+          21292
+         ],
+         "styles": {
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "fontFamily": "Inter, sans-serif",
+          "lineHeight": "27.2px",
+          "color": "rgb(38, 52, 75)",
+          "textAlign": "start",
+          "width": "1440px",
+          "height": "21292.4px",
+          "display": "block",
+          "flexDirection": "row",
+          "border": "0px none rgb(38, 52, 75)",
+          "position": "relative",
+          "zIndex": "1",
+          "transition": "all",
+          "objectFit": "fill"
+         },
+         "children": [
+          {
+           "tag": "div",
+           "cls": "et_pb_section et_pb_section_0 et_section_regular",
+           "box": [
+            1440,
+            21292
+           ],
+           "styles": {
+            "fontSize": "16px",
+            "fontWeight": "500",
+            "fontFamily": "Inter, sans-serif",
+            "lineHeight": "27.2px",
+            "color": "rgb(38, 52, 75)",
+            "textAlign": "start",
+            "width": "1440px",
+            "height": "21292.4px",
+            "display": "block",
+            "flexDirection": "row",
+            "border": "0px none rgb(38, 52, 75)",
+            "position": "relative",
+            "transition": "all",
+            "objectFit": "fill"
+           },
+           "children": [
+            {
+             "tag": "div",
+             "cls": "et_pb_row et_pb_row_0",
+             "box": [
+              1440,
+              21292
+             ],
+             "styles": {
+              "fontSize": "16px",
+              "fontWeight": "500",
+              "fontFamily": "Inter, sans-serif",
+              "lineHeight": "27.2px",
+              "color": "rgb(38, 52, 75)",
+              "textAlign": "start",
+              "width": "1440px",
+              "height": "21292.4px",
+              "display": "block",
+              "flexDirection": "row",
+              "border": "0px none rgb(38, 52, 75)",
+              "position": "relative",
+              "transition": "all",
+              "objectFit": "fill"
+             },
+             "children": []
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "manifest": [
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/edusign-logo-cas-client.png",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/edusign-logo-cas-client.png"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/in-extenso-logo-cas-client.png",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/in-extenso-logo-cas-client.png"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/logo-monsieur-est-freelance.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/logo-monsieur-est-freelance.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/alexandre-montenon-800.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/alexandre-montenon-800.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/geoptis-logo-cas-client.png",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/geoptis-logo-cas-client.png"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/syndicalur-logo-cas-client.png",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/syndicalur-logo-cas-client.png"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/fair-logo-cas-client.png",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/fair-logo-cas-client.png"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/nature-et-vitalite-logo-cas-client.png",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/nature-et-vitalite-logo-cas-client.png"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/simplyfeu-logo-cas-client.png",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/simplyfeu-logo-cas-client.png"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/meccano-logo-cas-client.png",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/meccano-logo-cas-client.png"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/oria-nature-logo-cas-client.png",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/oria-nature-logo-cas-client.png"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/loutsa-logo-cas-client.png",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/loutsa-logo-cas-client.png"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/badge-vu-dans-jdn.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/badge-vu-dans-jdn.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/badge-formation-claude-101.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/badge-formation-claude-101.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/badge-entreprise-verifiee-la-fabrique-du-net.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/badge-entreprise-verifiee-la-fabrique-du-net.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/chronique-jdn-faux-avis-google-alexandre-montenon-hd.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/chronique-jdn-faux-avis-google-alexandre-montenon-hd.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/illustration-stop-main.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/illustration-stop-main.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/illustration-constat-loupe-ecran.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/illustration-constat-loupe-ecran.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/badge-certification-hubspot-academy.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/badge-certification-hubspot-academy.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/consultant-seo-loupe-ordinateur.jpg",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/consultant-seo-loupe-ordinateur.jpg"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/communication-megaphone.jpg",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/communication-megaphone.jpg"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/consultant-geo-bulles-dialogue-ia.jpg",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/consultant-geo-bulles-dialogue-ia.jpg"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/strategie-marketing-post-it.jpg",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/strategie-marketing-post-it.jpg"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/publicite-digitale-reseaux-sociaux.jpg",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/publicite-digitale-reseaux-sociaux.jpg"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/illustration-ia-marketing-digital.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/illustration-ia-marketing-digital.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/creation-site-internet-ordinateur.jpg",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/creation-site-internet-ordinateur.jpg"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/cmo-temps-partage-reunion.jpg",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/cmo-temps-partage-reunion.jpg"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/transformation-digitale-equipe.jpg",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/transformation-digitale-equipe.jpg"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/seo-newtonoffices.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/seo-newtonoffices.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/seo-geoptis.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/seo-geoptis.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/tarifs-calculatrice.jpg",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/tarifs-calculatrice.jpg"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/toits-vieux-lyon-cathedrale-saint-jean.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/toits-vieux-lyon-cathedrale-saint-jean.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/geo-google-freelance-geo-lyon.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/geo-google-freelance-geo-lyon.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/seo-opengroupe.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/seo-opengroupe.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/geo-chatgpt-gps-chien.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/geo-chatgpt-gps-chien.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/geo-chatgpt-consultant-lyon.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/geo-chatgpt-consultant-lyon.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/illustration-faq-bulles-dialogue.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/illustration-faq-bulles-dialogue.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/illustration-vrai-faux-point-interrogation.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/illustration-vrai-faux-point-interrogation.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/illustration-contact-avion-papier.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/illustration-contact-avion-papier.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/illustration-guide-carnet-crayon.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/illustration-guide-carnet-crayon.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/boite-cookies-monsieur-est-freelance.png",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/boite-cookies-monsieur-est-freelance.png"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/illustration-appel-telephone-cadran.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/illustration-appel-telephone-cadran.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/alexandre-montenon-visage-nb-120.webp",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/root-8a5edab2/images/alexandre-montenon-visage-nb-120.webp"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/mef-lexend-latin.woff2",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/shared/fonts/mef-lexend-latin.woff2"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/ibm-plex-mono-normal-600-latin.woff2",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/shared/fonts/ibm-plex-mono-normal-600-latin.woff2"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/mef-inter-latin.woff2",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/shared/fonts/mef-inter-latin.woff2"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/lexend-normal-var-latin.woff2",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/shared/fonts/lexend-normal-var-latin.woff2"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/inter-normal-var-latin.woff2",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/shared/fonts/inter-normal-var-latin.woff2"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/cropped-photo-profil-alexandre-montenon-32x32.jpg",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/shared/favicons/cropped-photo-profil-alexandre-montenon-32x32.jpg"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/cropped-photo-profil-alexandre-montenon-192x192.jpg",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/shared/favicons/cropped-photo-profil-alexandre-montenon-192x192.jpg"
+  },
+  {
+   "u": "https://fonts.gstatic.com/s/pacifico/v23/FwZY7-Qmy14u9lezJ-6H6Mk.woff2",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/shared/fonts/FwZY7-Qmy14u9lezJ-6H6Mk.woff2"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/ibm-plex-mono-normal-500-latin.woff2",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/shared/fonts/ibm-plex-mono-normal-500-latin.woff2"
+  },
+  {
+   "u": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/cropped-photo-profil-alexandre-montenon-180x180.jpg",
+   "out": "public/sites/monsieur-est-freelance-com-4630fef5/shared/favicons/cropped-photo-profil-alexandre-montenon-180x180.jpg"
+  }
+ ],
+ "fail": []
+}

@@ -1,0 +1,16 @@
+import fs from 'fs'; import path from 'path';
+const S='monsieur-est-freelance-com-4630fef5', P='root-8a5edab2';
+const R=`docs/research/${S}/${P}`;
+const assets=JSON.parse(fs.readFileSync(`${R}/assets.json`,'utf8')).filter(Boolean);
+const head=JSON.parse(fs.readFileSync(`${R}/head.json`,'utf8'));
+const jobs=[];
+for(const u of assets) jobs.push({u,dir:`public/sites/${S}/${P}/images`});
+for(const u of head.fontFiles) jobs.push({u,dir:`public/sites/${S}/shared/fonts`});
+for(const u of ['32x32','192x192','180x180']) jobs.push({u:`https://monsieur-est-freelance.com/wp-content/uploads/2026/09/cropped-photo-profil-alexandre-montenon-${u}.jpg`,dir:`public/sites/${S}/shared/favicons`});
+const seen=new Set(),manifest=[],fail=[];
+const run=async(j)=>{const f=path.basename(new URL(j.u).pathname);const out=path.join(j.dir,f);
+  if(seen.has(out)){fail.push({u:j.u,err:'duplicate filename '+f});return} seen.add(out);
+  try{const r=await fetch(j.u);if(!r.ok)throw new Error(r.status);fs.mkdirSync(j.dir,{recursive:true});fs.writeFileSync(out,Buffer.from(await r.arrayBuffer()));manifest.push({u:j.u,out})}catch(e){fail.push({u:j.u,err:String(e)})}};
+for(let i=0;i<jobs.length;i+=4) await Promise.all(jobs.slice(i,i+4).map(run));
+fs.writeFileSync(`${R}/assets-manifest.json`,JSON.stringify({manifest,fail},null,1));
+console.log('ok',manifest.length,'fail',fail.length,fail);

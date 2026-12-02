@@ -1,0 +1,548 @@
+{
+  "title": "Consultant marketing digital freelance à Lyon | Alexandre Montenon",
+  "h": 21332,
+  "fonts": [
+    "\"Times New Roman\"",
+    "Inter, sans-serif",
+    "Inter, system-ui, sans-serif",
+    "\"IBM Plex Mono\", Menlo, monospace",
+    "Lexend, sans-serif",
+    "Lexend, system-ui, sans-serif",
+    "Pacifico, cursive",
+    "\"IBM Plex Mono\", monospace",
+    "Roboto, Arial, sans-serif"
+  ],
+  "fontLinks": [
+    "https://monsieur-est-freelance.com/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css?ver=1795824894",
+    "https://monsieur-est-freelance.com/wp-content/uploads/complianz/css/banner-1-optin.css?ver=1795824913",
+    "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/mef-lexend-latin.woff2",
+    "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/mef-inter-latin.woff2"
+  ],
+  "lenis": false,
+  "libs": {
+    "gsap": false,
+    "swiper": false,
+    "elementor": false,
+    "jq": true
+  },
+  "imgs": [
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/alexandre-montenon-800.webp",
+      "alt": "",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/logo-monsieur-est-freelance.webp",
+      "alt": "Monsieur est freelance",
+      "w": 404,
+      "h": 180
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/alexandre-montenon-800.webp",
+      "alt": "Alexandre Montenon, consultant marketing digital à Lyon",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/edusign-logo-cas-client.png",
+      "alt": "Edusign",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/in-extenso-logo-cas-client.png",
+      "alt": "In Extenso",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/syndicalur-logo-cas-client.png",
+      "alt": "Syndicalur",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/geoptis-logo-cas-client.png",
+      "alt": "Geoptis",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/fair-logo-cas-client.png",
+      "alt": "Fair",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/nature-et-vitalite-logo-cas-client.png",
+      "alt": "Nature & Vitalité",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/oria-nature-logo-cas-client.png",
+      "alt": "Oria Nature",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/loutsa-logo-cas-client.png",
+      "alt": "Loutsa",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/simplyfeu-logo-cas-client.png",
+      "alt": "SimplyFeu",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/meccano-logo-cas-client.png",
+      "alt": "Meccano",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/edusign-logo-cas-client.png",
+      "alt": "",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/in-extenso-logo-cas-client.png",
+      "alt": "",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/syndicalur-logo-cas-client.png",
+      "alt": "",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/geoptis-logo-cas-client.png",
+      "alt": "",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/fair-logo-cas-client.png",
+      "alt": "",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/nature-et-vitalite-logo-cas-client.png",
+      "alt": "",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/oria-nature-logo-cas-client.png",
+      "alt": "",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/loutsa-logo-cas-client.png",
+      "alt": "",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/simplyfeu-logo-cas-client.png",
+      "alt": "",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/meccano-logo-cas-client.png",
+      "alt": "",
+      "w": 300,
+      "h": 300
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/chronique-jdn-faux-avis-google-alexandre-montenon-hd.webp",
+      "alt": "Chronique d'Alexandre Montenon dans le Journal du Net : le commerçant qui achète des faux avis est d'abord une victime de Google",
+      "w": 1042,
+      "h": 651
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/badge-vu-dans-jdn.webp",
+      "alt": "Vu dans le JDN (Journal du Net)",
+      "w": 600,
+      "h": 140
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/badge-entreprise-verifiee-la-fabrique-du-net.webp",
+      "alt": "Entreprise vérifiée par La Fabrique du Net",
+      "w": 600,
+      "h": 140
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/badge-formation-claude-101.webp",
+      "alt": "Formation validée Claude 101",
+      "w": 600,
+      "h": 140
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/badge-certification-hubspot-academy.webp",
+      "alt": "Certifié en marketing digital HubSpot Academy",
+      "w": 600,
+      "h": 140
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/illustration-constat-loupe-ecran.webp",
+      "alt": "",
+      "w": 220,
+      "h": 195
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/alexandre-montenon-800.webp",
+      "alt": "Alexandre Montenon",
+      "w": 800,
+      "h": 800
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/illustration-stop-main.webp",
+      "alt": "",
+      "w": 171,
+      "h": 220
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/consultant-seo-loupe-ordinateur.jpg",
+      "alt": "Loupe posée près d’un ordinateur portable",
+      "w": 900,
+      "h": 900
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/consultant-geo-bulles-dialogue-ia.jpg",
+      "alt": "Bulles de dialogue sur un écran, conversation avec une IA",
+      "w": 900,
+      "h": 900
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/publicite-digitale-reseaux-sociaux.jpg",
+      "alt": "Icônes de réseaux sociaux sur un smartphone",
+      "w": 900,
+      "h": 900
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/communication-megaphone.jpg",
+      "alt": "Mégaphone orange sur un mur orange",
+      "w": 900,
+      "h": 900
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/strategie-marketing-post-it.jpg",
+      "alt": "Post-it jaunes sur un mur blanc",
+      "w": 900,
+      "h": 900
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/illustration-ia-marketing-digital.webp",
+      "alt": "Illustration de l’IA en marketing digital",
+      "w": 1200,
+      "h": 800
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/creation-site-internet-ordinateur.jpg",
+      "alt": "Ordinateur de bureau allumé dans un espace de travail",
+      "w": 900,
+      "h": 900
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/cmo-temps-partage-reunion.jpg",
+      "alt": "Réunion d’équipe autour d’une table",
+      "w": 900,
+      "h": 900
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/transformation-digitale-equipe.jpg",
+      "alt": "Équipe travaillant sur des ordinateurs portables",
+      "w": 900,
+      "h": 900
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/tarifs-calculatrice.jpg",
+      "alt": "Calculatrice et stylo sur un bureau",
+      "w": 900,
+      "h": 900
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/toits-vieux-lyon-cathedrale-saint-jean.webp",
+      "alt": "Les toits du Vieux Lyon et la cathédrale Saint-Jean sous un ciel bleu",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/seo-newtonoffices.webp",
+      "alt": "newtonoffices.com : +9 073 visites estimées par mois en 2 ans",
+      "w": 1600,
+      "h": 856
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/seo-geoptis.webp",
+      "alt": "geoptis.com : de 0 à 3 088 visites estimées par mois",
+      "w": 1600,
+      "h": 856
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/seo-opengroupe.webp",
+      "alt": "opengroupe.fr : de 0 à 2 915 visites estimées par mois",
+      "w": 1600,
+      "h": 856
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/geo-chatgpt-consultant-lyon.webp",
+      "alt": "ChatGPT cite Alexandre Montenon en tête sur consultant GEO à Lyon, test du 13 octobre 2026",
+      "w": 1600,
+      "h": 828
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/geo-chatgpt-gps-chien.webp",
+      "alt": "ChatGPT compare Kippy EVO à Tractive et Weenect sur meilleur GPS pour chien",
+      "w": 1600,
+      "h": 744
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/10/geo-google-freelance-geo-lyon.webp",
+      "alt": "Google : mon site dans l’aperçu IA et en premier résultat sur freelance GEO lyon",
+      "w": 1600,
+      "h": 874
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/illustration-vrai-faux-point-interrogation.webp",
+      "alt": "",
+      "w": 168,
+      "h": 220
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/illustration-guide-carnet-crayon.webp",
+      "alt": "",
+      "w": 220,
+      "h": 178
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/illustration-faq-bulles-dialogue.webp",
+      "alt": "",
+      "w": 220,
+      "h": 194
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/illustration-contact-avion-papier.webp",
+      "alt": "",
+      "w": 220,
+      "h": 197
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/illustration-appel-telephone-cadran.webp",
+      "alt": "",
+      "w": 220,
+      "h": 209
+    },
+    {
+      "src": "",
+      "alt": "",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "src": "https://monsieur-est-freelance.com/wp-content/uploads/2026/11/alexandre-montenon-visage-nb-120.webp",
+      "alt": "",
+      "w": 120,
+      "h": 120
+    }
+  ],
+  "videos": [],
+  "favicons": [
+    "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/cropped-photo-profil-alexandre-montenon-32x32.jpg",
+    "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/cropped-photo-profil-alexandre-montenon-192x192.jpg",
+    "https://monsieur-est-freelance.com/wp-content/uploads/2026/09/cropped-photo-profil-alexandre-montenon-180x180.jpg"
+  ],
+  "sections": [
+    {
+      "tag": "div",
+      "id": "page-container",
+      "cls": "",
+      "top": 40,
+      "h": 21292,
+      "pos": "static",
+      "bg": "rgba(0, 0, 0, 0)",
+      "text": "Un consultant marketing digital à Lyon pour… |  | clarifier ce q"
+    },
+    {
+      "tag": "nav",
+      "id": "",
+      "cls": "top kzh",
+      "top": 40,
+      "h": 180,
+      "pos": "relative",
+      "bg": "rgb(25, 25, 25)",
+      "text": "Un consultant marketing digital à Lyon pour… |  | clarifier ce q"
+    },
+    {
+      "tag": "header",
+      "id": "",
+      "cls": "hero-c kzhero",
+      "top": 220,
+      "h": 490,
+      "pos": "relative",
+      "bg": "rgb(25, 25, 25)",
+      "text": "CONSULTANT MARKETING DIGITAL | FREELANCE À LYON |  | Sur Google, d"
+    },
+    {
+      "tag": "section",
+      "id": "on-parle-de-moi",
+      "cls": "blk avis ondit",
+      "top": 876,
+      "h": 899,
+      "pos": "static",
+      "bg": "rgb(25, 25, 25)",
+      "text": "On parle de moi | VU DANS LA PRESSE. | ET NOTÉ SUR GOOGLE. | 4,8 /"
+    },
+    {
+      "tag": "section",
+      "id": "",
+      "cls": "blk w-sec",
+      "top": 1775,
+      "h": 1099,
+      "pos": "static",
+      "bg": "rgb(25, 25, 25)",
+      "text": "Le constat | ÊTRE BON NE SUFFIT PLUS. |  | Il faut aussi qu'on le "
+    },
+    {
+      "tag": "section",
+      "id": "",
+      "cls": "blk hq",
+      "top": 2874,
+      "h": 785,
+      "pos": "static",
+      "bg": "rgb(25, 25, 25)",
+      "text": "« Dix chantiers ouverts en même temps, c’est neuf de trop. O"
+    },
+    {
+      "tag": "section",
+      "id": "offres",
+      "cls": "blk prices offers2",
+      "top": 3659,
+      "h": 1572,
+      "pos": "static",
+      "bg": "rgb(25, 25, 25)",
+      "text": "MES OFFRES, | PRIX AFFICHÉS. |  | Trois accompagnements mensuels, "
+    },
+    {
+      "tag": "section",
+      "id": "avis",
+      "cls": "blk avis",
+      "top": 5231,
+      "h": 777,
+      "pos": "static",
+      "bg": "rgb(25, 25, 25)",
+      "text": "Encore des avis | CE QU'ILS EN DISENT | SUR GOOGLE. |  | 4,8 sur 5 p"
+    },
+    {
+      "tag": "section",
+      "id": "expertises",
+      "cls": "blk",
+      "top": 6009,
+      "h": 1352,
+      "pos": "static",
+      "bg": "rgb(25, 25, 25)",
+      "text": "Mes expertises | TOUT LE MARKETING DIGITAL, | UN SEUL INTERLOCUT"
+    },
+    {
+      "tag": "section",
+      "id": "lyon",
+      "cls": "blk w-sec",
+      "top": 7360,
+      "h": 1213,
+      "pos": "static",
+      "bg": "rgb(25, 25, 25)",
+      "text": "À Lyon | CONSULTANT MARKETING DIGITAL À LYON, EN VRAI. |  | Je tra"
+    },
+    {
+      "tag": "section",
+      "id": "preuves",
+      "cls": "blk proofs w-sec px-sec",
+      "top": 8573,
+      "h": 1541,
+      "pos": "static",
+      "bg": "rgb(25, 25, 25)",
+      "text": "Les preuves | EST-CE QUE JE SUIS BON | DANS MON MÉTIER ? |  | Chiffr"
+    },
+    {
+      "tag": "section",
+      "id": "",
+      "cls": "blk",
+      "top": 10115,
+      "h": 622,
+      "pos": "static",
+      "bg": "rgb(25, 25, 25)",
+      "text": "Petit test | VRAI | OU FAUX ? |  | Trois idées reçues que j'entends "
+    },
+    {
+      "tag": "section",
+      "id": "guide",
+      "cls": "lf",
+      "top": 10737,
+      "h": 7247,
+      "pos": "static",
+      "bg": "rgb(25, 25, 25)",
+      "text": "Le guide | TOUT CE QUE JE FAIS, SANS RACCOURCI |  | Vous dirigez u"
+    },
+    {
+      "tag": "nav",
+      "id": "",
+      "cls": "lf-toc",
+      "top": 11226,
+      "h": 492,
+      "pos": "sticky",
+      "bg": "rgb(35, 35, 35)",
+      "text": "SOMMAIRE | Ce que fait un consultant marketing digital à Lyon | "
+    },
+    {
+      "tag": "section",
+      "id": "faq",
+      "cls": "blk faqs",
+      "top": 17984,
+      "h": 1147,
+      "pos": "static",
+      "bg": "rgb(25, 25, 25)",
+      "text": "FAQ | LES QUESTIONS | QU’ON ME POSE. |  | Une autre question ? Posez"
+    },
+    {
+      "tag": "section",
+      "id": "formulaire",
+      "cls": "blk mef-fs",
+      "top": 19131,
+      "h": 776,
+      "pos": "static",
+      "bg": "rgb(25, 25, 25)",
+      "text": "M’écrire ici | VOTRE MESSAGE, | EN DEUX MINUTES. |  | Remplissez le "
+    },
+    {
+      "tag": "section",
+      "id": "contact",
+      "cls": "blk cta",
+      "top": 19907,
+      "h": 579,
+      "pos": "static",
+      "bg": "rgb(25, 25, 25)",
+      "text": "ON EN PARLE ? |  | 15 minutes au téléphone. Je regarde votre sit"
+    },
+    {
+      "tag": "footer",
+      "id": "",
+      "cls": "ft",
+      "top": 20486,
+      "h": 846,
+      "pos": "static",
+      "bg": "rgb(25, 25, 25)",
+      "text": "MONSIEUR EST | FREELANCE. |  | OFFRES | SEO + GEO | Comm' 360° | Acquisi"
+    }
+  ]
+}
