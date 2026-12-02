@@ -2,6 +2,7 @@ import "@/app/mef.css";
 import { ABOUT_STATS, CERTIFICATIONS, FAQS, OFFICES, PAINS, PLANS, PROOFS, SITE } from "@/lib/data";
 import { CASES } from "@/lib/cases";
 import { NAV, PAGES, childrenOf } from "@/lib/structure";
+import { HeroRotator } from "@/components/HeroRotator";
 
 /** Accueil au design et à la structure de monsieur-est-freelance.com (CSS scopé sous .mfv, polices auto-hébergées).
  *  Seuls le balisage et le style viennent du clone : tous les contenus sont ceux de Majed Ayari. */
@@ -15,6 +16,15 @@ const SERVICE_LINE: Record<string, string> = {
   S50: "Tracking server side, GA4 et Consent Mode.",
   S60: "Reporting, leads et contenus automatisés.",
 };
+
+// Phrases du texte rotatif du header : une par service, dans le même esprit que SERVICE_LINE.
+const ROTATING = [
+  "faire monter votre trafic sur Google",
+  "vous faire citer par ChatGPT et Gemini",
+  "piloter des campagnes sur vos rendez-vous",
+  "mesurer vos conversions avec un tracking fiable",
+  "automatiser votre reporting et vos leads",
+];
 
 export function MefHome() {
   const services = childrenOf("/services/").filter((p) => SERVICE_LINE[p.id]);
@@ -31,7 +41,7 @@ export function MefHome() {
       <nav className="top kzh" aria-label="Navigation principale">
         <div className="kzh-in">
           <div className="kzh-top">
-            <p className="kzh-tag">{SITE.role}</p>
+            <p className="kzh-tag">Consultant SEO, GEO et publicité : je vous aide à<br /><HeroRotator phrases={ROTATING} /></p>
             <a className="kzh-logo" href="/" aria-label={`${SITE.name}, accueil`}>
               <span className="kzh-logo-txt">{SITE.name}<span className="g">.</span></span>
             </a>
@@ -75,6 +85,20 @@ export function MefHome() {
         </aside>
       </header>
 
+      {/* Bandeau défilant des certifications (le clone y met des logos clients) */}
+      <div className="band kzlogos" aria-label="Certifications">
+        <div className="kzl-track">
+          {[0, 1].map((g) => (
+            <div className="kzl-group" key={g} aria-hidden={g === 1 ? "true" : undefined}>
+              {CERTIFICATIONS.filter((c) => c.image).map((c) => (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img key={c.name} src={c.image} alt={g === 0 ? `${c.name}, ${c.issuer}` : ""} loading="lazy" />
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
+
       {/* Le constat */}
       <section className="blk w-sec" id="constat">
         <div className="wrap two">
@@ -109,7 +133,7 @@ export function MefHome() {
           </figure>
           <blockquote>
             <p>« {SITE.tagline} »</p>
-            <p className="hq-sig"><b>{SITE.name}</b>, {SITE.role.toLowerCase()}. {SITE.workFrom}</p>
+            <p className="hq-sig"><b>{SITE.name}</b>, {SITE.role}. {SITE.workFrom}</p>
           </blockquote>
         </div>
       </section>
@@ -142,7 +166,7 @@ export function MefHome() {
         <div className="wrap">
           <span className="kicker">Mes expertises</span>
           <h2>Six services,<br /><span className="g">un seul fil : la mesure.</span></h2>
-          <div className="kzx-grid">
+          <div className="kzx-grid six">
             {services.map((p, i) => (
               <div className="kzx" key={p.id}>
                 <a className="kzx-img" href={p.url} aria-hidden="true" tabIndex={-1}>
@@ -221,8 +245,8 @@ export function MefHome() {
               <li className="px noimg" key={c.name}>
                 <div className="px-t">
                   <span className="px-src">{c.issuer}</span>
-                  <p className="px-lab">{c.name}</p>
-                  <p className="px-who">{c.period}{c.url ? <> · <a href={c.url} rel="noopener">Vérifier</a></> : null}</p>
+                  <p className="px-stat">{c.name}</p>
+                  <p className="px-lab">{c.period}{c.url ? <> · <a href={c.url} rel="noopener">Vérifier</a></> : null}</p>
                 </div>
               </li>
             ))}
@@ -292,6 +316,13 @@ export function MefHome() {
           </div>
         </div>
       </footer>
+      {/* Pastille flottante, comme .mfx-cal du clone */}
+      <a className="mfx-cal" href="/contact/" aria-label="Prendre rendez-vous avec Majed Ayari">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img alt="" src={SITE.photo} width={52} height={52} />
+        <i></i>
+        <span><small>Un projet ? On en parle</small><b>Prendre rendez-vous →</b></span>
+      </a>
     </div>
   );
 }
