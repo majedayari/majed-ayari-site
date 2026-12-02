@@ -1,19 +1,26 @@
 import type { Metadata } from "next";
-import { Poppins, Roboto } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { SITE } from "@/lib/data";
 import { siteJsonLd } from "@/lib/jsonld";
 
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
+// Polices auto-hébergées (app/fonts) : le build ne dépend plus de Google Fonts.
+const poppins = localFont({
+  src: [
+    { path: "./fonts/poppins-500.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/poppins-600.woff2", weight: "600", style: "normal" },
+    { path: "./fonts/poppins-700.woff2", weight: "700", style: "normal" },
+  ],
   variable: "--font-poppins",
   display: "swap",
 });
 
-const roboto = Roboto({
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
+const roboto = localFont({
+  src: [
+    { path: "./fonts/roboto-400.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/roboto-500.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/roboto-700.woff2", weight: "700", style: "normal" },
+  ],
   variable: "--font-roboto",
   display: "swap",
 });
