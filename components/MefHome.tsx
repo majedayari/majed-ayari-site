@@ -1,20 +1,12 @@
-import type { Metadata } from "next";
 import { Inter, Lexend } from "next/font/google";
-import "./mef.css";
+import "@/app/mef.css";
 import { ABOUT_STATS, FAQS, OFFICES, PLANS, SERVICES, SITE } from "@/lib/data";
 
-/** Prévisualisation du style de monsieur-est-freelance.com appliqué aux contenus de Majed Ayari.
- *  Route isolée : noindex, hors sitemap, CSS scopé sous .mfv. Le site actuel n'est pas modifié. */
-export const metadata: Metadata = {
-  title: "Aperçu style MEF",
-  robots: { index: false, follow: false },
-  alternates: { canonical: "/" },
-};
-
+/** Accueil au style monsieur-est-freelance.com (CSS scopé sous .mfv). */
 const lexend = Lexend({ subsets: ["latin"], weight: ["600", "800", "900"], variable: "--font-lexend", display: "swap" });
 const inter = Inter({ subsets: ["latin"], weight: ["400", "600"], variable: "--font-inter", display: "swap" });
 
-export default function MefPreview() {
+export function MefHome() {
   const services = SERVICES.slice(0, 6);
   const plans = PLANS.slice(0, 3);
   const faqs = FAQS.slice(0, 5);
