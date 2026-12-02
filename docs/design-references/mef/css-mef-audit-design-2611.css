@@ -1,0 +1,31 @@
+/* Contrastes sur fond violet (audit 26/11) */
+.mfv.mfv .ofr .o-o2,.mfv.mfv .ofr .o-o2 .o-lab,.mfv.mfv .ofr .o-o2 .o-goal,.mfv.mfv .ofr .o-o2 li,.mfv.mfv .ofr .o-o2 .o-cta,.mfv.mfv .ofr .o-o2 h3,.mfv.mfv .ofr .o-o2 .o-price{color:#000 !important;border-color:#000 !important}
+.mfv.mfv .ofr .o-o2 li::before{color:#000 !important;border-color:#000 !important}
+.mfv.mfv .ofr .o-V p,.mfv.mfv .ofr .o-V strong,.mfv.mfv .ofr .o-V .o-kicker,.mfv.mfv .ofr .o-quiz .o-kicker{color:#000 !important;border-color:#000 !important}
+html body .mfv.mfv .o-band.o-V .o-hl,html body .mfv.mfv .o-band.o-V h2 .o-hl{color:#fff !important}
+.mfv.mfv .ofr .o-pr:nth-child(3n+2) p,.mfv.mfv .ofr .o-pr:nth-child(3n+2) .o-who{color:#000 !important}
+/* Bandeau violet du haut : texte noir lisible */
+html body > a.mef-rare.mef-rare,html body > a.mef-rare.mef-rare *,html body > a.mef-rare.mef-rare u{color:#000 !important}
+/* Effet d’appui sur les boutons */
+.mfv.mfv :is(.kzh-s,.btn,.o-cta,.o-shot,.o-rule){transition:background .2s,color .2s,transform .16s cubic-bezier(.23,1,.32,1) !important}
+.mfv.mfv :is(.kzh-s,.btn,.o-cta,.o-shot,.o-rule,.o-pill):active,html body a.mfx-cal.mfx-cal:active{transform:scale(.97) !important}
+/* Pastille Calendly : ne cache plus la fin de page, compacte sur mobile */
+html body footer{padding-bottom:110px !important}
+@media (max-width:767px){html body a.mfx-cal.mfx-cal small{display:none !important}}
+/* Pastille Calendly : se réduit en bulle (puis s’efface en dernier recours) quand elle passerait sur du texte */
+html body a.mfx-cal.mfx-cal{transition:opacity .2s cubic-bezier(.23,1,.32,1),transform .2s cubic-bezier(.23,1,.32,1) !important}html body a.mfx-cal.mfx-cal.mfx-mini{padding:8px !important;gap:0 !important}html body a.mfx-cal.mfx-cal.mfx-mini>span{display:none !important}html body a.mfx-cal.mfx-cal.mfx-hide{opacity:0 !important;transform:translateY(8px) !important;pointer-events:none !important}@media (prefers-reduced-motion:reduce){html body a.mfx-cal.mfx-cal{transition:none !important}}
+/* Accueil : bloc constats sur fond sombre, survol vert = texte noir */
+@media (hover:hover) and (pointer:fine){html body .mfv .w-sec .truths li:hover span,html body .mfv .w-sec .truths li:hover p b,html body .mfv .w-sec .truths li:hover p em{color:#000 !important}}
+/* Accueil : offres en aplats de couleur (comme /offres/), grille expertises 5 x 2, bloc constat */
+html body.home .mfv.mfv .offers2 .pc-grid article.pc{border:0 !important;box-shadow:none !important;outline:0 !important;border-radius:0 !important;color:#000 !important}
+html body.home .mfv .offers2 .pc:nth-child(1){background:#D2F65A !important}
+html body.home .mfv .offers2 .pc:nth-child(2){background:#8F6BFF !important}
+html body.home .mfv .offers2 .pc:nth-child(3){background:#efefef !important}
+html body.home .mfv .offers2 .pc *:not(.btn):not(.pc-badge){color:#000 !important;border-color:rgba(0,0,0,.25) !important}
+html body.home .mfv .offers2 .pc li::before,html body.home .mfv .offers2 .pc li svg{color:#000 !important;stroke:#000 !important}
+html body.home .mfv .offers2 .pc a.btn{background:#000 !important;color:#fff !important;border-color:#000 !important;box-shadow:none !important}
+html body.home .mfv .offers2 .pc .pc-badge{background:#000 !important;color:#D2F65A !important;border-color:#000 !important;box-shadow:none !important}
+html body.home .mfv .offers2 .pc.rec::before,html body.home .mfv .offers2 .pc.rec::after{display:none !important}
+@media (min-width:1100px){html body.home .mfv.mfv section .kzx-grid{grid-template-columns:repeat(5,minmax(0,1fr)) !important;gap:22px !important}}
+html body.home .mfv .cst-right .cst-intro{margin:0 0 28px !important}
+html body.home .mfv .cst-right .cst-ctas{margin-top:34px !important}
