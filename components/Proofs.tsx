@@ -35,16 +35,13 @@ export function Proofs({ compact = false }: { compact?: boolean }) {
                 <li key={c.url ?? c.name} className="flex items-start gap-3 border border-ink/15 bg-cream p-3 text-sm text-ink">
                   {c.image ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={c.image} alt={`Badge : ${c.name}`} width={64} height={64} loading="lazy" className={`h-16 w-16 shrink-0 bg-[#fff] p-1 ${c.status === "expirée" ? "opacity-60 grayscale" : ""}`} />
+                    <img src={c.image} alt={`Badge : ${c.name}`} width={64} height={64} loading="lazy" className={`h-16 w-16 shrink-0 bg-[#fff] p-1`} />
                   ) : (
                     <BadgeCheck className="h-16 w-16 shrink-0 text-ink/20" aria-hidden="true" />
                   )}
                   <div className="min-w-0">
                     {c.url ? <a href={c.url} target="_blank" rel="noopener" className="font-medium text-accent hover:underline">{c.name}</a> : <span className="font-medium">{c.name}</span>}
                     <p className="text-muted">{c.issuer}</p>
-                    <p className="mt-0.5 text-xs text-muted">
-                      <span className={c.status === "valide" ? "font-semibold text-accent" : "font-semibold text-muted"}>{c.status === "valide" ? "Valide" : "Expirée"}</span>
-                    </p>
                   </div>
                 </li>
               ))}

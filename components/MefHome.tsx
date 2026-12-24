@@ -246,7 +246,7 @@ export function MefHome() {
                 <div className="px-t">
                   <span className="px-src">{c.issuer}</span>
                   <p className="px-stat">{c.name}</p>
-                  <p className="px-lab">{c.period}{c.url ? <> · <a href={c.url} rel="noopener">Vérifier</a></> : null}</p>
+                  <p className="px-lab">{c.url ? <a href={c.url} rel="noopener">Vérifier</a> : null}</p>
                 </div>
               </li>
             ))}

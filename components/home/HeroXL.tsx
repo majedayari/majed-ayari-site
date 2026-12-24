@@ -25,7 +25,7 @@ export function HeroXL() {
         </div>
         <ul className="hx__cred mono">
           <li>Basé en <b>Tunisie</b></li>
-          <li><b>{CERTIFICATIONS.length}</b> certifications valides</li>
+          <li><b>{CERTIFICATIONS.length}</b> certifications</li>
           <li>France · Canada · <b>Tunisie</b></li>
           <li><a className="golink" href="#services">Découvrir mes services ↓</a></li>
         </ul>

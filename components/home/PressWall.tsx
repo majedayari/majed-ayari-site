@@ -28,7 +28,7 @@ export function PressWall() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 {c.image && <img src={c.image} alt="" width={64} height={64} loading="lazy" />}
                 <span className="cert">{c.name}</span>
-                <span className="mono" style={{ color: "var(--color-muted)", marginTop: "auto" }}>{c.issuer} · {c.period}</span>
+                <span className="mono" style={{ color: "var(--color-muted)", marginTop: "auto" }}>{c.issuer}</span>
               </>
             );
             return c.url
