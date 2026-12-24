@@ -12,6 +12,8 @@ RewriteRule ^tunisie/?$ /services/seo/ [L,R=301]
 RewriteRule ^tunisie/google-ads/?$ /services/google-ads/ [L,R=301]
 # /tunisie/sponsoring-facebook/ supprimée le 24/12/2026 : son contenu est sur /services/meta-ads/
 RewriteRule ^tunisie/sponsoring-facebook/?$ /services/meta-ads/ [L,R=301]
+# /services/automatisation-n8n/ renommée le 24/12/2026 en /services/automatisation-ia/
+RewriteRule ^services/automatisation-n8n/?$ /services/automatisation-ia/ [L,R=301]
 
 # Page 404 du site
 ErrorDocument 404 /404.html

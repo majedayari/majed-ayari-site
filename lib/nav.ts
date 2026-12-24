@@ -25,7 +25,7 @@ export const MENU: MenuItem[] = [
       { label: "Google Ads", url: "/services/google-ads/" },
       { label: "Meta Ads", url: "/services/meta-ads/" },
       { label: "Mesure des conversions", url: "/services/mesure-conversions/" },
-      { label: "Automatisation n8n + IA", url: "/services/automatisation-n8n/" },
+      { label: "Automatisation IA", url: "/services/automatisation-ia/" },
       { label: "Pour qui", url: "/pour/" },
       { label: "Tarifs", url: "/tarifs/" },
     ],
