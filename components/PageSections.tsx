@@ -1,6 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import type { Block, PageContent } from "@/lib/pageContent";
 import { USPS } from "@/lib/data";
+import { Money } from "@/components/Money";
 
 const MARKER = /(\[À (?:COMPLÉTER|CONFIRMER)[^\]]*\])/g;
 
@@ -12,7 +13,7 @@ function Txt({ text }: { text: string }) {
         i % 2 === 1 ? ( // split avec groupe capturant : les indices impairs sont les marqueurs
           <mark key={i} className="bg-amber-200 px-1 text-amber-950">{part}</mark>
         ) : (
-          <span key={i}>{part}</span>
+          <span key={i}><Money text={part} /></span>
         ),
       )}
     </>
@@ -45,7 +46,7 @@ export function BlockView({ b }: { b: Block }) {
         <div className="mt-6 overflow-x-auto border border-ink/20">
           <table className="w-full min-w-[32rem] text-left text-sm">
             <thead className="bg-cream">
-              <tr>{b.head.map((h, i) => <th key={i} scope="col" className="mono px-4 py-3 text-muted">{h}</th>)}</tr>
+              <tr>{b.head.map((h, i) => <th key={i} scope="col" className="mono px-4 py-3 text-muted"><Money text={h} /></th>)}</tr>
             </thead>
             <tbody>
               {b.rows.map((r, i) => (

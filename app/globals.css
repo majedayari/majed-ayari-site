@@ -355,3 +355,6 @@ table.tbl { width: 100%; border-collapse: collapse; }
 
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .btn-primary, .btn-dark, .btn-ghost, .bar__brand, .hx__ph, .exp__me figure { transform: none; } .hx__ph { transform: translateY(-50%); } }
+
+/* Devise selon le pays : les phrases « prix affichés en dinars » disparaissent quand la devise change (components/CurrencySwitch.tsx). */
+html[data-cur="EUR"] [data-only="TND"], html[data-cur="CAD"] [data-only="TND"] { display: none; }

@@ -1,4 +1,5 @@
 import { FORMULES } from "@/lib/data";
+import { Money } from "@/components/Money";
 
 const TONES = ["on-b", "on-light"];
 
@@ -20,7 +21,7 @@ export function Offers() {
             <span className="lab">Par où commencer</span>
             <h2 id="offres-titre">Une formule <span>par besoin.</span></h2>
           </div>
-          <p>Prix en dinars, hors taxes, engagement de trois mois. Un devis écrit précise le périmètre avant tout engagement.</p>
+          <p>Prix<span data-only="TND"> en dinars</span>, hors taxes, engagement de trois mois. Un devis écrit précise le périmètre avant tout engagement.</p>
         </div>
         <div className="offers">
           {FORMULES.map((f) => (
@@ -32,7 +33,7 @@ export function Offers() {
                 <p className="offer__who">{f.forWho}</p>
               </div>
               <div>
-                <p className="offer__p">{f.price}</p>
+                <p className="offer__p"><Money text={f.price} /></p>
                 <p><b>HT par mois</b> · {f.note}</p>
               </div>
               <ul>
