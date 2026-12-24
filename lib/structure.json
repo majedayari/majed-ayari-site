@@ -255,15 +255,17 @@
    "label": "SEO",
    "silo": "/services/seo/",
    "url": "/services/seo/",
-   "h1": "Consultant SEO freelance : un référencement naturel mesuré sur vos ventes",
+   "h1": "Consultant SEO en Tunisie : référencement naturel et IA pour les entreprises tunisiennes",
    "pageType": "Service (pilier silo)",
-   "primaryQuery": "consultant seo freelance",
+   "primaryQuery": "consultant seo tunisie",
    "queries": [
-    "freelance seo",
-    "expert seo",
-    "consultant référencement naturel",
+    "seo tunisie",
+    "référencement naturel tunisie",
+    "expert seo tunisie",
     "consultant seo",
-    "consultant seo freelance tunisie"
+    "consultant référencement naturel",
+    "expert seo",
+    "consultant seo hammamet"
    ],
    "cluster": "Services SEO",
    "intent": "commerciale",
@@ -286,10 +288,10 @@
    "lock": "",
    "status": "squelette",
    "tunisie": {
-    "title": "Un consultant SEO en Tunisie pour un site qui vise Google France",
-    "text": "Je travaille votre référencement naturel depuis la Tunisie, mais je le mesure là où sont vos clients : sur Google.fr, avec vos données Search Console. Pour une PME française, c'est un consultant SEO francophone sans passer par une agence offshore.",
-    "query": "consultant seo freelance tunisie",
-    "link": "N01"
+    "title": "Vous êtes en France et cherchez un consultant SEO en Tunisie ?",
+    "text": "Cette page s'adresse d'abord aux entreprises tunisiennes. Si vous êtes en France, la même méthode s'applique à votre site sur Google.fr : je travaille depuis Hammamet, en français, à une heure de Paris au plus.",
+    "query": "consultant seo hammamet",
+    "link": "P07"
    }
   },
   {
@@ -2227,47 +2229,6 @@
     "text": "Les séances se font en visio depuis la Tunisie, aux heures qui vous conviennent, que vous soyez en France, au Québec ou en Tunisie.",
     "query": "coaching seo tunisie",
     "link": "F00"
-   }
-  },
-  {
-   "id": "N01",
-   "label": "Tunisie",
-   "silo": "/tunisie/",
-   "url": "/tunisie/",
-   "h1": "Consultant SEO en Tunisie : référencement naturel et IA pour les entreprises tunisiennes",
-   "pageType": "Service (marché Tunisie)",
-   "primaryQuery": "consultant seo tunisie",
-   "queries": [
-    "seo tunisie",
-    "référencement naturel tunisie",
-    "expert seo tunisie",
-    "consultant seo hammamet"
-   ],
-   "cluster": "Tunisie",
-   "intent": "commerciale",
-   "personas": [
-    "EXP",
-    "STA",
-    "MKT"
-   ],
-   "about": "Search engine optimization (Q180711)",
-   "mentions": [
-    "Tunisie",
-    "Hammamet",
-    "Google.tn",
-    "dinar tunisien"
-   ],
-   "schema": "Service + Offer + FAQPage + BreadcrumbList",
-   "inbound": "Accueil, S10, pied de page",
-   "gap": "DataForSEO 05/10 : 320/mois + « agence seo tunisie » 720. Rapport SERP 06/10 : top 3 = consultants nommés (Salhi, Guezmir, Ben Jamaa).",
-   "priority": "P1",
-   "lock": "",
-   "status": "squelette",
-   "tunisie": {
-    "title": "Vous êtes en France et cherchez un consultant SEO en Tunisie ?",
-    "text": "Cette page s'adresse d'abord aux entreprises tunisiennes. Si vous êtes en France, la même méthode s'applique à votre site sur Google.fr : je travaille depuis Hammamet, en français, à une heure de Paris au plus.",
-    "query": "consultant seo hammamet",
-    "link": "S10"
    }
   },
   {

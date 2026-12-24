@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { PageTemplate } from "@/components/PageTemplate";
+import { metaDescription } from "@/lib/meta";
 import { PAGES, getPage, isPublished, seoTitle, slugOf, urlOf } from "@/lib/structure";
 
 type Props = { params: { slug: string[] } };
@@ -18,10 +19,11 @@ export function generateMetadata({ params }: Props): Metadata {
   if (!page) return {};
   return {
     title: { absolute: seoTitle(page) },
+    description: metaDescription(page),
     alternates: { canonical: page.url },
     // Squelette = noindex tant que l'ID n'est pas dans lib/publication.ts
     robots: isPublished(page) ? { index: true, follow: true } : { index: false, follow: true },
-    openGraph: { title: seoTitle(page), url: page.url, type: page.schema.startsWith("Article") ? "article" : "website" },
+    openGraph: { title: seoTitle(page), description: metaDescription(page), url: page.url, type: page.schema.startsWith("Article") ? "article" : "website" },
   };
 }
 

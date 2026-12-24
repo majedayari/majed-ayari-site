@@ -14,7 +14,7 @@ export function LocalAnchor() {
             {home?.tunisie && <p>{home.tunisie.text}</p>}
             <div className="actions">
               <a href="/contact/" className="btn btn--dark">Réserver un diagnostic →</a>
-              <a href="/tunisie/" className="btn">Travailler avec la Tunisie</a>
+              <a href="/services/seo/" className="btn">Consultant SEO en Tunisie</a>
             </div>
           </div>
           <ol>

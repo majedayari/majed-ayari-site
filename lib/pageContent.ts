@@ -19,6 +19,8 @@ export type Section = {
 };
 
 export type PageContent = {
+  /** Méta description de la page (160 caractères au plus). Absente : la réponse directe est utilisée. */
+  meta?: string;
   /** Réponse directe sous le H1 (snippet / citation IA). */
   answer: string;
   sections: Section[];
@@ -295,38 +297,19 @@ export const CONTENT: Record<string, PageContent> = {
       "label": "Réserver le diagnostic"
     }
   },
-  // ───────────────────────── S10 · Consultant SEO (chaîne entités → écart → rédaction → humanizer/boileau, 14/10/2026) ─────────────────────────
+  // ───────── S10 · Consultant SEO en Tunisie (seo-contentX, entités + HCU, 24/12/2026 ; remplace l'ancien contenu S10 et la page N01 supprimée) ─────────
   S10: {
-    "answer": "Un consultant SEO freelance travaille à améliorer la place de votre site web dans les résultats de Google : audit technique, contenu, structure, liens, et mesure de ce que le trafic rapporte. Je suis Majed Ayari. Je travaille depuis Hammamet (Tunisie) et Scott (Québec), pour des entreprises en France, au Québec et en Tunisie. Un audit coûte de 500 à 1 500 DT et un accompagnement mensuel de 600 à 2 000 DT par mois, hors taxes.",
+    "meta": "Consultant SEO en Tunisie, à Hammamet : audit, stratégie de référencement et netlinking. Audit de 500 à 1 500 DT, accompagnement de 600 à 2 000 DT par mois.",
+    "answer": "Je suis Majed Ayari, consultant SEO en Tunisie. Je travaille depuis Hammamet sur le référencement naturel des entreprises tunisiennes : audit, stratégie, puis mise en œuvre. L'audit coûte 500 à 1 500 DT, l'accompagnement 600 à 2 000 DT par mois, hors taxes. Je réponds sous 48 heures. Cette page s'adresse aux entreprises tunisiennes qui ont un site de services, un site de formation ou une boutique en ligne, et qui veulent recevoir plus de demandes de Google.",
     "sections": [
       {
-        "id": "qui",
-        "h2": "Qui travaille sur votre référencement",
+        "id": "l-audit-seo-identifie-les-points-de-bloc",
+        "h2": "L'audit SEO identifie les points de blocage de votre site",
         "blocks": [
           {
             "type": "p",
-            "text": "C'est moi qui fais le travail."
+            "text": "L'audit débouche sur un plan d'action classé par priorité. Il est payant et rendu en une semaine. Il couvre six chantiers."
           },
-          {
-            "type": "list",
-            "items": [
-              "Intervenant au SEO CAMP Day de Lille, le 11 janvier 2019.",
-              "Co-auteur du livre blanc Rocketlinks « Les secrets du netlinking révélés par 9 experts SEO ».",
-              "Outils : Screaming Frog, Semrush, Google Search Console, GA4, Google Tag Manager."
-            ]
-          },
-          {
-            "type": "link",
-            "text": "Voir mon parcours et mes références",
-            "href": "/a-propos/"
-          }
-        ],
-        "usp": "U3"
-      },
-      {
-        "id": "chantiers",
-        "h2": "Ce que fait un consultant SEO, chantier par chantier",
-        "blocks": [
           {
             "type": "table",
             "head": [
@@ -336,9 +319,9 @@ export const CONTENT: Record<string, PageContent> = {
             ],
             "rows": [
               [
-                "Technique et Core Web Vitals",
-                "Indexation, erreurs d'exploration, vitesse de chargement et stabilité de la page (les Core Web Vitals, des mesures de Google), redirections",
-                "Liste d'anomalies classées par impact"
+                "Technique",
+                "Indexation, erreurs d'exploration, vitesse de chargement, redirections",
+                "Liste d'anomalies classées"
               ],
               [
                 "Contenu et entités",
@@ -347,305 +330,207 @@ export const CONTENT: Record<string, PageContent> = {
               ],
               [
                 "Structure et maillage interne",
-                "Arborescence, liens entre vos pages, pages qui se concurrencent sur la même requête (cannibalisation)",
+                "Arborescence, liens entre vos pages, pages qui se concurrencent sur la même requête",
                 "Arborescence cible et règles de liens"
               ],
               [
                 "Données structurées",
-                "Le balisage qui décrit votre entreprise, vos services et vos questions fréquentes aux moteurs de recherche",
+                "Le balisage qui décrit votre entreprise et vos services aux moteurs de recherche",
                 "Balisage à poser sur les pages concernées"
               ],
               [
-                "Liens (netlinking)",
+                "Netlinking",
                 "Qui vous cite, qui cite vos concurrents, qualité des sources",
-                "Liste de sources à viser, sans achat de liens douteux"
+                "Liste de sources à viser"
               ],
               [
-                "Mesure des conversions",
-                "Search Console, GA4, positions, et les demandes réellement reçues (appels, WhatsApp) : sans cela, un site peut gagner des clics sans gagner un client",
-                "Tableau de bord lisible sans jargon"
+                "Mesure",
+                "Search Console, GA4, positions et demandes réellement reçues (appels, WhatsApp)",
+                "Tableau de bord lisible"
               ]
             ]
           },
           {
-            "type": "link",
-            "text": "Voir le détail d'un audit SEO",
-            "href": "/services/seo/audit-seo/"
-          },
-          {
-            "type": "link",
-            "text": "Mettre en place le suivi des conversions",
-            "href": "/services/mesure-conversions/"
+            "type": "p",
+            "text": "La mesure compte autant que les autres chantiers : un site peut gagner des clics sans gagner un client."
           }
         ]
       },
       {
-        "id": "pour-qui",
-        "h2": "Pour qui ce service est fait, et pour qui il ne l'est pas",
+        "id": "une-strategie-de-referencement-batie-sur",
+        "h2": "Une stratégie de référencement bâtie sur vos requêtes",
         "blocks": [
           {
-            "type": "list",
-            "items": [
-              "Fait pour : un site de services, un site de formation ou une boutique en ligne qui doit recevoir plus de demandes de Google.",
-              "Fait pour : une équipe qui a déjà un site et veut savoir pourquoi il stagne.",
-              "Moins adapté : un site à lancer sans contenu à produire. Dans ce cas, une formation est souvent plus utile qu'un accompagnement.",
-              "Pas de seuil : aucun budget minimum ni taille de site minimale pour démarrer."
-            ]
+            "type": "p",
+            "text": "Je cible les requêtes que vos clients tapent réellement. Sur habilitations-electrique.fr, c'étaient des questions pratiques : QCM, distances, domaines de tension. La Search Console montrait que le trafic venait de ces questions, pas des pages de vente. J'ai donc renforcé les guides plutôt que de pousser les pages commerciales."
           },
           {
-            "type": "link",
-            "text": "Voir la formation SEO",
-            "href": "/formations/seo/"
-          },
-          {
-            "type": "link",
-            "text": "Cibler la France, le Canada et la Tunisie : le SEO international",
-            "href": "/services/seo/seo-international/"
+            "type": "p",
+            "text": "L'audit débouche sur un plan de pages et des briefs de rédaction. Je traite ensuite les pages qui se concurrencent sur une même requête : fusion, différenciation ou suppression."
           }
         ]
       },
       {
-        "id": "methode",
-        "usp": "U4",
-        "h2": "Ma méthode : mesurer d'abord, puis agir",
+        "id": "netlinking-une-liste-de-sources-sans-lie",
+        "h2": "Netlinking : une liste de sources, sans liens douteux",
         "blocks": [
           {
-            "type": "steps",
-            "items": [
-              {
-                "title": "Mesure",
-                "text": "Je vérifie d'abord que les demandes sont comptées correctement (GA4, Google Tag Manager). Sans cela, on ne sait pas ce qui marche."
-              },
-              {
-                "title": "Audit",
-                "text": "État du site, de la concurrence et des données Search Console. Compte rendu écrit, rendu en une semaine."
-              },
-              {
-                "title": "Structure et stratégie",
-                "text": "Arborescence et pages cibles : une requête principale par page, pas deux pages pour la même."
-              },
-              {
-                "title": "Contenu",
-                "text": "Briefs construits sur les entités attendues par Google, rédaction ou relecture."
-              },
-              {
-                "title": "Liens",
-                "text": "Plan de netlinking et suivi des citations."
-              },
-              {
-                "title": "Suivi",
-                "text": "Point régulier chiffré. Ce qui progresse, ce qui stagne, la prochaine action."
-              }
-            ]
+            "type": "p",
+            "text": "Le netlinking consiste à obtenir des liens d'autres sites vers le vôtre. J'ai co-écrit le livre blanc de Rocketlinks « Les secrets du netlinking révélés par 9 experts SEO », aux côtés d'Olivier Andrieu (Abondance) et d'Olivier Duffez (WebRankInfo)."
           },
           {
             "type": "p",
-            "text": "Je ne promets ni une position précise ni un délai. Personne ne contrôle l'algorithme de Google."
-          },
-          {
-            "type": "link",
-            "text": "Lire ma méthode complète",
-            "href": "/methode/"
+            "text": "Pour vos liens, je dresse une liste de sources à viser, sans achat de liens douteux. Je cible deux types de sources : vos partenaires et la presse."
           }
         ]
       },
       {
-        "id": "ia",
-        "h2": "SEO et visibilité dans les IA (GEO)",
+        "id": "ce-que-chatgpt-gemini-et-perplexity-dise",
+        "h2": "Ce que ChatGPT, Gemini et Perplexity disent de votre entreprise",
         "blocks": [
           {
             "type": "p",
-            "text": "Une partie des recherches passe désormais par ChatGPT, Gemini ou Perplexity, en plus du moteur de recherche Google. Un consultant SEO doit donc aussi regarder ce que ces outils disent de votre entreprise. Sur les quatre pages de consultants SEO que j'ai relues le 14 octobre 2026 pour préparer celle-ci (dont deux en page 2 de Google), une seule consacre une section à la visibilité dans les IA."
+            "text": "Une partie des recherches passe désormais par ChatGPT, Gemini ou Perplexity, en plus de Google. Je regarde donc aussi ce que ces outils disent de votre entreprise, et je vous livre un rapport de visibilité."
           },
           {
             "type": "p",
-            "text": "Je ne promets pas qu'une IA vous cite. L'audit GEO, distinct de l'audit SEO, coûte de 450 à 1 500 DT, hors taxes."
+            "text": "Je ne promets pas qu'une IA vous cite. L'audit GEO, distinct de l'audit SEO, coûte de 450 à 1 500 DT, hors taxes."
           },
           {
             "type": "link",
-            "text": "Découvrir le service GEO",
+            "text": "Découvrir le service de référencement IA (GEO)",
             "href": "/services/geo/"
-          },
-          {
-            "type": "link",
-            "text": "Voir l'audit GEO",
-            "href": "/services/geo/audit-geo/"
-          },
-          {
-            "type": "link",
-            "text": "GEO et SEO : ce qui change vraiment",
-            "href": "/ressources/geo/seo-vs-geo/"
           }
         ]
       },
       {
-        "id": "resultat",
-        "usp": "U2",
-        "h2": "Un résultat publié, avec ses limites",
+        "id": "un-resultat-mesure-63-de-clics-en-un-an",
+        "h2": "Un résultat mesuré : +63 % de clics en un an",
         "blocks": [
           {
             "type": "p",
-            "text": "Pour CNFSE (habilitations-electrique.fr), un site de formation à l'habilitation électrique, les clics Google sont passés de 2 417 à 3 941 par mois en un an, et la position moyenne de 14,0 à 8,1 (Search Console, septembre 2025 à septembre 2026)."
+            "text": "habilitations-electrique.fr a gagné 63 % de clics en un an. Ce site d'un organisme de formation français (CNFSE) est passé de 2 417 à 3 941 clics Google par mois entre septembre 2025 et septembre 2026. Sa position moyenne est passée de 14,0 à 8,1. La source est la Search Console du site."
           },
           {
             "type": "p",
-            "text": "Ce qui a été fait : renforcer les guides et les QCM, qui captaient la demande réelle, plutôt que pousser les pages commerciales ; couvrir chaque question précise du métier par un guide dédié ; bâtir en juin 2026 une carte topicale de 47 sujets sur les données Ahrefs et Search Console."
-          },
-          {
-            "type": "p",
-            "text": "Ce que ces chiffres ne prouvent pas : ils mesurent la visibilité et les visites venues de Google, pas les inscriptions aux formations. La page d'accueil, la plus commerciale, a même reculé (151 à 82 clics par mois). L'étude de cas détaille ces limites."
+            "text": "Ces chiffres mesurent la visibilité et les visites venues de Google, pas les inscriptions aux formations."
           },
           {
             "type": "link",
-            "text": "Lire l'étude de cas SEO",
+            "text": "Lire l'étude de cas complète",
             "href": "/etudes-de-cas/seo-habilitation-electrique/"
+          },
+          {
+            "type": "p",
+            "text": "Ce cas est français. Je n'ai pas encore publié d'étude de cas pour un site tunisien."
           }
         ]
       },
       {
-        "id": "tarifs",
-        "usp": "U7",
-        "h2": "Tarifs : trois formules",
+        "id": "prix-d-un-consultant-seo-en-tunisie",
+        "h2": "Prix d'un consultant SEO en Tunisie",
         "blocks": [
+          {
+            "type": "p",
+            "text": "Les prix sont affichés en dinars tunisiens, hors taxes. Une entreprise en Tunisie est facturée avec la TVA de 19 %."
+          },
           {
             "type": "table",
             "head": [
               "Formule",
               "Pour quoi",
               "Prix (hors taxes)",
-              "Cadre"
+              "Condition"
             ],
             "rows": [
               [
                 "Audit SEO",
                 "État des lieux et plan d'action priorisé",
-                "500 à 1 500 DT",
+                "500 à 1 500 DT",
                 "Payant, rendu en une semaine"
               ],
               [
                 "Accompagnement mensuel",
-                "Mise en œuvre et suivi",
-                "600 à 2 000 DT par mois",
+                "Mise en œuvre et suivi : optimisations des pages, maillage, données structurées",
+                "600 à 2 000 DT par mois",
                 "Engagement minimum de 3 mois"
               ],
               [
                 "Mission ponctuelle",
                 "Un chantier précis (migration, refonte, silo)",
-                "500 DT par jour",
-                "Taux journalier"
+                "500 DT par jour",
+                "—"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "Aucun pourcentage n'est prélevé sur un budget publicitaire. Paiement par virement bancaire. Les prix sont affichés en dinars tunisiens. Une entreprise en France ou au Québec est facturée sans taxe, une entreprise en Tunisie avec la TVA de 19 %."
+            "text": "Un devis écrit précise le périmètre avant tout engagement. Le paiement se fait par virement bancaire."
           },
           {
             "type": "link",
             "text": "Voir tous les tarifs",
             "href": "/tarifs/"
-          },
-          {
-            "type": "link",
-            "text": "Prix du SEO en 2026 : ce que coûte un consultant",
-            "href": "/ressources/seo/prix-seo/"
-          },
-          {
-            "type": "link",
-            "text": "Et pour Google Ads : le consultant Google Ads",
-            "href": "/services/google-ads/"
           }
         ]
       },
       {
-        "id": "freelance-agence",
-        "h2": "Consultant freelance ou agence : comment choisir",
+        "id": "qui-fait-le-travail",
+        "h2": "Qui fait le travail",
         "blocks": [
           {
-            "type": "table",
-            "head": [
-              "",
-              "Consultant freelance",
-              "Agence"
-            ],
-            "rows": [
-              [
-                "Qui travaille sur votre site",
-                "La personne que vous avez rencontrée",
-                "Une équipe, souvent encadrée par un chef de projet"
-              ],
-              [
-                "Réactivité",
-                "Contact direct",
-                "Passage par un interlocuteur commercial"
-              ],
-              [
-                "Plusieurs leviers à la fois",
-                "Limité aux compétences d'une personne",
-                "Équipes spécialisées par canal"
-              ],
-              [
-                "Continuité en cas d'absence",
-                "Point faible réel",
-                "Point fort réel"
-              ]
-            ]
+            "type": "p",
+            "text": "Je fais moi-même le travail, de l'audit à la mise en œuvre. Je fais du SEO depuis 2013. Je travaille aussi depuis Scott, au Québec. Je suis intervenu au SEO CAMP Day de Lille, le 11 janvier 2019. Mes outils : Screaming Frog, Semrush, la Search Console et Google Analytics 4. Je gère aussi Google Ads et Meta Ads."
           },
           {
             "type": "p",
-            "text": "Si vous avez besoin de SEO, de création, de développement et de médias en même temps, une agence est le bon choix. Si vous voulez parler directement au consultant en référencement qui fait le travail, un freelance suffit."
+            "text": "Je travaille seul, ce qui a deux limites :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Vous traitez avec une seule personne : en cas d'absence, personne ne prend le relais.",
+              "Vous n'avez pas d'équipe par canal : si votre projet en demande une, une agence convient mieux."
+            ]
           },
           {
             "type": "link",
-            "text": "Freelance ou agence : le guide complet",
-            "href": "/ressources/choisir/freelance-ou-agence-seo/"
+            "text": "Voir mon parcours",
+            "href": "/a-propos/"
           }
-        ],
-        "usp": "U3"
+        ]
       }
     ],
     "faq": [
       {
-        "q": "Quel est le tarif d'un consultant SEO freelance ?",
-        "a": "Il dépend du travail demandé. Chez moi, un audit coûte de 500 à 1 500 DT, l'accompagnement mensuel de 600 à 2 000 DT par mois, et une mission ponctuelle 500 DT par jour, hors taxes. Le détail est dans la section Tarifs."
+        "q": "Combien coûte un consultant SEO en Tunisie ?",
+        "a": "Mon audit SEO coûte 500 à 1 500 DT et mon accompagnement 600 à 2 000 DT par mois, hors taxes. Une mission ponctuelle, par exemple une migration, coûte 500 DT par jour."
       },
       {
-        "q": "Pourquoi mesurer les conversions avant de faire du SEO ?",
-        "a": "Sans mesure, on ne sait pas si les clics en plus apportent des demandes. Je vérifie d'abord que les demandes (appels, WhatsApp) sont comptées correctement dans GA4."
+        "q": "En combien de temps voit-on les résultats du référencement naturel ?",
+        "a": "Je ne donne pas de délai de résultat : chaque site part d'un état différent. Sur habilitations-electrique.fr, la position moyenne est passée de 14,0 à 8,1 entre septembre 2025 et septembre 2026."
       },
       {
-        "q": "Combien de temps avant les premiers résultats ?",
-        "a": "Je ne peux pas donner de délai : il dépend de l'état du site et de la concurrence sur vos requêtes. Les impressions et les clics se suivent dans la Search Console. Les demandes reçues se jugent sur plusieurs mois."
+        "q": "Garantissez-vous la première position sur Google ?",
+        "a": "Non, je ne garantis aucune position sur Google. Le tableau de bord montre les clics, les positions et les demandes reçues."
       },
       {
-        "q": "Travaillez-vous depuis la Tunisie pour des clients en France ou au Québec ?",
-        "a": "Oui. Je travaille depuis Hammamet et depuis Scott, au Québec, pour des entreprises en France, au Québec et en Tunisie. Je mesure les résultats avec vos données Search Console."
+        "q": "Travaillez-vous pour des entreprises hors de Tunisie ?",
+        "a": "Oui, je travaille aussi pour des entreprises en France et au Canada. Une entreprise en France ou au Québec est facturée sans taxe."
       },
       {
-        "q": "Que contient l'audit SEO ?",
-        "a": "Un état technique du site, une comparaison avec vos concurrents sur vos requêtes, une lecture de la Search Console et un plan d'action classé par priorité. Il est payant et rendu en une semaine."
+        "q": "Quel est votre délai de réponse ?",
+        "a": "Je réponds à toute demande sous 48 heures. Vous pouvez m'écrire par le formulaire de contact ou sur WhatsApp, au +216 50 908 530."
       },
       {
-        "q": "Faut-il refaire mon site pour faire du SEO ?",
-        "a": "Pas toujours. L'audit dit si les problèmes viennent de la structure, du contenu ou de la technique. Une refonte ne se décide qu'après ce constat."
-      },
-      {
-        "q": "Qu'est-ce que la cannibalisation, et pourquoi la surveiller ?",
-        "a": "C'est quand deux pages de votre site visent la même requête. Google hésite entre les deux et aucune ne monte. L'audit les repère, puis on décide de fusionner, de différencier ou de supprimer."
-      },
-      {
-        "q": "Quels outils utilisez-vous ?",
-        "a": "Screaming Frog, Semrush, Google Search Console, GA4 et Google Tag Manager."
-      },
-      {
-        "q": "Quelle différence avec un audit GEO ?",
-        "a": "L'audit SEO vise Google. L'audit GEO regarde ce que ChatGPT, Gemini et Perplexity disent de votre entreprise. Les deux se complètent."
+        "q": "Proposez-vous une formation SEO ?",
+        "a": "Oui, je propose une formation SEO de 10 heures en ligne, à 800 DT."
       }
     ],
     "cta": {
       "title": "Parlons de votre site",
-      "text": "Décrivez-moi votre situation. Je vous dis franchement si j'ai quelque chose à vous apporter.",
-      "label": "Réserver un diagnostic de 30 minutes"
+      "text": "Décrivez votre site et votre objectif.",
+      "label": "Demander un devis"
     }
   },
   // ───────────────────────── S11 · Audit SEO (chaîne entités → écart → rédaction → humanizer/boileau, 14/10/2026) ─────────────────────────

@@ -6,6 +6,9 @@ RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^ https://majed-ayari.com%{REQUEST_URI} [L,R=301]
 
+# /tunisie/ supprimée le 24/12/2026 : son contenu est sur /services/seo/
+RewriteRule ^tunisie/?$ /services/seo/ [L,R=301]
+
 # Page 404 du site
 ErrorDocument 404 /404.html
 

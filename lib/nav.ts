@@ -4,7 +4,6 @@ export const NAV = [
   { label: "Formations", url: "/formations/" },
   { label: "Pour qui", url: "/pour/" },
   { label: "Études de cas", url: "/etudes-de-cas/" },
-  { label: "Tunisie", url: "/tunisie/" },
   { label: "Ressources", url: "/ressources/" },
   { label: "Tarifs", url: "/tarifs/" },
   { label: "À propos", url: "/a-propos/" },
@@ -48,7 +47,6 @@ export const MENU: MenuItem[] = [
     children: [
       { label: "Mon parcours", url: "/a-propos/" },
       { label: "Ma méthode", url: "/methode/" },
-      { label: "Tunisie", url: "/tunisie/" },
       { label: "Avis", url: "/avis/" },
     ],
   },
