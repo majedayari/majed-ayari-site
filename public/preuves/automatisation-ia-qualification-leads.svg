@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" font-family="Inter, system-ui, sans-serif"><title>Qualification des leads : de Google Ads au CRM HubSpot</title>
+<rect width="960" height="440" fill="#232323"/>
+<text x="40" y="52" fill="#efefef" font-size="19" font-weight="700">Qualification des leads : de Google Ads au CRM HubSpot</text>
+<text x="40" y="86" fill="#b4b4b4" font-size="14">Entreprise de réparation de fondations · schéma de principe du workflow, construit avec n8n</text>
+<rect x="40" y="150" width="240" height="170" fill="#2e2e2e" stroke="#3a3a3a" stroke-width="2"/>
+<text x="160" y="196" fill="#efefef" font-size="20" font-weight="700" text-anchor="middle">Google Ads</text>
+<text x="160" y="238" fill="#b4b4b4" font-size="15" text-anchor="middle">Une demande arrive</text>
+<text x="160" y="262" fill="#b4b4b4" font-size="15" text-anchor="middle">depuis une annonce</text>
+<rect x="360" y="150" width="240" height="170" fill="#ffc83d" stroke="#ffc83d" stroke-width="2"/>
+<text x="480" y="196" fill="#191919" font-size="20" font-weight="700" text-anchor="middle">Agent IA</text>
+<text x="480" y="238" fill="#191919" font-size="15" text-anchor="middle">Lit la demande</text>
+<text x="480" y="262" fill="#191919" font-size="15" text-anchor="middle">et qualifie le lead</text>
+<rect x="680" y="150" width="240" height="170" fill="#2e2e2e" stroke="#3a3a3a" stroke-width="2"/>
+<text x="800" y="196" fill="#efefef" font-size="20" font-weight="700" text-anchor="middle">CRM HubSpot</text>
+<text x="800" y="238" fill="#b4b4b4" font-size="15" text-anchor="middle">Le lead arrive</text>
+<text x="800" y="262" fill="#b4b4b4" font-size="15" text-anchor="middle">déjà qualifié</text>
+<line x1="290" y1="235" x2="342" y2="235" stroke="#5b8cff" stroke-width="3"/><path d="M342 226 L356 235 L342 244 Z" fill="#5b8cff"/>
+<line x1="610" y1="235" x2="662" y2="235" stroke="#5b8cff" stroke-width="3"/><path d="M662 226 L676 235 L662 244 Z" fill="#5b8cff"/>
+<text x="40" y="392" fill="#b4b4b4" font-size="14">Aucun chiffre de résultat n'est publié sur ce projet.</text></svg>

@@ -633,18 +633,22 @@
   },
   {
    "id": "S60",
-   "label": "Automatisation n8n + IA",
+   "label": "Automatisation IA",
    "silo": "/services/",
-   "url": "/services/automatisation-n8n/",
-   "h1": "Automatisation n8n et IA pour le marketing : reporting, leads, contenus",
+   "url": "/services/automatisation-ia/",
+   "h1": "Consultant en automatisation IA en Tunisie : workflows, agents IA et n8n",
    "pageType": "Service (pilier silo)",
-   "primaryQuery": "agence n8n",
+   "primaryQuery": "consultant automatisation ia",
    "queries": [
-    "freelance n8n",
-    "expert n8n",
+    "automatisation ia",
+    "consultant ia",
     "agence automatisation ia",
+    "agent ia entreprise",
+    "création agent ia",
     "automatisation n8n",
-    "automatisation n8n tunisie"
+    "expert n8n",
+    "agence ia tunisie",
+    "automatisation ia depuis la tunisie"
    ],
    "cluster": "Services Automatisation",
    "intent": "commerciale",
@@ -668,9 +672,9 @@
    "lock": "",
    "status": "squelette",
    "tunisie": {
-    "title": "Des automatisations n8n construites en Tunisie, hébergées chez vous",
-    "text": "Je construis vos workflows n8n depuis la Tunisie ; ils tournent sur votre serveur ou votre instance, en Europe si vos données l'exigent.",
-    "query": "automatisation n8n tunisie",
+    "title": "Vous êtes en France et cherchez un consultant en automatisation IA en Tunisie ?",
+    "text": "Je construis vos workflows depuis Hammamet. Ils tournent sur vos outils ou sur votre serveur, dans le pays d'hébergement que vous choisissez.",
+    "query": "automatisation ia depuis la tunisie",
     "link": "F05"
    }
   },
