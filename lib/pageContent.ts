@@ -1085,279 +1085,205 @@ export const CONTENT: Record<string, PageContent> = {
       "label": "Réserver un diagnostic"
     }
   },
-  // ───────────────────────── S20 · Consultant GEO (référencement IA) (chaîne entités → écart → rédaction → humanizer/boileau, 14/10/2026) ─────────────────────────
+  // ───────── S20 · Consultant GEO en Tunisie (seo-contentX, entités + HCU, 24/12/2026 ; remplace le brouillon S20) ─────────
   S20: {
-    "answer": "Un consultant GEO (Generative Engine Optimization) travaille pour que ChatGPT, Gemini, Perplexity et les AI Overviews de Google citent votre entreprise dans leurs réponses. Je suis Majed Ayari, consultant basé en Tunisie et au Québec, pour des entreprises en France, au Québec et en Tunisie. Je commence par mesurer ce que les IA répondent aujourd'hui à vos clients. L'audit GEO coûte de 450 à 1 500 DT hors taxes et il est rendu en une semaine. Je ne garantis aucune citation.",
+    "meta": "Consultant GEO en Tunisie : je mesure ce que les IA répondent sur votre marque (ChatGPT, Gemini, Perplexity, AI Overviews). Audit GEO de 450 à 1 500 DT.",
+    "answer": "Je suis Majed Ayari, consultant GEO en Tunisie. Je travaille depuis Hammamet. Je mesure ce que ChatGPT, Gemini, Perplexity et les AI Overviews de Google répondent à vos clients, puis je vous livre un rapport de visibilité. L'audit GEO coûte 450 à 1 500 DT hors taxes. Le GEO (Generative Engine Optimization), parfois appelé AEO (Answer Engine Optimization), est le travail qui amène une IA à citer votre entreprise dans ses réponses. Cette page s'adresse aux entreprises tunisiennes dont les clients interrogent une IA avant de choisir un prestataire. Je réponds sous 48 heures.",
     "sections": [
       {
-        "id": "definition",
+        "id": "ce-que-fait-un-consultant-geo",
         "h2": "Ce que fait un consultant GEO",
         "blocks": [
           {
             "type": "p",
-            "text": "Un assistant comme ChatGPT, Gemini ou Perplexity ne renvoie pas une liste de liens. Il rédige une réponse à partir de sources et cite quelques entreprises, parfois aucune. Le consultant GEO cherche pourquoi la vôtre n'en fait pas partie, puis corrige ce qui peut l'être."
+            "text": "Une IA comme ChatGPT rédige une réponse à partir de ce qu'elle a appris. Quand elle cherche sur le web, elle cite les pages qu'elle a lues. Elle cite quelques entreprises, parfois aucune. Le consultant GEO mesure les réponses des IA aux questions de vos clients, puis il cherche pourquoi votre marque n'apparaît pas dans la réponse."
           },
           {
             "type": "p",
-            "text": "Le travail porte sur quatre points : ce que les moteurs de recherche (Google, Bing) indexent de votre site, la clarté de vos pages pour un modèle de langage (LLM), la cohérence de votre marque sur le web, et la mesure des réponses. Un site que Google et Bing indexent mal est plus difficile à retrouver, y compris pour ces outils."
+            "text": "Je mesure les réponses de quatre IA."
           },
-          {
-            "type": "p",
-            "text": "Deux termes reviennent souvent. Le Knowledge Graph est la base d'entités (personnes, entreprises, lieux) que Google tient à jour. Les AI Overviews sont les synthèses rédigées par l'IA, affichées au-dessus des résultats classiques."
-          },
-          {
-            "type": "link",
-            "text": "GEO et SEO : ce qui change, ce qui ne change pas",
-            "href": "/ressources/geo/seo-vs-geo/"
-          }
-        ]
-      },
-      {
-        "id": "qui",
-        "usp": "U3",
-        "h2": "Qui travaille sur votre visibilité dans les IA",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "C'est moi, de la première mesure au dernier rapport. Le GEO, le SEO, Google Ads, Meta Ads et la mesure des conversions sont pilotés par la même personne. Vous ne réunissez pas plusieurs prestataires pour savoir lequel a fait quoi."
-          },
-          {
-            "type": "list",
-            "items": [
-              "Intervenant au SEO CAMP Day de Lille, le 11 janvier 2019.",
-              "Co-auteur du livre blanc Rocketlinks « Les secrets du netlinking révélés par 9 experts SEO ».",
-              "Certifications affichées : Google Ads, Display & Video 360, Campaign Manager 360, Klaviyo. Outils : GA4, Google Tag Manager, Semrush, Screaming Frog."
-            ]
-          },
-          {
-            "type": "link",
-            "text": "Voir mon parcours et mes références",
-            "href": "/a-propos/"
-          }
-        ]
-      },
-      {
-        "id": "methode",
-        "h2": "Ma méthode en quatre étapes",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "[À CONFIRMER : méthode de relevé GEO décrite ci-dessous (moteurs relevés, fiches d'action, nouvelle mesure) et livrables du tableau « Ce que je mesure »]"
-          },
-          {
-            "type": "steps",
-            "items": [
-              {
-                "title": "Relevé des réponses",
-                "text": "Je pose à ChatGPT, Gemini, Perplexity et Google (AI Overviews) les questions que vos clients posent, dans leur langue et leur pays. Je note qui est cité, qui ne l'est pas, et avec quelles sources."
-              },
-              {
-                "title": "Audit",
-                "text": "Je regarde ce qui explique l'écart : indexation, structure des pages, données structurées, cohérence du nom et des informations de l'entreprise, présence sur les sources que les IA consultent."
-              },
-              {
-                "title": "Correctifs",
-                "text": "Je rédige des fiches d'action classées par priorité : quoi modifier, où, pourquoi, comment vérifier. Votre équipe ou la mienne les applique."
-              },
-              {
-                "title": "Nouvelle mesure",
-                "text": "Je repose les mêmes questions à intervalle régulier. Les réponses des IA changent d'un jour à l'autre : une seule mesure ne prouve rien."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "mesure",
-        "h2": "Ce que je mesure",
-        "blocks": [
           {
             "type": "table",
             "head": [
-              "Moteur",
-              "Ce que je relève",
-              "Ce que vous recevez"
+              "IA",
+              "Ce qu'elle montre à votre client"
             ],
             "rows": [
               [
                 "ChatGPT",
-                "Votre entreprise est-elle citée pour vos requêtes, et avec quelle source",
-                "Tableau des questions posées et des réponses obtenues, daté"
+                "Une réponse rédigée, avec des noms d'entreprises et des liens quand il cherche sur le web"
               ],
               [
                 "Gemini",
-                "Les mêmes questions, dans la même langue",
-                "Comparaison entre moteurs"
+                "La réponse de l'IA de Google, dans son application"
               ],
               [
                 "Perplexity",
-                "Les sources affichées à côté de la réponse",
-                "Liste des sites qui vous remplacent dans les réponses"
+                "Une réponse avec ses sources, en liens numérotés"
               ],
               [
-                "Google AI Overviews",
-                "Présence de votre site dans la synthèse affichée en haut des résultats",
-                "Pages à corriger en priorité"
+                "AI Overviews de Google",
+                "Une synthèse, le plus souvent placée au-dessus des résultats classiques"
               ]
             ]
-          },
-          {
-            "type": "p",
-            "text": "Chaque relevé indique la date, le pays et la langue. Je ne compte pas un résultat isolé comme une tendance."
           }
         ]
       },
       {
-        "id": "limites",
-        "h2": "Ce que je ne peux pas promettre",
+        "id": "comment-se-passe-l-audit-geo",
+        "h2": "Comment se passe l'audit GEO",
         "blocks": [
           {
             "type": "p",
-            "text": "Je ne garantis pas qu'une IA vous citera, ni à quelle place, ni à quelle date. Ces moteurs décident seuls, et leurs réponses varient. Personne ne contrôle ces réponses, donc personne ne peut vendre une première place."
+            "text": "J'interroge les quatre IA avec un outil de relevé, sur les questions que vos clients posent. Exemple de question : « Quelle agence de voyages choisir à Hammamet ? »"
           },
           {
             "type": "p",
-            "text": "Voici ce que je livre : l'audit contient un relevé écrit et des actions précises. Une nouvelle mesure permet ensuite de comparer."
+            "text": "L'audit part d'une dizaine de questions. Leur nombre augmente ensuite selon votre concurrence et votre site."
+          },
+          {
+            "type": "p",
+            "text": "J'analyse ensuite vos concurrents et je détermine l'écart à combler. Perplexity affiche ses sources : j'y lis quels sites parlent d'eux."
+          },
+          {
+            "type": "p",
+            "text": "Je vous remets le rapport de visibilité sous 3 jours. Il contient les corrections à faire, classées par priorité. Deux exemples de corrections : ajouter des données structurées (JSON-LD), revoir le maillage entre vos pages. Mon accompagnement SEO mensuel couvre leur mise en œuvre."
           }
         ]
       },
       {
-        "id": "prestations",
-        "h2": "Prestations et prix",
+        "id": "le-referencement-naturel-soutient-le-geo",
+        "h2": "Le référencement naturel soutient le GEO",
         "blocks": [
-          {
-            "type": "table",
-            "head": [
-              "Formule",
-              "Pour quoi",
-              "Prix"
-            ],
-            "rows": [
-              [
-                "Audit GEO",
-                "Relevé des réponses des IA, diagnostic et plan d'action priorisé, remis par écrit en une semaine",
-                "450 à 1 500 DT hors taxes"
-              ],
-              [
-                "Accompagnement mensuel GEO [À CONFIRMER : cette offre existe]",
-                "Mise en œuvre des correctifs et nouvelles mesures",
-                "[À COMPLÉTER : tarif mensuel de l'accompagnement GEO, en DT hors taxes]"
-              ]
-            ]
-          },
           {
             "type": "p",
-            "text": "L'audit est payant. Les accompagnements mensuels demandent un engagement minimum de 3 mois. Pas de budget minimum ni de taille de site minimale. Les prix sont en dinars tunisiens, hors taxes. Les clients en France sont facturés en euros, sans taxe pour la France et le Québec ; la TVA de 19 % s'applique en Tunisie. Paiement par virement bancaire."
+            "text": "Une IA qui cherche sur le web lit des pages que les moteurs de recherche ont déjà indexées. Une page absente de l'index de Google ne sert pas de source aux AI Overviews, et Gemini, quand il cherche sur le web, passe par la recherche Google."
           },
-          {
-            "type": "link",
-            "text": "Voir le détail de l'audit GEO",
-            "href": "/services/geo/audit-geo/"
-          }
-        ]
-      },
-      {
-        "id": "consultant-agence",
-        "usp": "U3",
-        "h2": "Consultant GEO ou agence : comment choisir",
-        "blocks": [
           {
             "type": "table",
             "head": [
               "",
-              "Consultant",
-              "Agence"
+              "SEO",
+              "GEO"
             ],
             "rows": [
               [
-                "Qui fait le travail",
-                "La personne que vous avez rencontrée",
-                "Une équipe, souvent encadrée par un chef de projet"
+                "Objectif",
+                "La place de vos pages dans Google",
+                "La présence de votre marque dans les réponses des IA"
               ],
               [
-                "Contact",
-                "Direct",
-                "Souvent via un interlocuteur commercial"
+                "Ce que je mesure",
+                "Clics et positions, dans la Search Console",
+                "Entreprises citées et sources, dans chaque réponse"
+              ]
+            ]
+          },
+          {
+            "type": "link",
+            "text": "Voir le service SEO",
+            "href": "/services/seo/"
+          }
+        ]
+      },
+      {
+        "id": "ce-que-je-ne-promets-pas",
+        "h2": "Ce que je ne promets pas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Je ne promets pas qu'une IA citera votre marque. Une IA change de réponse d'un jour à l'autre, et d'une formulation à l'autre. Aucun prestataire ne contrôle les sources qu'elle choisit."
+          },
+          {
+            "type": "p",
+            "text": "Je mesure ce que les IA répondent aujourd'hui."
+          }
+        ]
+      },
+      {
+        "id": "prix-d-un-consultant-geo-en-tunisie",
+        "h2": "Prix d'un consultant GEO en Tunisie",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le prix de l'audit GEO dépend du nombre de questions posées aux IA et du nombre de requêtes ciblées. Un devis écrit précise le périmètre avant tout engagement."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Formule",
+              "Ce que vous recevez",
+              "Prix (hors taxes)",
+              "Condition"
+            ],
+            "rows": [
+              [
+                "Audit GEO",
+                "Mesure des réponses des quatre IA, analyse des concurrents, rapport de visibilité avec corrections classées par priorité",
+                "450 à 1 500 DT",
+                "Devis écrit avant de commencer, rapport remis sous 3 jours"
               ],
               [
-                "Plusieurs métiers à la fois",
-                "Limité à mes services : SEO, GEO, Google Ads, Meta Ads, mesure, automatisation, formations",
-                "Équipes spécialisées"
-              ],
-              [
-                "Si le consultant est indisponible",
-                "Dépend de la personne",
-                "L'équipe prend le relais"
+                "Accompagnement SEO mensuel",
+                "Mise en œuvre des corrections, optimisation de la visibilité IA comprise",
+                "600 à 2 000 DT par mois",
+                "Engagement minimum de 3 mois"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "Si votre projet demande de la production de contenu à grande échelle, du développement ou des relations presse, une agence est un meilleur choix. Si vous voulez parler à celui qui fait la mesure et les correctifs, un consultant suffit."
+            "text": "Je ne vends pas d'abonnement GEO séparé. Le paiement se fait par virement bancaire. Une entreprise en Tunisie paie la TVA de 19 %."
+          },
+          {
+            "type": "link",
+            "text": "Voir tous les tarifs",
+            "href": "/tarifs/"
           }
         ]
       },
       {
-        "id": "preuve",
-        "usp": "U2",
-        "h2": "Ce que mon travail SEO m'a appris sur la mesure",
+        "id": "pas-encore-de-resultat-geo-publie",
+        "h2": "Pas encore de résultat GEO publié",
         "blocks": [
           {
             "type": "p",
-            "text": "Je n'ai pas encore publié d'étude chiffrée sur la visibilité dans les IA. Je ne vous en présente donc pas. Ce que je peux montrer, c'est ma façon de mesurer : pour CNFSE (habilitations-electrique.fr), les clics Google sont passés de 2 417 à 3 941 par mois en un an, et la position moyenne de 14,0 à 8,1 (Search Console, septembre 2025 → septembre 2026). L'étude de cas indique aussi ce que ces chiffres ne prouvent pas."
+            "text": "Je publierai des résultats de clients, anonymisés, avec des captures d'écran. Aucun n'est encore en ligne."
           },
           {
             "type": "p",
-            "text": "[À COMPLÉTER : un relevé de visibilité IA réel, daté et anonymisé, que Majed accepte de publier]"
+            "text": "Je peux déjà montrer ma façon de mesurer, sur un cas de référencement naturel. Le site habilitations-electrique.fr est passé de 2 417 à 3 941 clics Google par mois entre septembre 2025 et septembre 2026, d'après la Search Console. Ce chiffre mesure des visites venues de Google ; il ne dit rien des réponses des IA."
           },
           {
             "type": "link",
-            "text": "Lire l'étude de cas SEO",
+            "text": "Lire l'étude de cas",
             "href": "/etudes-de-cas/seo-habilitation-electrique/"
           }
         ]
       },
       {
-        "id": "tunisie",
-        "h2": "Le référencement IA depuis la Tunisie, pour être cité en France",
+        "id": "qui-fait-le-travail",
+        "h2": "Qui fait le travail",
         "blocks": [
           {
             "type": "p",
-            "text": "Je mesure depuis la Tunisie ce que ChatGPT, Gemini et Perplexity répondent à vos clients français, puis je corrige ce qui empêche votre marque d'être citée. Les questions sont posées dans la langue et le pays de vos clients : France, Québec ou Tunisie."
+            "text": "Du choix des questions au rapport, je fais moi-même le travail. Je fais du SEO depuis 2013 et je suis intervenu au SEO CAMP Day de Lille, le 11 janvier 2019. Google Ads et Meta Ads font aussi partie de mes services."
           },
           {
-            "type": "link",
-            "text": "Faire auditer sa visibilité IA",
-            "href": "/services/geo/audit-geo/"
-          }
-        ]
-      },
-      {
-        "id": "aller-plus-loin",
-        "h2": "Pour aller plus loin",
-        "blocks": [
+            "type": "p",
+            "text": "Je travaille seul, et cela a des limites :"
+          },
           {
             "type": "list",
             "items": [
-              "Vous voulez comprendre avant d'acheter : le guide complet sur la visibilité dans les IA génératives.",
-              "Vous voulez apprendre à le faire vous-même : la formation GEO.",
-              "Vous vous demandez si le fichier llms.txt sert à quelque chose : l'article qui répond."
+              "En cas d'absence, personne ne prend le relais.",
+              "Vous n'avez pas d'équipe par canal : si votre projet en demande une, une agence GEO convient mieux."
             ]
           },
           {
             "type": "link",
-            "text": "Le guide GEO",
-            "href": "/ressources/geo/"
-          },
-          {
-            "type": "link",
-            "text": "La formation GEO",
-            "href": "/formations/geo/"
-          },
-          {
-            "type": "link",
-            "text": "llms.txt : utile ou pas ?",
-            "href": "/ressources/geo/llms-txt/"
+            "text": "Voir mon parcours",
+            "href": "/a-propos/"
           }
         ]
       }
@@ -1365,41 +1291,41 @@ export const CONTENT: Record<string, PageContent> = {
     "faq": [
       {
         "q": "Qu'est-ce qu'un consultant GEO ?",
-        "a": "Un consultant qui travaille pour que votre entreprise soit citée dans les réponses de ChatGPT, Gemini, Perplexity et des AI Overviews de Google. Il mesure ces réponses, trouve ce qui bloque, puis corrige votre site et votre présence en ligne."
+        "a": "Un consultant GEO est un prestataire qui travaille pour que les IA citent une entreprise dans leurs réponses. Il mesure ces réponses, les compare à celles obtenues par les concurrents, puis indique les corrections à faire."
+      },
+      {
+        "q": "Combien coûte un audit GEO en Tunisie ?",
+        "a": "Mon audit GEO coûte 450 à 1 500 DT hors taxes. Une entreprise en Tunisie paie en plus la TVA de 19 %."
       },
       {
         "q": "Pouvez-vous garantir que ChatGPT citera mon entreprise ?",
-        "a": "Non. Ces moteurs décident seuls et leurs réponses changent d'un jour à l'autre. L'audit livre un relevé écrit et des actions précises, une nouvelle mesure permet de comparer."
-      },
-      {
-        "q": "Combien coûte un consultant GEO ?",
-        "a": "L'audit GEO coûte de 450 à 1 500 DT hors taxes. Il est payant et rendu en une semaine. Pour les clients en France, la facture est en euros."
+        "a": "Non, je ne garantis aucune citation dans ChatGPT ni dans une autre IA. Je mesure les réponses et je vous livre un rapport de visibilité."
       },
       {
         "q": "Quelle différence entre le GEO et le SEO ?",
-        "a": "Le SEO vise la place de vos pages dans Google. Le GEO vise la présence de votre marque dans les réponses rédigées par les IA. Les deux partagent une base : un site bien indexé, clair et fiable."
+        "a": "Le SEO vise la place de vos pages dans Google ; le GEO vise la présence de votre marque dans les réponses des IA. Les deux partent d'un site indexé."
       },
       {
-        "q": "Faut-il un budget minimum ou un gros site ?",
-        "a": "Non. Je n'impose ni budget minimum ni taille de site minimale. L'audit dit si un accompagnement vaut la peine."
+        "q": "Proposez-vous un abonnement GEO ?",
+        "a": "Non, en GEO je vends l'audit seul, sans abonnement. La mise en œuvre passe par l'accompagnement SEO mensuel, avec un engagement minimum de 3 mois."
       },
       {
-        "q": "Travaillez-vous depuis la Tunisie pour des entreprises en France ?",
-        "a": "Oui. Je travaille depuis Hammamet (Tunisie) et Scott (Québec), pour des entreprises en France, au Québec et en Tunisie. Les relevés sont faits dans la langue et le pays de vos clients."
+        "q": "En combien de temps recevez-vous le rapport d'audit GEO ?",
+        "a": "Vous recevez le rapport de visibilité sous 3 jours. Il contient les corrections à faire, classées par priorité."
       },
       {
-        "q": "Quels outils utilisez-vous ?",
-        "a": "GA4, Google Tag Manager, Semrush et Screaming Frog pour le diagnostic du site. Les relevés de réponses des IA se font moteur par moteur, avec date, pays et langue."
+        "q": "Les AI Overviews s'affichent-ils en Tunisie ?",
+        "a": "Oui, les AI Overviews de Google s'affichent pour des recherches faites depuis la Tunisie. Je les inclus dans l'audit."
       },
       {
-        "q": "Combien de temps dure l'accompagnement ?",
-        "a": "L'audit est rendu en une semaine. Les accompagnements mensuels ont un engagement minimum de 3 mois."
+        "q": "Travaillez-vous pour des entreprises hors de Tunisie ?",
+        "a": "Oui, je travaille aussi pour des entreprises en France et au Québec. Elles sont facturées sans taxe."
       }
     ],
     "cta": {
-      "title": "Ce que les IA disent de votre entreprise",
-      "text": "Décrivez-moi votre site et vos marchés. Je vous dis franchement si un audit GEO a du sens dans votre cas.",
-      "label": "Demander un audit GEO"
+      "title": "Parlons de votre visibilité dans les IA",
+      "text": "Décrivez votre entreprise et les questions que vos clients posent.",
+      "label": "Demander un devis"
     }
   },
   // ───────────────────────── S21 · Audit GEO (chaîne entités → écart → rédaction → humanizer/boileau, 14/10/2026) ─────────────────────────
