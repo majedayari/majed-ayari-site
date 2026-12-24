@@ -3,6 +3,7 @@ import { sameAsOf, thing } from "@/lib/entities";
 import { formuleOffers, offerCatalog, offersOfPage } from "@/lib/offers";
 import { ogImage } from "@/lib/og";
 import { AD_CASES } from "@/lib/proofs";
+import { SERVICE_ENTITIES, type LinkedEntity } from "@/lib/serviceEntities";
 
 const postal = (o: (typeof OFFICES)[number]) => ({
   "@type": "PostalAddress",
@@ -91,14 +92,18 @@ export function pageJsonLd(p: SitePage) {
   // Si l'entité principale est déjà une page (WebPage, ProfilePage, CollectionPage, ContactPage), on n'ajoute pas un second nœud de page.
   const isPageType = ["WebPage", "ProfilePage", "CollectionPage", "ContactPage"].includes(main["@type"]);
   const about = aboutOf(p.about);
+  const linked = isPublished(p) ? SERVICE_ENTITIES[p.id] : undefined;
+  const toThing = (x: LinkedEntity) => ({ "@type": "Thing", name: x.name, sameAs: x.sameAs });
   const pageProps = {
     url: abs(p.url),
     inLanguage: "fr",
     isPartOf: { "@id": WEBSITE_ID },
     primaryImageOfPage: imageOf(p),
     breadcrumb: { "@id": `${abs(p.url)}#breadcrumb` },
-    ...(about && { about }),
-    ...(p.mentions.length && { mentions: p.mentions.map((m) => thing(m)) }),
+    // Pages de service rédigées : about et mentions viennent du rapport d'entités de la page (lib/serviceEntities.ts).
+    ...(linked
+      ? { about: linked.about.map(toThing), mentions: linked.mentions.map(toThing) }
+      : { ...(about && { about }), ...(p.mentions.length && { mentions: p.mentions.map((m) => thing(m)) }) }),
   };
   return {
     "@context": "https://schema.org",
