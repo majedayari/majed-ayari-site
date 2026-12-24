@@ -1,13 +1,21 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Mono, Inter, Lexend, Pacifico } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { SITE } from "@/lib/data";
 import { siteJsonLd } from "@/lib/jsonld";
 
-const lexend = Lexend({ subsets: ["latin"], variable: "--font-lexend", display: "swap" });
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
-const pacifico = Pacifico({ subsets: ["latin"], weight: "400", variable: "--font-pacifico", display: "swap" });
-const plex = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-plex", display: "swap" });
+// Polices auto-hébergées (public/fonts) : le build ne dépend pas de Google Fonts.
+const lexend = localFont({ src: "../public/fonts/lexend-latin.woff2", weight: "100 900", variable: "--font-lexend", display: "swap" });
+const inter = localFont({ src: "../public/fonts/inter-latin.woff2", weight: "100 900", variable: "--font-inter", display: "swap" });
+const pacifico = localFont({ src: "../public/fonts/pacifico-latin.woff2", weight: "400", variable: "--font-pacifico", display: "swap" });
+const plex = localFont({
+  src: [
+    { path: "../public/fonts/ibm-plex-mono-500-latin.woff2", weight: "500", style: "normal" },
+    { path: "../public/fonts/ibm-plex-mono-600-latin.woff2", weight: "600", style: "normal" },
+  ],
+  variable: "--font-plex",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
