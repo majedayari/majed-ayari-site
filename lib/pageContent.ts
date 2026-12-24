@@ -117,7 +117,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Meta Ads",
+            "text": "Consultant Meta Ads : publicité Facebook et Instagram",
             "href": "/services/meta-ads/"
           },
           {
@@ -2093,7 +2093,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Consultant Facebook Ads : le service",
+            "text": "Consultant Meta Ads en Tunisie : le service",
             "href": "/services/meta-ads/"
           }
         ]
@@ -2440,18 +2440,529 @@ export const CONTENT: Record<string, PageContent> = {
       "label": "Demander un audit"
     }
   },
-  // ───────────────────────── S40 · Meta Ads (chaîne entités → écart → rédaction → humanizer/boileau, 14/10/2026) ─────────────────────────
+  // ───────── S40 · Consultant Meta Ads en Tunisie (seo-contentX, entités + HCU, 24/12/2026 ; remplace l.ancien contenu S40 et la page N03 supprimée) ─────────
   S40: {
-    "answer": "Un consultant Meta Ads gère vos publicités sur Facebook et Instagram : il choisit à qui les montrer, ce qu'elles disent, et vérifie que les demandes reçues sont de vrais prospects. Je suis Majed Ayari. Je travaille depuis Hammamet (Tunisie) et Scott (Québec), pour des entreprises en France, au Québec et en Tunisie. Tarifs en dinars, hors taxes : gestion mensuelle de 400 à 1 500 DT par mois au forfait fixe, sans pourcentage sur votre budget publicitaire.",
+    "meta": "Consultant Meta Ads en Tunisie : publicité Facebook et Instagram, sponsoring, Pixel et suivi des demandes. Gestion de 400 à 1 500 DT par mois, forfait fixe.",
+    "answer": "Je suis Majed Ayari, consultant Meta Ads en Tunisie. Je travaille depuis Hammamet. Un consultant Meta Ads pilote vos campagnes de publicité sur Facebook et Instagram : objectif, ciblage, annonces et suivi des demandes. La gestion mensuelle coûte 400 à 1 500 DT par mois, hors taxes, au forfait fixe. Je ne prends aucun pourcentage sur votre budget publicitaire. Le compte publicitaire reste à votre nom. Je réponds sous 48 heures.",
     "sections": [
       {
-        "id": "canaux",
-        "usp": "U3",
-        "h2": "Meta Ads ou Google Ads : ce que chaque canal fait pour vous",
+        "id": "ce-que-fait-un-consultant-meta-ads",
+        "h2": "Ce que fait un consultant Meta Ads",
         "blocks": [
           {
             "type": "p",
-            "text": "Google capte une demande qui existe déjà : la personne tape ce qu'elle cherche. Meta crée la demande : votre annonce apparaît dans le fil de quelqu'un qui n'y pensait pas encore. Les deux ne se remplacent pas."
+            "text": "Meta Ads est la régie publicitaire de Meta, le groupe qui possède Facebook, Instagram, Messenger et WhatsApp. Vos annonces s'affichent dans le fil, les stories et les Reels de personnes qui ne cherchaient pas votre offre."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Activité",
+              "Ce que je regarde",
+              "Pourquoi"
+            ],
+            "rows": [
+              [
+                "Objectif de campagne",
+                "Ce que Meta doit obtenir : visites, demandes ou ventes",
+                "Meta optimise vers l'objectif choisi"
+              ],
+              [
+                "Ciblage",
+                "À qui l'annonce est montrée : zone, âge, audiences",
+                "Éviter de payer pour des personnes hors cible"
+              ],
+              [
+                "Annonces",
+                "Images, vidéos, textes et page de destination",
+                "Tester des messages (prix, délai, garantie), garder ce qui marche"
+              ],
+              [
+                "Suivi des conversions",
+                "Formulaires, appels, messages et achats",
+                "Piloter sur le résultat réel"
+              ],
+              [
+                "Reporting",
+                "Chiffres du mois, décisions prises, prochaine étape",
+                "Savoir ce que produit le budget"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Facebook Ads est l'ancien nom de Meta Ads : le groupe s'appelle Meta depuis 2021."
+          }
+        ]
+      },
+      {
+        "id": "l-audit-du-compte-publicitaire-premiere-",
+        "h2": "L'audit du compte publicitaire, première étape",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "L'audit dit où part votre budget et quoi corriger d'abord. Il est payant, sur devis, et je le rends en une semaine, par écrit."
+          },
+          {
+            "type": "p",
+            "text": "L'audit répond à quatre questions :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Objectif : que demande-t-on à Meta d'obtenir ?",
+              "Suivi : que compte le compte comme résultat, et combien de fois ?",
+              "Demandes : d'où viennent-elles, et lesquelles deviennent des clients ?",
+              "Dépense : quelles campagnes dépensent sans demande derrière ?"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Je vérifie le comptage avant de toucher aux campagnes. Meta optimise sur ce qu'on lui signale : un suivi faux lui apprend à chercher les mauvaises personnes."
+          }
+        ]
+      },
+      {
+        "id": "quel-objectif-de-campagne-choisir",
+        "h2": "Quel objectif de campagne choisir",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "L'objectif de campagne dit à Meta quelle action chercher. C'est le premier réglage que je contrôle."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Objectif dans Meta Ads",
+              "Ce que Meta cherche",
+              "Quand je le propose"
+            ],
+            "rows": [
+              [
+                "Notoriété",
+                "Montrer l'annonce au plus grand nombre",
+                "Lancement d'une marque, événement local"
+              ],
+              [
+                "Trafic",
+                "Des clics vers votre site web",
+                "Rarement seul : un clic n'est pas une demande"
+              ],
+              [
+                "Interactions",
+                "Mentions J'aime, commentaires, messages",
+                "Ouvrir des conversations sur Messenger ou WhatsApp"
+              ],
+              [
+                "Prospects",
+                "Des formulaires remplis, des messages ou des appels",
+                "Services, formation, vente aux entreprises (B2B)"
+              ],
+              [
+                "Ventes",
+                "Des achats sur votre boutique en ligne",
+                "Boutique dont le suivi des achats fonctionne"
+              ],
+              [
+                "Promotion de l'application",
+                "Des installations d'application",
+                "Si vous avez une application mobile"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Une campagne à l'objectif Trafic est optimisée pour le clic. Meta y cherche les personnes qui cliquent, sans regarder si elles achètent."
+          }
+        ]
+      },
+      {
+        "id": "ciblage-annonces-et-fatigue-creative",
+        "h2": "Ciblage, annonces et fatigue créative",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le ciblage dit à qui l'annonce est montrée. Sur Meta, il se règle à quatre niveaux :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Zone et profil : ville, pays, âge, langue.",
+              "Centres d'intérêt : Meta les déduit de l'activité des personnes, et les traite de plus en plus comme des suggestions.",
+              "Listes de clients et audiences similaires : vos clients actuels, ou des personnes qui leur ressemblent.",
+              "Retargeting : personnes qui ont déjà visité votre site ou votre page."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le retargeting relance les visiteurs qui sont partis sans demander ni acheter. Il a besoin d'un suivi qui fonctionne pour reconnaître ces visiteurs."
+          },
+          {
+            "type": "p",
+            "text": "Plusieurs messages sont testés en parallèle, puis comparés sur les demandes obtenues."
+          },
+          {
+            "type": "p",
+            "text": "La fatigue créative arrive quand les mêmes personnes voient la même annonce trop souvent : le taux de clic baisse et le coût monte. La répétition, nombre moyen de fois où une personne a vu l'annonce, indique quand remplacer un visuel."
+          }
+        ]
+      },
+      {
+        "id": "suivi-des-conversions-pixel-meta-api-con",
+        "h2": "Suivi des conversions : Pixel Meta, API Conversions, WhatsApp",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le Pixel Meta est un petit code installé sur votre site. Le Pixel signale à Meta qu'un visiteur a rempli un formulaire ou payé une commande."
+          },
+          {
+            "type": "p",
+            "text": "L'API Conversions envoie la même information depuis votre serveur, sans passer par le navigateur du visiteur. Les deux se complètent : des navigateurs comme Safari et Firefox limitent ce que le Pixel enregistre. Le refus du visiteur dans le bandeau de cookies s'applique au Pixel comme à l'API Conversions."
+          },
+          {
+            "type": "p",
+            "text": "J'ai mis en place le suivi des appels et de WhatsApp chez des clients. Si vos prospects vous écrivent plutôt que de remplir un formulaire, ce suivi compte autant que le Pixel."
+          },
+          {
+            "type": "link",
+            "text": "Suivi des conversions : le service",
+            "href": "/services/mesure-conversions/"
+          }
+        ]
+      },
+      {
+        "id": "formulaire-instantane-page-de-destinatio",
+        "h2": "Formulaire instantané, page de destination ou WhatsApp",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La génération de leads sur Meta passe par trois chemins. Un lead est une demande laissée par un prospect : un formulaire, un appel ou un message."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Format",
+              "Comment ça marche",
+              "À vérifier avant de choisir"
+            ],
+            "rows": [
+              [
+                "Formulaire instantané (Lead Ad)",
+                "Un formulaire s'ouvre dans Facebook ou Instagram, sans quitter l'application",
+                "Les demandes sont-elles assez sérieuses pour que votre équipe les rappelle ?"
+              ],
+              [
+                "Page de destination",
+                "La personne arrive sur une page de votre site et remplit le formulaire",
+                "Votre page est-elle claire et rapide sur téléphone ?"
+              ],
+              [
+                "WhatsApp ou Messenger",
+                "La personne ouvre une conversation avec vous",
+                "Quelqu'un peut-il répondre dans la journée ?"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le bon chemin dépend de la façon dont vos clients vous contactent aujourd'hui, et de ce que votre équipe sait traiter."
+          },
+          {
+            "type": "link",
+            "text": "Envoyer les leads Meta sur WhatsApp",
+            "href": "/ressources/meta-ads/leads-meta-whatsapp/"
+          }
+        ]
+      },
+      {
+        "id": "ma-methode-en-quatre-etapes",
+        "h2": "Ma méthode en quatre étapes",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Audit : état des lieux du compte publicitaire, rendu en une semaine.",
+              "Mesure : chaque demande comptée une fois, au bon endroit (formulaire, appel, message WhatsApp).",
+              "Pilotage : le critère est le coût d'une demande utile.",
+              "Transfert : je vous explique ce que je fais, pour que vous puissiez reprendre la main."
+            ]
+          },
+          {
+            "type": "link",
+            "text": "Ma méthode de travail",
+            "href": "/methode/"
+          }
+        ]
+      },
+      {
+        "id": "tarifs-d-un-consultant-meta-ads-en-tunis",
+        "h2": "Tarifs d'un consultant Meta Ads en Tunisie",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un devis écrit précise le périmètre avant tout engagement."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Formule",
+              "Ce que vous recevez",
+              "Prix (hors taxes)",
+              "Condition"
+            ],
+            "rows": [
+              [
+                "Gestion mensuelle",
+                "Pilotage continu des campagnes Facebook et Instagram",
+                "400 à 1 500 DT par mois, forfait fixe",
+                "Engagement minimum de 3 mois"
+              ],
+              [
+                "Mise en place du suivi des conversions",
+                "Mesure des formulaires, appels et messages",
+                "600 à 1 600 DT",
+                "Ponctuel"
+              ],
+              [
+                "Mission à la journée",
+                "Intervention ponctuelle sur le compte",
+                "500 DT par jour",
+                "Sur devis"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Mon forfait ne change pas si votre investissement publicitaire augmente. Le budget des annonces, payé à Meta, s'ajoute à ces prix. Je n'impose aucun budget minimum."
+          },
+          {
+            "type": "p",
+            "text": "Une entreprise en Tunisie paie la TVA de 19 %. Une entreprise en France ou au Québec est facturée sans taxe."
+          },
+          {
+            "type": "link",
+            "text": "Tous les tarifs",
+            "href": "/tarifs/"
+          }
+        ]
+      },
+      {
+        "id": "sponsoring-facebook-en-tunisie-booster-o",
+        "h2": "Sponsoring Facebook en Tunisie : booster ou lancer une campagne",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "En Tunisie, on dit « sponsoring Facebook » pour parler de publicité Meta. Le mot recouvre deux gestes différents."
+          },
+          {
+            "type": "table",
+            "head": [
+              "",
+              "Bouton « Booster la publication »",
+              "Campagne dans le Gestionnaire de publicités"
+            ],
+            "rows": [
+              [
+                "Où ça se règle",
+                "Depuis la page Facebook ou le compte Instagram",
+                "Dans l'outil publicitaire de Meta"
+              ],
+              [
+                "Objectif",
+                "Surtout des mentions J'aime, des vues et des messages",
+                "Au choix : prospects, ventes, trafic, notoriété"
+              ],
+              [
+                "Ciblage",
+                "Zone, âge et centres d'intérêt",
+                "Tous les réglages, dont le retargeting"
+              ],
+              [
+                "Annonces",
+                "Une publication existante",
+                "Plusieurs annonces testées en parallèle"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Booster une publication suffit pour faire voir une annonce d'événement à vos abonnés. Pour obtenir des demandes ou des ventes, je passe par une campagne dans le Gestionnaire de publicités, avec un objectif choisi et un suivi par le Pixel."
+          },
+          {
+            "type": "p",
+            "text": "Vos clients tunisiens écrivent en français, en arabe ou dans un mélange des deux. L'annonce reprend la langue de la personne visée."
+          }
+        ]
+      },
+      {
+        "id": "exemple-en-e-commerce-un-compte-meta-ads",
+        "h2": "Exemple en e-commerce : un compte Meta Ads",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ce relevé vient du compte Meta Ads d'un de mes clients, une boutique en ligne de cosmétiques. Le client reste anonyme, et le graphique est établi à partir des données du compte."
+          },
+          {
+            "type": "p",
+            "text": "En juin 2026, 77 % du budget tournait sur des campagnes à l'objectif Trafic. J'ai décidé de passer le compte à l'objectif Ventes : les premières campagnes Ventes ont démarré à la mi-juin, et les dernières campagnes Trafic se sont arrêtées début août. En juin puis en octobre 2026, la dépense est proche : 6 234 puis 6 472 dollars. Les clics vers le site sont passés de 16 051 à 13 980. Les achats que Meta attribue aux annonces sont passés de 38 à 606."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/meta-ads-boutique-cosmetiques-juin-octobre.svg",
+            "alt": "Graphique : dépense, clics vers le site et achats attribués d'une boutique en ligne de cosmétiques, juin et octobre 2026",
+            "width": 960,
+            "height": 440,
+            "caption": "Données Meta Ads du compte, relevé du 24 décembre 2026. Client anonymisé. Achats attribués par Meta à ses annonces, selon sa propre mesure."
+          },
+          {
+            "type": "p",
+            "text": "Cet écart ne vient pas du seul changement d'objectif. Voici les limites de la comparaison :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Attribution : ces achats sont ceux que Meta s'attribue. Ils ne se comparent pas ligne à ligne avec les commandes de la boutique.",
+              "Point de départ : en juin, 22 des 38 achats venaient déjà des campagnes Trafic.",
+              "Progression : la hausse a continué après le changement, avec 148 achats en août puis 350 en septembre.",
+              "Structure : de nouvelles campagnes Ventes ont été lancées fin juillet, dont une campagne de retargeting qui a pris le relais de celle à l'objectif Trafic.",
+              "Promotions : une campagne de rabais hebdomadaires tournait en octobre.",
+              "Saison : juin et octobre ne sont pas la même période de vente."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ces chiffres décrivent ce compte ; ils ne prédisent rien pour le vôtre."
+          }
+        ]
+      },
+      {
+        "id": "exemple-en-generation-de-leads-un-compte",
+        "h2": "Exemple en génération de leads : un compte Meta Ads",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Je travaille aussi en génération de leads. Ce second relevé vient du compte Meta Ads d'un de mes clients, une entreprise de traitement de l'eau. Le client reste anonyme. Ici, le résultat compté est un lead : une demande envoyée par formulaire."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Mois (2026)",
+              "Dépense (dollars)",
+              "Leads comptés par Meta",
+              "Coût par lead (dollars)"
+            ],
+            "rows": [
+              [
+                "Janvier",
+                "514",
+                "15",
+                "34"
+              ],
+              [
+                "Février",
+                "464",
+                "24",
+                "19"
+              ],
+              [
+                "Mars",
+                "789",
+                "19",
+                "42"
+              ],
+              [
+                "Avril",
+                "911",
+                "81",
+                "11"
+              ],
+              [
+                "Mai",
+                "1 166",
+                "99",
+                "12"
+              ],
+              [
+                "Juin",
+                "1 066",
+                "64",
+                "17"
+              ],
+              [
+                "Juillet",
+                "1 001",
+                "65",
+                "15"
+              ],
+              [
+                "Août",
+                "997",
+                "64",
+                "16"
+              ],
+              [
+                "Septembre",
+                "1 215",
+                "78",
+                "16"
+              ],
+              [
+                "Octobre",
+                "1 019",
+                "63",
+                "16"
+              ],
+              [
+                "Novembre",
+                "1 483",
+                "57",
+                "26"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "De janvier à novembre 2026, le compte a reçu 629 leads pour 10 625 dollars, soit 17 dollars par lead."
+          },
+          {
+            "type": "p",
+            "text": "Trois limites :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Comptage : ces leads sont ceux que Meta compte. Leur qualification se vérifie chez le client, pas dans Meta.",
+              "Variations : le coût par lead a varié de 11 à 42 dollars selon les mois.",
+              "Équipe : l'équipe du client lance aussi ses propres campagnes sur ce compte."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quand-meta-ads-ne-passe-pas-en-premier",
+        "h2": "Quand Meta Ads ne passe pas en premier",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Je ne promets ni nombre de leads, ni coût par lead, ni délai de résultat. Certaines situations demandent d'abord autre chose :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Personne ne peut répondre aux demandes dans la journée : une demande qui attend refroidit.",
+              "Aucune annonce ni aucun visuel n'est disponible, et personne ne peut en produire.",
+              "L'offre n'est pas claire : mieux vaut la préciser avant de payer pour la montrer.",
+              "Vos clients cherchent déjà votre service sur Google : Google Ads passe alors en premier."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "meta-ads-et-google-ads",
+        "h2": "Meta Ads et Google Ads",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Google capte une demande qui existe déjà : la personne tape ce qu'elle cherche. Meta crée la demande : votre annonce apparaît dans le fil de quelqu'un qui n'y pensait pas encore."
           },
           {
             "type": "table",
@@ -2480,274 +2991,134 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "p",
-            "text": "Ce sont des repères généraux sur les deux plateformes, pas des mesures. Je pilote Google Ads et Meta Ads. Si Google suffit à votre besoin, je vous le dis plutôt que d'ouvrir un second canal."
+            "text": "Je pilote les deux canaux. Si Google suffit à votre besoin, je vous le dis plutôt que d'ouvrir un second canal."
           },
           {
             "type": "link",
-            "text": "Google Ads ou Facebook Ads : comment choisir",
+            "text": "Google Ads ou Facebook Ads : lequel choisir",
             "href": "/ressources/google-ads/google-ads-ou-facebook-ads/"
           },
           {
             "type": "link",
-            "text": "Consultant Google Ads : le service complet",
+            "text": "Consultant Google Ads en Tunisie : le service",
             "href": "/services/google-ads/"
           }
         ]
       },
       {
-        "id": "methode",
-        "usp": "U1",
-        "h2": "Ma façon de travailler : mesurer avant de dépenser",
+        "id": "meta-ads-et-referencement-naturel-seo",
+        "h2": "Meta Ads et référencement naturel (SEO)",
         "blocks": [
           {
             "type": "p",
-            "text": "Ma règle est la même pour tous les canaux : je mesure avant de dépenser. Avant de changer une audience ou une annonce, je veux savoir ce que le compte compte comme un résultat, et si ce résultat est un vrai client."
-          },
-          {
-            "type": "steps",
-            "items": [
-              {
-                "title": "Audit payant, rendu en une semaine",
-                "text": "Un état des lieux du compte publicitaire. Il répond à des questions simples : que compte Meta comme résultat ? D'où viennent les demandes ? Lesquelles deviennent des clients ?"
-              },
-              {
-                "title": "Mesure",
-                "text": "C'est la méthode que j'ai éprouvée sur Google Ads, appliquée à Meta : chaque demande doit être comptée une fois, au bon endroit (formulaire, appel, message WhatsApp)."
-              },
-              {
-                "title": "Pilotage",
-                "text": "Le critère est le coût d'une demande utile, pas celui d'un clic."
-              },
-              {
-                "title": "Transfert",
-                "text": "Le compte publicitaire reste à votre nom. Je vous explique ce que je fais, pour que vous puissiez reprendre la main si vous le décidez."
-              }
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Le détail dépend de votre compte, et se fixe avec vous après l'audit."
-          },
-          {
-            "type": "link",
-            "text": "Voir ma méthode",
-            "href": "/methode/"
-          }
-        ]
-      },
-      {
-        "id": "mesure",
-        "h2": "Mesurer des leads qualifiés : Pixel, API Conversions et WhatsApp",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Selon les repères généraux de la plateforme, un lead est une demande laissée par un prospect : un formulaire, un appel, un message. Un lead qualifié correspond à un client possible. Meta ne fait pas la différence tout seul : il optimise sur ce qu'on lui signale."
-          },
-          {
-            "type": "p",
-            "text": "Le Pixel Meta est un petit code installé sur votre site. Il signale à Meta qu'un visiteur a rempli un formulaire. L'API Conversions envoie la même information depuis votre serveur. Si ces signaux sont faux ou incomplets, la plateforme apprend à partir de mauvaises données."
-          },
-          {
-            "type": "p",
-            "text": "Sur Google Ads, j'ai vu l'écart que cela peut créer. Un suivi qui compte comme demandes des appels ou des clics sans suite fausse le coût par lead. C'est pourquoi je vérifie le comptage avant de toucher aux campagnes."
-          },
-          {
-            "type": "p",
-            "text": "Deux mots utiles. Le CRM est l'outil où vous notez vos contacts et vos ventes. Le consentement est l'accord que le visiteur donne ou refuse dans le bandeau des cookies : il limite ce que le Pixel peut enregistrer. La même méthode s'applique à Meta, que vous ayez un CRM ou un simple tableur de demandes."
-          },
-          {
-            "type": "p",
-            "text": "J'ai aussi mis en place le suivi des appels et de WhatsApp chez des clients. Si vos prospects vous écrivent plutôt que de remplir un formulaire, ce suivi compte autant que le Pixel."
-          },
-          {
-            "type": "link",
-            "text": "Mon service de suivi des conversions",
-            "href": "/services/mesure-conversions/"
-          }
-        ]
-      },
-      {
-        "id": "lead-ads",
-        "h2": "Lead Ads, page de destination ou WhatsApp : choisir où arrive la demande",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Il y a trois façons courantes de recueillir une demande avec Meta. Chacune a un avantage et un coût. Aucune ne l'emporte à tous les coups."
+            "text": "Le référencement naturel complète la publicité Meta : une personne qui a vu votre annonce peut ensuite taper votre nom dans Google avant de vous contacter."
           },
           {
             "type": "table",
             "head": [
-              "Format",
-              "Comment ça marche",
-              "À vérifier avant de choisir"
+              "",
+              "Meta Ads",
+              "Référencement naturel (SEO)"
             ],
             "rows": [
               [
-                "Lead Ad",
-                "Un formulaire s'ouvre dans Facebook ou Instagram, sans quitter l'application",
-                "Les demandes sont-elles assez sérieuses pour que votre équipe les rappelle ?"
+                "Ce que vous payez",
+                "La diffusion des annonces",
+                "Le travail sur le site, pas le clic"
               ],
               [
-                "Page de destination",
-                "La personne arrive sur une page de votre site et remplit le formulaire",
-                "Votre page est-elle claire et rapide sur téléphone ?"
+                "Délai d'apparition",
+                "Dès que Meta approuve les annonces",
+                "Après indexation et classement des pages"
               ],
               [
-                "WhatsApp",
-                "La personne ouvre une conversation avec vous",
-                "Quelqu'un peut-il répondre dans la journée ?"
+                "Quand vous arrêtez",
+                "Les annonces disparaissent",
+                "Les pages restent en ligne ; leur classement peut évoluer"
+              ],
+              [
+                "Ce que la personne fait",
+                "Elle découvre votre offre",
+                "Elle cherche déjà une réponse"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "Le bon choix dépend de la façon dont vos clients vous contactent aujourd'hui, et de ce que votre équipe sait traiter. Un guide pas à pas explique comment envoyer les leads Meta sur WhatsApp."
+            "text": "Les deux canaux s'échangent des données. Les messages d'annonce qui amènent des demandes donnent des sujets de pages. Les pages les plus visitées du site donnent des audiences de retargeting."
+          },
+          {
+            "type": "p",
+            "text": "Je fais du SEO depuis 2013, et je peux piloter les deux canaux pour le même client, dans une seule stratégie."
           },
           {
             "type": "link",
-            "text": "Envoyer les leads Meta sur WhatsApp en 5 minutes",
-            "href": "/ressources/meta-ads/leads-meta-whatsapp/"
+            "text": "Consultant SEO en Tunisie : le service",
+            "href": "/services/seo/"
           }
         ]
       },
       {
-        "id": "creas",
-        "h2": "Annonces, ciblage et fatigue créative : ce qu'il faut surveiller",
+        "id": "consultant-meta-ads-ou-agence",
+        "h2": "Consultant Meta Ads ou agence",
         "blocks": [
           {
             "type": "p",
-            "text": "Sur Meta, l'annonce fait une grande part du résultat. Les concurrents que j'ai relus le disent aussi : plusieurs insistent sur les créas et sur la qualité des données envoyées à la plateforme. Cela donne trois questions à poser à n'importe quel consultant, moi compris :"
+            "text": "Posez ces questions à un consultant comme à une agence."
           },
-          {
-            "type": "list",
-            "items": [
-              "Ciblage : à qui l'annonce est-elle montrée, et pourquoi ces personnes plutôt que d'autres ?",
-              "Annonces : combien de messages différents sont testés, et comment décide-t-on lequel garder ?",
-              "Fatigue créative : que se passe-t-il quand les mêmes visuels tournent depuis des semaines, et à quel moment les remplace-t-on ?"
-            ]
-          },
-          {
-            "type": "p",
-            "text": "La rentabilité se juge à la fin sur vos propres chiffres : ce que le compte coûte, et ce que les demandes rapportent. Sur Google Ads, cet écart se lisait dans les chiffres du client, pas dans ceux affichés par la plateforme."
-          },
-          {
-            "type": "p",
-            "text": "Côté visuels, la question est simple : en avez-vous déjà, et qui peut en produire d'autres ?"
-          }
-        ]
-      },
-      {
-        "id": "quand-attendre",
-        "h2": "Quand Meta Ads ne passe pas en premier",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Je n'impose ni budget minimum ni taille d'entreprise. Mais certaines situations demandent d'abord autre chose :"
-          },
-          {
-            "type": "list",
-            "items": [
-              "Personne ne peut répondre aux demandes dans la journée : une demande qui attend refroidit.",
-              "Aucune annonce ni aucun visuel n'est disponible, et personne ne peut en produire.",
-              "L'offre n'est pas claire : mieux vaut la préciser avant de payer pour la montrer.",
-              "Vos clients cherchent déjà votre service sur Google : Google Ads peut passer en premier."
-            ]
-          },
-          {
-            "type": "p",
-            "text": "On en discute au premier échange."
-          }
-        ]
-      },
-      {
-        "id": "tarifs",
-        "h2": "Tarifs",
-        "blocks": [
           {
             "type": "table",
             "head": [
-              "Formule",
-              "Pour quoi",
-              "Prix"
+              "Question à poser",
+              "Consultant",
+              "Agence"
             ],
             "rows": [
               [
-                "Gestion Meta Ads mensuelle",
-                "Pilotage continu des campagnes",
-                "400 à 1 500 DT par mois, forfait fixe"
+                "Qui pilote votre compte ?",
+                "Moi, la personne à qui vous avez parlé",
+                "À demander : une équipe, avec parfois un chef de projet entre vous et le compte"
               ],
               [
-                "Mise en place du suivi des conversions",
-                "Mesure des formulaires, appels et messages",
-                "600 à 1 600 DT"
+                "Qui produit les visuels ?",
+                "Vous ou votre prestataire, à préciser au devis",
+                "À demander : certaines agences ont un studio"
               ],
               [
-                "Taux journalier",
-                "Travail à la journée",
-                "500 DT par jour"
+                "Plusieurs réseaux sociaux en parallèle",
+                "Limités à une personne",
+                "Équipes par canal possibles"
+              ],
+              [
+                "Rémunération",
+                "Forfait fixe, sans pourcentage du budget",
+                "À demander : forfait ou pourcentage du budget"
               ]
             ]
           },
           {
-            "type": "p",
-            "text": "Prix en dinars tunisiens, hors taxes. Les clients de France sont facturés en euros, sans taxe. Pour la Tunisie, la TVA est de 19 %. Je ne prends aucun pourcentage sur votre budget publicitaire, et il n'y a pas de budget minimum. Le budget des annonces s'ajoute à ma gestion. L'accompagnement mensuel demande un engagement de 3 mois. L'audit est payant et rendu en une semaine. Paiement par virement bancaire."
-          },
-          {
-            "type": "p",
-            "text": "Ces prix valent aussi pour Facebook Ads : c'est le même travail sur le même compte."
-          },
-          {
             "type": "link",
-            "text": "Voir tous les tarifs",
-            "href": "/tarifs/"
+            "text": "Consultant ou agence : comment choisir",
+            "href": "/ressources/choisir/freelance-ou-agence-seo/"
           }
         ]
       },
       {
-        "id": "preuve",
-        "usp": "U1",
-        "h2": "Ma preuve de méthode",
+        "id": "qui-pilote-votre-compte",
+        "h2": "Qui pilote votre compte",
         "blocks": [
           {
             "type": "p",
-            "text": "Je n'ai pas encore publié d'étude de cas Meta Ads. Ce que je peux montrer, c'est la même méthode de mesure appliquée à Google Ads, et je ne mets pas ces chiffres au compte de Meta."
-          },
-          {
-            "type": "p",
-            "text": "Le même compte perdait aussi de l'argent le week-end : 16 % du budget pour 10 % des conversions, avec 16 appels en 30 jours dont un seul qualifié. Limites : juillet est un creux saisonnier (vacances de la construction), ce qui flatte la comparaison août/juillet, et les contrats viennent de tous les canaux du client, pas seulement de Google Ads. L'étude de cas détaille ces limites."
-          },
-          {
-            "type": "p",
-            "text": "[À COMPLÉTER : étude de cas Meta Ads publiable, avec accord du client, période et source des chiffres.]"
-          }
-        ]
-      },
-      {
-        "id": "tunisie",
-        "h2": "Depuis la Tunisie, pour la France et le Québec",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "En Tunisie, on parle de sponsoring Facebook ; en France, de campagnes de génération de leads. Je pilote les deux depuis la Tunisie, avec la même mesure des prospects qualifiés. Je travaille aussi depuis Scott, au Québec."
+            "text": "Je pilote moi-même votre compte, de l'audit au rapport mensuel. Je suis consultant en marketing digital : SEO, GEO, Google Ads et Meta Ads. Je gère des comptes Meta Ads depuis 2022. Ma règle est la même sur chaque canal : mesurer avant de dépenser."
           },
           {
             "type": "link",
-            "text": "Sponsoring Facebook en Tunisie",
-            "href": "/tunisie/sponsoring-facebook/"
-          }
-        ]
-      },
-      {
-        "id": "formation",
-        "h2": "Vous préférez gérer vous-même ?",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Je propose aussi une formation Meta Ads orientée génération de leads, d'une journée."
+            "text": "Parcours de Majed Ayari",
+            "href": "/a-propos/"
           },
           {
             "type": "link",
-            "text": "Formation Meta Ads lead gen",
+            "text": "Formation Meta Ads",
             "href": "/formations/meta-ads/"
           }
         ]
@@ -2756,39 +3127,39 @@ export const CONTENT: Record<string, PageContent> = {
     "faq": [
       {
         "q": "Quelle est la différence entre Facebook Ads et Meta Ads ?",
-        "a": "Aucune sur le fond. Meta est le nom du groupe qui possède Facebook et Instagram, et une même campagne peut s'afficher sur les deux. J'emploie les deux appellations parce que les gens cherchent avec l'une ou l'autre."
+        "a": "Facebook Ads et Meta Ads désignent le même outil publicitaire. Meta est le nom du groupe qui possède Facebook et Instagram, et une même campagne peut s'afficher sur les deux."
       },
       {
-        "q": "Combien coûte un consultant Meta Ads ?",
-        "a": "La gestion mensuelle coûte de 400 à 1 500 DT par mois au forfait fixe, hors taxes. Je ne prends aucun pourcentage sur votre budget publicitaire. Le budget des annonces s'ajoute à ce forfait."
+        "q": "Combien coûte un consultant Meta Ads en Tunisie ?",
+        "a": "Ma gestion mensuelle coûte 400 à 1 500 DT par mois, hors taxes, au forfait fixe. Le budget des annonces payé à Meta s'ajoute."
       },
       {
-        "q": "Faut-il un budget minimum ?",
-        "a": "Non, je n'en impose pas. Nous fixons ensemble le budget qui a du sens pour votre offre et votre équipe."
+        "q": "Faut-il un budget publicitaire minimum ?",
+        "a": "Non, je n'impose aucun budget publicitaire minimum. Nous fixons ensemble le budget qui a du sens pour votre offre et votre équipe."
       },
       {
         "q": "Le compte publicitaire est-il à mon nom ?",
-        "a": "Oui. Le compte reste à votre nom, et je vous explique ce que je fais pour que vous puissiez reprendre la main."
+        "a": "Oui, le compte publicitaire reste à votre nom. Vous m'ajoutez comme utilisateur et vous pouvez retirer mes accès à tout moment."
       },
       {
-        "q": "Combien de temps dure l'engagement ?",
-        "a": "Trois mois minimum pour les accompagnements mensuels. L'audit est payant et rendu en une semaine."
+        "q": "Quelle différence entre sponsoring et publicité Facebook ?",
+        "a": "Le sponsoring est le mot courant en Tunisie pour la publicité Facebook. Il désigne souvent le bouton « Booster la publication », alors qu'une campagne complète se règle dans le Gestionnaire de publicités."
       },
       {
         "q": "Pouvez-vous envoyer mes leads sur WhatsApp ?",
-        "a": "Oui, c'est possible. J'ai mis en place le suivi des appels et de WhatsApp chez des clients. Un guide détaille la méthode pas à pas."
+        "a": "Oui, une campagne Meta peut ouvrir une conversation WhatsApp. Votre équipe doit pouvoir y répondre dans la journée."
       },
       {
-        "q": "Qu'est-ce qu'un lead qualifié ?",
-        "a": "Un lead est une demande laissée par un prospect : formulaire, appel ou message. Il est qualifié s'il correspond à un client possible pour vous. C'est vous qui définissez ce critère, je m'occupe de le mesurer."
+        "q": "Combien de temps dure l'engagement ?",
+        "a": "La gestion mensuelle demande un engagement minimum de 3 mois. L'audit et la mise en place du suivi sont ponctuels."
       },
       {
-        "q": "Travaillez-vous depuis la Tunisie pour la France ou le Québec ?",
-        "a": "Oui. Je travaille depuis Hammamet et depuis Scott, au Québec, pour des entreprises en Tunisie, en France et au Québec."
+        "q": "Travaillez-vous pour des entreprises hors de Tunisie ?",
+        "a": "Oui, je travaille aussi pour des entreprises en France et au Québec. Elles sont facturées sans taxe."
       },
       {
         "q": "Promettez-vous un nombre de leads ou un coût par lead ?",
-        "a": "Non. Je ne promets pas de résultat chiffré. Cette page décrit ce que je fais, pas ce que vous obtiendrez."
+        "a": "Non, je ne promets aucun résultat chiffré. Cette page décrit ce que je fais, pas ce que vous obtiendrez."
       }
     ],
     "cta": {
@@ -2935,7 +3306,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Voir mon travail sur Meta Ads",
+            "text": "Consultant Meta Ads en Tunisie",
             "href": "/services/meta-ads/"
           }
         ]

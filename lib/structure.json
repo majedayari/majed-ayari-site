@@ -548,14 +548,19 @@
    "label": "Meta Ads",
    "silo": "/services/meta-ads/",
    "url": "/services/meta-ads/",
-   "h1": "Meta Ads pour générer des leads qualifiés (pas du « boost »)",
+   "h1": "Consultant Meta Ads en Tunisie : publicité Facebook et Instagram, ciblage et suivi des demandes",
    "pageType": "Service (pilier silo)",
-   "primaryQuery": "consultant facebook ads",
+   "primaryQuery": "consultant meta ads",
    "queries": [
-    "freelance meta ads",
-    "expert facebook ads",
-    "publicité facebook instagram leads",
-    "consultant meta ads tunisie"
+    "consultant facebook ads",
+    "sponsoring facebook tunisie",
+    "publicité meta",
+    "gestion meta ads",
+    "expert meta ads",
+    "agence meta ads",
+    "prix sponsoring facebook tunisie",
+    "publicité facebook tunisie",
+    "gestion meta ads depuis la tunisie"
    ],
    "cluster": "Services Meta Ads",
    "intent": "commerciale",
@@ -578,10 +583,10 @@
    "lock": "",
    "status": "squelette",
    "tunisie": {
-    "title": "Meta Ads : du sponsoring tunisien aux campagnes de leads en France",
-    "text": "En Tunisie, on parle de sponsoring Facebook ; en France, de campagnes de génération de leads. Je pilote les deux depuis la Tunisie, avec la même mesure des prospects qualifiés.",
-    "query": "consultant meta ads tunisie",
-    "link": "N03"
+    "title": "Vous êtes en France et cherchez un consultant Meta Ads en Tunisie ?",
+    "text": "Je pilote vos campagnes Facebook et Instagram depuis Hammamet. Elles tournent sur votre compte publicitaire, ciblées sur la France, avec la même mesure des demandes.",
+    "query": "gestion meta ads depuis la tunisie",
+    "link": "S30"
    }
   },
   {
@@ -2271,45 +2276,6 @@
     "text": "Je ne suis pas une agence : vous travaillez directement avec moi, depuis Hammamet, sans intermédiaire ni chef de projet. Pour une entreprise française, la mesure se fait sur Google.fr, dans votre propre Search Console.",
     "query": "agence seo tunisie pour entreprise française",
     "link": "S10"
-   }
-  },
-  {
-   "id": "N03",
-   "label": "Sponsoring Facebook en Tunisie",
-   "silo": "/tunisie/",
-   "url": "/tunisie/sponsoring-facebook/",
-   "h1": "Sponsoring Facebook en Tunisie : des prospects, pas seulement des mentions J'aime",
-   "pageType": "Service (marché Tunisie)",
-   "primaryQuery": "sponsoring facebook tunisie",
-   "queries": [
-    "prix sponsoring facebook tunisie",
-    "publicité facebook tunisie",
-    "agence sponsoring facebook tunisie"
-   ],
-   "cluster": "Tunisie",
-   "intent": "commerciale",
-   "personas": [
-    "EXP",
-    "STA"
-   ],
-   "about": "Meta Ads",
-   "mentions": [
-    "Facebook",
-    "Instagram",
-    "WhatsApp",
-    "dinar tunisien"
-   ],
-   "schema": "Service + Offer + FAQPage + BreadcrumbList",
-   "inbound": "N01, S40",
-   "gap": "DataForSEO 05/10 : 90 + 20 + 20/mois.",
-   "priority": "P2",
-   "lock": "",
-   "status": "squelette",
-   "tunisie": {
-    "title": "Le sponsoring tunisien, les campagnes de leads en France",
-    "text": "Je pilote depuis la Tunisie le sponsoring Facebook des entreprises tunisiennes et les campagnes de génération de leads Meta pour la France.",
-    "query": "agence sponsoring facebook tunisie",
-    "link": "S40"
    }
   },
   {

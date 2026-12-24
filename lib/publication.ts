@@ -9,6 +9,7 @@ export const PUBLISHED = new Set<string>([
   "S10", // service SEO (tarifs validés 14/10/2026)
   "S20", // consultant GEO en Tunisie (rédigée le 24/12/2026, chaîne entités + HCU)
   "S30", // service Google Ads
+  "S40", // service Meta Ads
   "F02", // formation SEO (10 h en ligne, 800 DT)
   "H03", // méthode
   "H04", // tarifs
