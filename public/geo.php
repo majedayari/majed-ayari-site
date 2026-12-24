@@ -27,12 +27,5 @@ if ($country === null && function_exists('geoip_country_code_by_name') && !empty
     }
 }
 
-// Diagnostic : noms (sans valeurs) des variables serveur liées à la géolocalisation.
 $out = ['country' => $country];
-if (isset($_GET['diag'])) {
-    $out['source'] = $source;
-    $out['php'] = PHP_MAJOR_VERSION . '.' . PHP_MINOR_VERSION;
-    $out['geo_vars'] = array_values(array_filter(array_keys($_SERVER), function ($k) { return (bool) preg_match('/geo|country/i', $k); }));
-    $out['ext'] = ['geoip' => extension_loaded('geoip'), 'maxminddb' => extension_loaded('maxminddb')];
-}
 echo json_encode($out);
