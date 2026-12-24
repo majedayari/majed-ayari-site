@@ -23,7 +23,7 @@ function prices(text: string, key: string): ReactNode[] {
  * et la mention « (DT) » des en-têtes de tableau portent data-only="TND" : masquées quand la devise change.
  */
 export function Money({ text }: { text: string }) {
-  const parts = text.split(/(?<=[.;]) /);
+  const parts = text.split(/(?<=\.) /);
   return (
     <>
       {parts.map((s, i) => {
