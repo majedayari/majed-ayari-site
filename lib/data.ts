@@ -178,6 +178,60 @@ export type Plan = {
   features: string[];
 };
 
+// Formules de l'accueil et de la page Tarifs, par besoin du client (validées par Majed le 24/12/2026 : prix, suivi inclus, engagement de 3 mois).
+export type Formule = { name: string; scope: string; forWho: string; price: string; note: string; highlight: boolean; href: string; features: string[] };
+export const FORMULES: Formule[] = [
+  {
+    name: "Demandes",
+    scope: "Google Ads + Meta Ads",
+    forWho: "Vous voulez des appels et des formulaires dès ce mois.",
+    price: "1 000 DT",
+    note: "Budget publicitaire en plus, payé par vous aux régies.",
+    highlight: true,
+    href: "/services/google-ads/",
+    features: [
+      "Audit du compte le premier mois",
+      "Mise en place du suivi des conversions, incluse",
+      "Gestion des campagnes Google Ads et Meta Ads",
+      "Comptes publicitaires à votre nom",
+      "Rapport et appel chaque mois",
+    ],
+  },
+  {
+    name: "Visibilité",
+    scope: "SEO + GEO",
+    forWho: "On ne vous trouve ni sur Google ni dans les IA.",
+    price: "1 000 DT",
+    note: "Pour être trouvé sur Google et cité par les IA.",
+    highlight: false,
+    href: "/services/seo/",
+    features: [
+      "Audit SEO le premier mois",
+      "Rapport de visibilité dans les IA",
+      "Pages optimisées ou rédigées chaque mois",
+      "Maillage interne et données structurées",
+      "Rapport et appel chaque mois",
+    ],
+  },
+  {
+    name: "Pilotage complet",
+    scope: "SEO, publicité, suivi, automatisation",
+    forWho: "Vous voulez un seul interlocuteur pour tout.",
+    price: "2 500 DT",
+    note: "Budget publicitaire en plus, payé par vous aux régies.",
+    highlight: false,
+    href: "/services/",
+    features: [
+      "Audit complet et plan sur trois mois",
+      "SEO et visibilité dans les IA",
+      "Google Ads et Meta Ads",
+      "Suivi des conversions, inclus",
+      "Un workflow d'automatisation par trimestre",
+      "Rapport et appel chaque mois",
+    ],
+  },
+];
+
 export const PLANS: Plan[] = [
   {
     name: "Meta Ads",

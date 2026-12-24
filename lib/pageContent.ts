@@ -4402,9 +4402,26 @@ export const CONTENT: Record<string, PageContent> = {
       "Mes tarifs dépendent du périmètre, pas du nombre d'heures passées. Ils sont affichés en dinars ; la France est facturée en euros. Le contenu de la mission est le même. Les prix de la grille sont en dinars.",
     sections: [
       {
+        id: "formules",
+        h2: "Trois formules mensuelles, par besoin",
+        blocks: [
+          { type: "p", text: "Chaque formule regroupe plusieurs canaux autour d'un besoin. Prix hors taxes, engagement de trois mois." },
+          {
+            type: "table",
+            head: ["Formule", "Pour qui", "Ce qu'elle regroupe", "Prix (DT)"],
+            rows: [
+              ["Visibilité", "On ne vous trouve ni sur Google ni dans les IA", "SEO et GEO", "1 000 DT par mois"],
+              ["Demandes", "Vous voulez des appels et des formulaires dès ce mois", "Google Ads, Meta Ads et suivi des conversions, mise en place incluse", "1 000 DT par mois"],
+              ["Pilotage complet", "Vous voulez un seul interlocuteur pour tout", "SEO, GEO, Google Ads, Meta Ads, suivi des conversions et un workflow d'automatisation par trimestre", "2 500 DT par mois"],
+            ],
+          },
+          { type: "p", text: "Le budget publicitaire n'est pas compris : vous le payez directement aux régies. Je ne prends aucun pourcentage dessus." },
+        ],
+      },
+      {
         id: "grille",
         usp: "U7",
-        h2: "Grille tarifaire 2026",
+        h2: "Grille tarifaire 2026, prestation par prestation",
         blocks: [
           { type: "p", text: "Prix hors taxes. Un devis écrit précise le périmètre avant tout engagement." },
           {
@@ -4418,7 +4435,7 @@ export const CONTENT: Record<string, PageContent> = {
               ["Gestion Google Ads mensuelle", "400 à 1 500 DT par mois"],
               ["Gestion Meta Ads mensuelle", "400 à 1 500 DT par mois"],
               ["Suivi des conversions (mise en place)", "600 à 1 600 DT"],
-              ["Automatisation n8n (par workflow)", "300 à 1 500 DT"],
+              ["Automatisation IA (par workflow)", "300 à 1 500 DT"],
               ["Mission ponctuelle (taux journalier)", "500 DT par jour"],
             ],
           },
