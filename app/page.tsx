@@ -13,6 +13,7 @@ import { LocalAnchor } from "@/components/home/LocalAnchor";
 import { GuideAccordion } from "@/components/home/GuideAccordion";
 import { FaqSplit } from "@/components/home/FaqSplit";
 import { ContactXL } from "@/components/home/ContactXL";
+import { homeJsonLd } from "@/lib/jsonld";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
@@ -21,6 +22,7 @@ export default function Home() {
   return (
     <>
       <Header />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd) }} />
       <main>
         <HeroXL />
         <LogoBand />
