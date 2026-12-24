@@ -1974,7 +1974,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "p",
-            "text": "Sur le compte d'une boutique en ligne de cosmétiques au Canada, j'ai plafonné les enchères et réduit les budgets quotidiens entre le 19 et le 31 août 2026. D'une période de 30 jours à la suivante, la dépense est passée de 3 377 à 2 040 dollars canadiens, soit 40 % de moins. Les clics sont passés de 6 286 à 7 259, et le coût par clic de 0,54 à 0,28 dollar. Je ne cite pas les ventes : le suivi des ventes était trop récent sur la première période pour comparer."
+            "text": "Sur le compte d'une boutique en ligne de cosmétiques, j'ai plafonné les enchères et réduit les budgets quotidiens entre le 19 et le 31 août 2026. D'une période de 30 jours à la suivante, la dépense est passée de 3 377 à 2 040 dollars, soit 40 % de moins. Les clics sont passés de 6 286 à 7 259, et le coût par clic de 0,54 à 0,28 dollar. Je ne cite pas les ventes : le suivi des ventes était trop récent sur la première période pour comparer."
           },
           {
             "type": "figure",
@@ -1986,7 +1986,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "p",
-            "text": "Sur le compte d'un fabricant de vitrines et de présentoirs de magasin au Québec, qui vend à des entreprises, j'ai posé un plafond de coût par clic. En 22 jours, les clics sont passés de 99 à 216 et le coût par clic de 3,69 à 1,97 dollar canadien, pour une dépense de 366 puis 425 dollars. Le compte a compté 0 puis 2 demandes sur ces deux périodes : ce nombre est trop faible pour conclure sur le coût par demande."
+            "text": "Sur le compte d'un fabricant de vitrines et de présentoirs de magasin, qui vend à des entreprises, j'ai posé un plafond de coût par clic. En 22 jours, les clics sont passés de 99 à 216 et le coût par clic de 3,69 à 1,97 dollar, pour une dépense de 366 puis 425 dollars. Le compte a compté 0 puis 2 demandes sur ces deux périodes : ce nombre est trop faible pour conclure sur le coût par demande."
           },
           {
             "type": "figure",
@@ -2093,7 +2093,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Consultant Meta Ads en Tunisie : le service",
+            "text": "Consultant Facebook Ads : le service",
             "href": "/services/meta-ads/"
           }
         ]
@@ -2803,7 +2803,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "p",
-            "text": "En juin 2026, 77 % du budget tournait sur des campagnes à l'objectif Trafic. J'ai décidé de passer le compte à l'objectif Ventes : les premières campagnes Ventes ont démarré à la mi-juin, et les dernières campagnes Trafic se sont arrêtées début août. En juin puis en octobre 2026, la dépense est proche : 6 234 puis 6 472 dollars. Les clics vers le site sont passés de 16 051 à 13 980. Les achats que Meta attribue aux annonces sont passés de 38 à 606."
+            "text": "En juin 2026, 77 % du budget tournait sur des campagnes à l'objectif Trafic. En accord avec le client, j'ai décidé de passer le compte à l'objectif Ventes : les premières campagnes Ventes ont démarré à la mi-juin, et les dernières campagnes Trafic se sont arrêtées début août. En juin puis en octobre 2026, la dépense est proche : 6 234 puis 6 472 dollars. Les clics vers le site sont passés de 16 051 à 13 980. Les achats que Meta attribue aux annonces sont passés de 38 à 606."
           },
           {
             "type": "figure",
@@ -2843,96 +2843,32 @@ export const CONTENT: Record<string, PageContent> = {
             "text": "Je travaille aussi en génération de leads. Ce second relevé vient du compte Meta Ads d'un de mes clients, une entreprise de traitement de l'eau. Le client reste anonyme. Ici, le résultat compté est un lead : une demande envoyée par formulaire."
           },
           {
-            "type": "table",
-            "head": [
-              "Mois (2026)",
-              "Dépense (dollars)",
-              "Leads comptés par Meta",
-              "Coût par lead (dollars)"
-            ],
-            "rows": [
-              [
-                "Janvier",
-                "514",
-                "15",
-                "34"
-              ],
-              [
-                "Février",
-                "464",
-                "24",
-                "19"
-              ],
-              [
-                "Mars",
-                "789",
-                "19",
-                "42"
-              ],
-              [
-                "Avril",
-                "911",
-                "81",
-                "11"
-              ],
-              [
-                "Mai",
-                "1 166",
-                "99",
-                "12"
-              ],
-              [
-                "Juin",
-                "1 066",
-                "64",
-                "17"
-              ],
-              [
-                "Juillet",
-                "1 001",
-                "65",
-                "15"
-              ],
-              [
-                "Août",
-                "997",
-                "64",
-                "16"
-              ],
-              [
-                "Septembre",
-                "1 215",
-                "78",
-                "16"
-              ],
-              [
-                "Octobre",
-                "1 019",
-                "63",
-                "16"
-              ],
-              [
-                "Novembre",
-                "1 483",
-                "57",
-                "26"
-              ]
-            ]
+            "type": "p",
+            "text": "En accord avec le client, j'ai restructuré le compte à la mi-avril 2026. De janvier à mars, le compte a reçu 58 leads pour 1 767 dollars, soit 30 dollars par lead. De mai à juillet, il a reçu 228 leads pour 3 234 dollars, soit 14 dollars par lead."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/meta-ads-traitement-eau-leads-avant-apres.svg",
+            "alt": "Graphique : dépense, leads et coût par lead d'une entreprise de traitement de l'eau sur Meta Ads, janvier à mars puis mai à juillet 2026",
+            "width": 960,
+            "height": 440,
+            "caption": "Données Meta Ads du compte, relevé du 24 décembre 2026. Client anonymisé. Leads comptés par Meta. Avant : du 1er janvier au 31 mars 2026. Après : du 1er mai au 31 juillet 2026."
           },
           {
             "type": "p",
-            "text": "De janvier à novembre 2026, le compte a reçu 629 leads pour 10 625 dollars, soit 17 dollars par lead."
+            "text": "Sur l'année, de janvier à novembre 2026, le compte a reçu 629 leads pour 10 625 dollars, soit 17 dollars par lead."
           },
           {
             "type": "p",
-            "text": "Trois limites :"
+            "text": "Quatre limites :"
           },
           {
             "type": "list",
             "items": [
-              "Comptage : ces leads sont ceux que Meta compte. Leur qualification se vérifie chez le client, pas dans Meta.",
-              "Variations : le coût par lead a varié de 11 à 42 dollars selon les mois.",
-              "Équipe : l'équipe du client lance aussi ses propres campagnes sur ce compte."
+              "Comptage : ces leads sont ceux que Meta compte. Leur qualification se vérifie chez le client.",
+              "Budget : la dépense a presque doublé entre les deux périodes.",
+              "Promotions : l'équipe du client lance aussi ses propres campagnes, dont une promotion en avril et en mai.",
+              "Variations : le coût par lead est remonté à 26 dollars en novembre."
             ]
           }
         ]
