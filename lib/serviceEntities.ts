@@ -1,0 +1,92 @@
+/**
+ * Entités des pages de service : 2 entités principales (about) et 8 secondaires (mentions) par page,
+ * tirées des rapports d'entités des concurrents (dossiers seo-contentX-*), classées par score.
+ * Écartés : noms de concurrents, liens du mauvais sens (magazine GEO, pixel d'image, optimisation mathématique),
+ * termes génériques (stratégie, expert, entreprise) et entités sans identifiant vérifiable (Gemini, Meta Ads, ROAS).
+ * Chaque identifiant et chaque page Wikipédia a été contrôlé dans l'API Wikidata le 24/12/2026.
+ */
+export type LinkedEntity = { name: string; sameAs: string[] };
+const e = (name: string, q: string, wiki: string): LinkedEntity => ({ name, sameAs: [`https://www.wikidata.org/wiki/${q}`, wiki] });
+
+export const SERVICE_ENTITIES: Record<string, { about: LinkedEntity[]; mentions: LinkedEntity[] }> = {
+  S10: {
+    about: [
+      e("Référencement", "Q1958286", "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rencement"),
+      e("Consultant", "Q15978655", "https://fr.wikipedia.org/wiki/Consultant"),
+    ],
+    mentions: [
+      e("Audit", "Q181487", "https://fr.wikipedia.org/wiki/Audit"),
+      e("Netlinking", "Q1569371", "https://fr.wikipedia.org/wiki/Netlinking"),
+      e("Google", "Q95", "https://fr.wikipedia.org/wiki/Google"),
+      e("Tunisie", "Q948", "https://fr.wikipedia.org/wiki/Tunisie"),
+      e("Site web", "Q35127", "https://fr.wikipedia.org/wiki/Site_web"),
+      e("ChatGPT", "Q115564437", "https://fr.wikipedia.org/wiki/ChatGPT"),
+      e("Marketing digital", "Q189507", "https://fr.wikipedia.org/wiki/Marketing_%C3%A9lectronique"),
+      e("Mots-clés", "Q1128340", "https://fr.wikipedia.org/wiki/Mot_cl%C3%A9"),
+    ],
+  },
+  S20: {
+    about: [
+      e("Optimisation pour les moteurs génératifs (GEO)", "Q134083964", "https://fr.wikipedia.org/wiki/Optimisation_pour_les_moteurs_g%C3%A9n%C3%A9ratifs"),
+      e("Intelligence artificielle", "Q11660", "https://fr.wikipedia.org/wiki/Intelligence_artificielle"),
+    ],
+    mentions: [
+      e("Google", "Q95", "https://fr.wikipedia.org/wiki/Google"),
+      e("Perplexity AI", "Q124333951", "https://fr.wikipedia.org/wiki/Perplexity_AI"),
+      e("ChatGPT", "Q115564437", "https://fr.wikipedia.org/wiki/ChatGPT"),
+      e("Aperçus IA de Google (AI Overviews)", "Q131861047", "https://fr.wikipedia.org/wiki/Aper%C3%A7us_IA"),
+      e("Consultant", "Q15978655", "https://fr.wikipedia.org/wiki/Consultant"),
+      e("Tunisie", "Q948", "https://fr.wikipedia.org/wiki/Tunisie"),
+      e("Référencement", "Q1958286", "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rencement"),
+      e("Audit", "Q181487", "https://fr.wikipedia.org/wiki/Audit"),
+    ],
+  },
+  S30: {
+    about: [
+      e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),
+      e("Google", "Q95", "https://fr.wikipedia.org/wiki/Google"),
+    ],
+    mentions: [
+      e("Référencement", "Q1958286", "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rencement"),
+      e("Audit", "Q181487", "https://fr.wikipedia.org/wiki/Audit"),
+      e("Intelligence artificielle", "Q11660", "https://fr.wikipedia.org/wiki/Intelligence_artificielle"),
+      e("YouTube", "Q866", "https://fr.wikipedia.org/wiki/YouTube"),
+      e("Marketing digital", "Q189507", "https://fr.wikipedia.org/wiki/Marketing_%C3%A9lectronique"),
+      e("Publicité", "Q37038", "https://fr.wikipedia.org/wiki/Publicit%C3%A9"),
+      e("Consultant", "Q15978655", "https://fr.wikipedia.org/wiki/Consultant"),
+      e("Enchères", "Q177923", "https://fr.wikipedia.org/wiki/Ench%C3%A8re"),
+    ],
+  },
+  S40: {
+    about: [
+      e("Meta", "Q380", "https://fr.wikipedia.org/wiki/Meta_(entreprise)"),
+      e("Facebook", "Q355", "https://fr.wikipedia.org/wiki/Facebook"),
+    ],
+    mentions: [
+      e("Consultant", "Q15978655", "https://fr.wikipedia.org/wiki/Consultant"),
+      e("Publicité", "Q37038", "https://fr.wikipedia.org/wiki/Publicit%C3%A9"),
+      e("Instagram", "Q209330", "https://fr.wikipedia.org/wiki/Instagram"),
+      e("Google", "Q95", "https://fr.wikipedia.org/wiki/Google"),
+      e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),
+      e("Marketing", "Q39809", "https://fr.wikipedia.org/wiki/Marketing"),
+      e("Ciblage publicitaire", "Q1628411", "https://fr.wikipedia.org/wiki/Ciblage"),
+      e("LinkedIn", "Q213660", "https://fr.wikipedia.org/wiki/LinkedIn"),
+    ],
+  },
+  S60: {
+    about: [
+      e("Intelligence artificielle", "Q11660", "https://fr.wikipedia.org/wiki/Intelligence_artificielle"),
+      e("Automatisation", "Q12076007", "https://fr.wikipedia.org/wiki/Automatisme"),
+    ],
+    mentions: [
+      e("Workflow", "Q627335", "https://fr.wikipedia.org/wiki/Workflow"),
+      e("Tunisie", "Q948", "https://fr.wikipedia.org/wiki/Tunisie"),
+      e("Consultant", "Q15978655", "https://fr.wikipedia.org/wiki/Consultant"),
+      e("Apprentissage automatique", "Q2539", "https://fr.wikipedia.org/wiki/Apprentissage_automatique"),
+      e("Google", "Q95", "https://fr.wikipedia.org/wiki/Google"),
+      e("Courrier électronique", "Q9158", "https://fr.wikipedia.org/wiki/Courrier_%C3%A9lectronique"),
+      e("Microsoft", "Q2283", "https://fr.wikipedia.org/wiki/Microsoft"),
+      e("Réseaux sociaux", "Q3220391", "https://fr.wikipedia.org/wiki/R%C3%A9seau_social_(Internet)"),
+    ],
+  },
+};
