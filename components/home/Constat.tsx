@@ -1,7 +1,7 @@
 import { Brain, Unplug, Wallet } from "lucide-react";
 import { PAINS } from "@/lib/data";
 
-const ICONS = [Unplug, Wallet, Brain];
+const ICONS = [Wallet, Unplug, Brain];
 
 /** Le constat : les trois problèmes de PAINS, en cartes numérotées à cadre d'accent. */
 export function Constat() {
@@ -11,9 +11,9 @@ export function Constat() {
         <div className="sx-head">
           <div>
             <span className="lab">Le constat</span>
-            <h2 id="constat-titre">Le marketing en silos <span>vous coûte cher.</span></h2>
+            <h2 id="constat-titre">Dépenser sans mesurer <span>vous coûte cher.</span></h2>
           </div>
-          <p>La plupart des entreprises empilent les prestataires et les outils. Résultat : des canaux qui se concurrencent au lieu de se renforcer.</p>
+          <p>Trois situations que je retrouve souvent, que l'entreprise ait déjà des prestataires ou qu'elle démarre.</p>
         </div>
         <ol className="cst">
           {PAINS.map((p, i) => {

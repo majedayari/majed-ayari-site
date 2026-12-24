@@ -1,12 +1,12 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Briefcase, ChevronDown, GraduationCap, Home, Menu, Pencil, Star, User, X, type LucideIcon } from "lucide-react";
+import { Briefcase, ChevronDown, GraduationCap, Home, Menu, Pencil, Star, Tag, User, X, type LucideIcon } from "lucide-react";
 import { SITE } from "@/lib/data";
 import { MENU, type MenuIcon } from "@/lib/nav";
 
 // Pictogrammes en trait (24 × 24, trait 1,8, bouts ronds), affichés à 21 px dans la barre.
-const ICONS: Record<MenuIcon, LucideIcon> = { home: Home, briefcase: Briefcase, star: Star, pencil: Pencil, school: GraduationCap, user: User };
+const ICONS: Record<MenuIcon, LucideIcon> = { home: Home, tag: Tag, briefcase: Briefcase, star: Star, pencil: Pencil, school: GraduationCap, user: User };
 const STROKE = 1.8;
 
 /** Bandeau d'annonce (défile avec la page) puis barre collante : marque, menu à icônes et sous-menus, bouton Contact. */
