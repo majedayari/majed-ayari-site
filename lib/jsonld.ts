@@ -1,4 +1,8 @@
-import { CERTIFICATIONS, GBP, ICPS, OFFICES, PROOFS, SITE, SOCIALS, TOOLS } from "@/lib/data";
+import { CERTIFICATIONS, FAQS, GBP, ICPS, OFFICES, PROOFS, SITE, SOCIALS, TOOLS } from "@/lib/data";
+import { sameAsOf, thing } from "@/lib/entities";
+import { formuleOffers, offerCatalog, offersOfPage } from "@/lib/offers";
+import { ogImage } from "@/lib/og";
+import { AD_CASES } from "@/lib/proofs";
 
 const postal = (o: (typeof OFFICES)[number]) => ({
   "@type": "PostalAddress",
@@ -15,23 +19,21 @@ import { getContent } from "@/lib/pageContent";
 export const PERSON_ID = `${SITE.url}/#majed-ayari`;
 export const WEBSITE_ID = `${SITE.url}/#website`;
 const SERVICE_ID = `${SITE.url}/#service`;
-const AREA_SERVED = [
-  { "@type": "Country", name: "Tunisie" },
-  { "@type": "Country", name: "France" },
-  { "@type": "Country", name: "Canada" },
-];
+const AREA_SERVED = ["Tunisie", "France", "Canada"].map((c) => thing(c, "Country"));
 const EVENT_ID = `${SITE.url}/#seo-camp-day-lille-2019`;
 const abs = (url: string) => `${SITE.url}${url}`;
 
-/** « Search engine optimization (Q180711) » → { name, sameAs: wikidata } */
+/** « Search engine optimization (Q180711) » → entité avec sameAs Wikidata et Wikipédia (lib/entities.ts). */
 function aboutOf(about: string) {
   if (!about) return undefined;
   if (about.includes("(Person)")) return { "@id": PERSON_ID };
-  const m = about.match(/^(.*?)\s*\((Q\d+)\)\s*$/);
-  return m
-    ? { "@type": "Thing", name: m[1], sameAs: `https://www.wikidata.org/wiki/${m[2]}` }
-    : { "@type": "Thing", name: about };
+  const node = thing(about);
+  const q = about.match(/\((Q\d+)\)\s*$/)?.[1];
+  // Identifiant donné par la structure mais absent de la table : on garde au moins le lien Wikidata.
+  return !("sameAs" in node) && q ? { ...node, sameAs: [`https://www.wikidata.org/wiki/${q}`] } : node;
 }
+
+const imageOf = (p: SitePage) => ({ "@type": "ImageObject", url: abs(ogImage(p.url)), width: 1200, height: 630 });
 
 /** Type principal = 1er type du StructuredDataProfile seovoc (colonne « schema »). */
 function mainEntity(p: SitePage) {
@@ -39,8 +41,10 @@ function mainEntity(p: SitePage) {
   const base = { "@id": `${abs(p.url)}#main`, name: p.h1, url: abs(p.url) };
   const about = aboutOf(p.about);
   switch (type) {
-    case "Service":
-      return { ...base, "@type": "Service", serviceType: p.label, provider: { "@id": PERSON_ID }, areaServed: AREA_SERVED, ...(about && { about }) };
+    case "Service": {
+      const offers = isPublished(p) ? offersOfPage(p.id) : [];
+      return { ...base, "@type": "Service", serviceType: p.label, provider: { "@id": PERSON_ID }, areaServed: AREA_SERVED, audience: ICPS.map((i) => ({ "@type": "Audience", audienceType: i.label })), ...(offers.length && { offers }) };
+    }
     case "Course":
       return { ...base, "@type": "Course", description: p.h1, provider: { "@id": PERSON_ID }, inLanguage: "fr", ...(about && { about }) };
     case "Article": {
@@ -50,6 +54,9 @@ function mainEntity(p: SitePage) {
         "@type": "Article",
         headline: p.h1,
         author: { "@id": PERSON_ID },
+        publisher: { "@id": PERSON_ID },
+        image: imageOf(p),
+        mainEntityOfPage: { "@id": `${abs(p.url)}#webpage` },
         inLanguage: "fr",
         ...(cs
           ? {
@@ -80,10 +87,24 @@ function mainEntity(p: SitePage) {
 
 export function pageJsonLd(p: SitePage) {
   const content = getContent(p.id);
+  const main = mainEntity(p);
+  // Si l'entité principale est déjà une page (WebPage, ProfilePage, CollectionPage, ContactPage), on n'ajoute pas un second nœud de page.
+  const isPageType = ["WebPage", "ProfilePage", "CollectionPage", "ContactPage"].includes(main["@type"]);
+  const about = aboutOf(p.about);
+  const pageProps = {
+    url: abs(p.url),
+    inLanguage: "fr",
+    isPartOf: { "@id": WEBSITE_ID },
+    primaryImageOfPage: imageOf(p),
+    breadcrumb: { "@id": `${abs(p.url)}#breadcrumb` },
+    ...(about && { about }),
+    ...(p.mentions.length && { mentions: p.mentions.map((m) => thing(m)) }),
+  };
   return {
     "@context": "https://schema.org",
     "@graph": [
-      mainEntity(p),
+      ...(isPageType ? [{ ...pageProps, ...main, ...(p.id === "H04" && isPublished(p) && { mainEntity: { "@id": `${abs(p.url)}#catalogue` } }) }] : [{ "@type": "WebPage", "@id": `${abs(p.url)}#webpage`, name: p.h1, mainEntity: { "@id": `${abs(p.url)}#main` }, ...pageProps }, main]),
+      ...(p.id === "H04" && isPublished(p) ? [offerCatalog()] : []),
       ...(content && isPublished(p) && p.id === "H03"
         ? [
             {
@@ -108,6 +129,7 @@ export function pageJsonLd(p: SitePage) {
         : []),
       {
         "@type": "BreadcrumbList",
+        "@id": `${abs(p.url)}#breadcrumb`,
         itemListElement: breadcrumbsOf(p.url).map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.label, item: abs(c.url) })),
       },
     ],
@@ -133,20 +155,27 @@ export const siteJsonLd = {
       email: `mailto:${SITE.email}`,
       telephone: OFFICES.map((o) => o.phoneE164),
       // Lieux de travail : Tunisie d'abord, puis Canada
-      workLocation: OFFICES.map((o) => ({ "@type": "Place", name: `${o.locality}, ${o.country}`, address: postal(o) })),
+      workLocation: OFFICES.map((o) => ({ "@type": "Place", name: `${o.locality}, ${o.country}`, address: postal(o), ...(sameAsOf(o.locality) && { sameAs: sameAsOf(o.locality) }) })),
       image: `${SITE.url}${SITE.photo}`,
-      knowsAbout: Array.from(new Set(["SEO", "Generative Engine Optimization", "Google Ads", "Display & Video 360", "Meta Ads", ...TOOLS])),
+      // Entités reliées à Wikidata et à Wikipédia quand elles sont dans lib/entities.ts, nom seul sinon.
+      knowsAbout: Array.from(new Set(["SEO", "GEO", "Google Ads", "Display & Video 360", "Meta Ads", "Suivi des conversions", ...TOOLS])).map((k) => thing(k)),
+      // Langues déclarées par Majed le 24/12/2026.
+      knowsLanguage: [
+        { "@type": "Language", name: "Français", alternateName: "fr" },
+        { "@type": "Language", name: "Arabe", alternateName: "ar" },
+        { "@type": "Language", name: "Anglais", alternateName: "en" },
+      ],
       hasCredential: CERTIFICATIONS.map((c) => ({
         "@type": "EducationalOccupationalCredential",
         name: c.name,
         credentialCategory: "certification",
-        recognizedBy: { "@type": "Organization", name: c.issuer, url: c.issuerUrl },
+        recognizedBy: { "@type": "Organization", name: c.issuer, url: c.issuerUrl, ...(sameAsOf(c.issuer) && { sameAs: sameAsOf(c.issuer) }) },
         ...(c.url && { url: c.url }),
         ...(c.credentialId && { identifier: c.credentialId }),
         ...(c.image && { image: `${SITE.url}${c.image}` }),
         ...(c.issued && { dateCreated: c.issued }),
         // Les certificats expirés restent déclarés : la date d'expiration est publiée telle quelle.
-        ...(c.expires && { validUntil: c.expires }),
+        ...(c.expires && { expires: c.expires }),
       })),
       // sameAs : uniquement des profils fournis par Majed / vérifiés (06/10/2026)
       sameAs: [...SOCIALS.map((s) => s.href), `https://www.google.com/search?kgmid=${GBP.kgId}`],
@@ -198,7 +227,53 @@ export const siteJsonLd = {
       founder: { "@id": PERSON_ID },
       address: OFFICES.map(postal),
       areaServed: AREA_SERVED,
-      audience: ICPS.map((i) => ({ "@type": "Audience", audienceType: i.label })),
+      knowsAbout: ["SEO", "GEO", "Google Ads", "Meta Ads", "Suivi des conversions", "Marketing automation"].map((k) => thing(k)),
     },
+  ],
+};
+
+/** Accueil : page, FAQ affichée, formules à prix affichés et captures de la section Preuves. */
+export const homeJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": `${SITE.url}/#webpage`,
+      url: `${SITE.url}/`,
+      name: `${SITE.name} · Consultant marketing digital, SEO et Google Ads`,
+      inLanguage: "fr",
+      isPartOf: { "@id": WEBSITE_ID },
+      about: { "@id": PERSON_ID },
+      mainEntity: { "@id": SERVICE_ID },
+      primaryImageOfPage: { "@type": "ImageObject", url: abs(ogImage("/")), width: 1200, height: 630 },
+      mentions: ["SEO", "GEO", "Google Ads", "Meta Ads", "Suivi des conversions", "n8n", "ChatGPT"].map((m) => thing(m)),
+      hasPart: AD_CASES.map((c) => ({ "@id": abs(c.img) })),
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${SITE.url}/#faq`,
+      mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })),
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": `${SITE.url}/#formules`,
+      name: "Formules mensuelles",
+      url: `${SITE.url}/tarifs/#formules`,
+      itemListElement: formuleOffers(),
+    },
+    ...AD_CASES.map((c) => ({
+      "@type": "ImageObject",
+      "@id": abs(c.img),
+      contentUrl: abs(c.img),
+      url: abs(c.img),
+      name: `${c.channel} · ${c.sector} : ${c.value}`,
+      caption: c.detail,
+      description: c.alt,
+      width: c.w,
+      height: c.h,
+      inLanguage: "fr",
+      creator: { "@id": PERSON_ID },
+      about: thing(c.channel.replace(/^Référencement IA \(GEO\)$/, "GEO").replace(/^Automatisation IA$/, "Workflow")),
+    })),
   ],
 };
