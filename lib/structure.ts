@@ -76,7 +76,7 @@ export function breadcrumbsOf(url: string) {
 const PILLAR: Record<string, string> = {
   Services: "S00", "Services SEO": "S10", "Services GEO": "S20", "Services Google Ads": "S30",
   "Services Meta Ads": "S40", Formations: "F00", ICP: "P00", Ressources: "R-00",
-  "Cluster GEO": "R-G00", "Cluster Google Ads": "R-A00", "Preuves": "C00", Tunisie: "N01",
+  "Cluster GEO": "R-G00", "Cluster Google Ads": "R-A00", "Preuves": "C00", Tunisie: "S10", // N01 (/tunisie/) fusionnée dans S10 le 24/12/2026
 };
 const SERVICE_OF_CLUSTER: Record<string, string> = {
   "Cluster GEO": "S20", "Cluster Google Ads": "S30", "Cluster Mesure": "S50", "Cluster Meta Ads": "S40",
