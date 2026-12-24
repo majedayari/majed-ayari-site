@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" font-family="Inter, system-ui, sans-serif"><title>Boutique en ligne de cosmétiques au Canada : 30 jours avant et après le 26 août 2026</title>
+<rect width="960" height="440" fill="#232323"/>
+<text x="40" y="52" fill="#efefef" font-size="19" font-weight="700">Boutique en ligne de cosmétiques au Canada : 30 jours avant et après le 26 août 2026</text>
+<rect x="40" y="74" width="14" height="14" fill="#8a8a8a"/><text x="62" y="86" fill="#b4b4b4" font-size="14">27 juillet au 25 août 2026</text>
+<rect x="480" y="74" width="14" height="14" fill="#ffc83d"/><text x="502" y="86" fill="#b4b4b4" font-size="14">26 août au 24 septembre 2026</text>
+<rect x="70" y="150" width="84" height="210" fill="#8a8a8a"/>
+<text x="112" y="140" fill="#efefef" font-size="17" font-weight="700" text-anchor="middle">3 377</text>
+<rect x="170" y="233" width="84" height="127" fill="#ffc83d"/>
+<text x="212" y="223" fill="#efefef" font-size="17" font-weight="700" text-anchor="middle">2 040</text>
+<text x="70" y="390" fill="#efefef" font-size="16" font-weight="700">Dépense ($ CA)</text>
+<text x="70" y="414" fill="#ffc83d" font-size="15">−40 %</text>
+<line x1="60" y1="360" x2="313" y2="360" stroke="#3a3a3a"/>
+<rect x="363" y="178" width="84" height="182" fill="#8a8a8a"/>
+<text x="405" y="168" fill="#efefef" font-size="17" font-weight="700" text-anchor="middle">6 286</text>
+<rect x="463" y="150" width="84" height="210" fill="#ffc83d"/>
+<text x="505" y="140" fill="#efefef" font-size="17" font-weight="700" text-anchor="middle">7 259</text>
+<text x="363" y="390" fill="#efefef" font-size="16" font-weight="700">Clics</text>
+<text x="363" y="414" fill="#ffc83d" font-size="15">+15 %</text>
+<line x1="353" y1="360" x2="607" y2="360" stroke="#3a3a3a"/>
+<rect x="657" y="150" width="84" height="210" fill="#8a8a8a"/>
+<text x="699" y="140" fill="#efefef" font-size="17" font-weight="700" text-anchor="middle">0,54</text>
+<rect x="757" y="250" width="84" height="110" fill="#ffc83d"/>
+<text x="799" y="240" fill="#efefef" font-size="17" font-weight="700" text-anchor="middle">0,28</text>
+<text x="657" y="390" fill="#efefef" font-size="16" font-weight="700">Coût par clic ($ CA)</text>
+<text x="657" y="414" fill="#ffc83d" font-size="15">−48 %</text>
+<line x1="647" y1="360" x2="900" y2="360" stroke="#3a3a3a"/>
+</svg>

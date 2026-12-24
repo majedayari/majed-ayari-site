@@ -59,6 +59,14 @@ export function BlockView({ b }: { b: Block }) {
           </table>
         </div>
       );
+    case "figure":
+      return (
+        <figure className="mt-6 border border-ink/20">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={b.src} alt={b.alt} width={b.width} height={b.height} loading="lazy" decoding="async" className="block h-auto w-full" />
+          {b.caption ? <figcaption className="mono border-t border-ink/15 px-4 py-3 text-xs text-muted">{b.caption}</figcaption> : null}
+        </figure>
+      );
     case "link":
       return (
         <p className="mt-5">
