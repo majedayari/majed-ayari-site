@@ -8,7 +8,7 @@ export function Offices({ dark = false }: { dark?: boolean }) {
       {OFFICES.map((o) => (
         <li key={o.countryCode} className="flex items-start gap-2.5">
           <MapPin className={`mt-0.5 h-4 w-4 shrink-0 ${dark ? "text-accent-bright" : "text-accent"}`} />
-          <address className={`text-sm not-italic leading-relaxed ${dark ? "text-white/70" : "text-ink/80"}`}>
+          <address className={`text-sm not-italic leading-relaxed ${"text-ink/80"}`}>
             <span className="font-semibold">{o.label}</span>
             <br />
             {o.street && (<>{o.street}<br /></>)}

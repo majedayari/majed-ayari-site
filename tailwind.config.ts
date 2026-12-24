@@ -1,7 +1,7 @@
 import type { Config } from "tailwindcss";
 
-// Les couleurs, polices et rayons viennent des tokens Hallmark (app/tokens.css).
-const c = (v: string) => `oklch(var(--ch-${v}) / <alpha-value>)`;
+// Les couleurs, polices et rayons viennent des tokens (app/tokens.css). Système à angles vifs : aucun rayon, aucune ombre floue.
+const c = (v: string) => `rgb(var(--ch-${v}) / <alpha-value>)`;
 
 const config: Config = {
   content: [
@@ -10,17 +10,8 @@ const config: Config = {
     "./lib/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {
-    borderRadius: {
-      none: "0",
-      sm: "6px",
-      DEFAULT: "6px",
-      md: "12px",
-      lg: "16px",
-      xl: "16px",
-      "2xl": "16px",
-      "3xl": "16px",
-      full: "9999px",
-    },
+    borderRadius: { none: "0", sm: "0", DEFAULT: "0", md: "0", lg: "0", xl: "0", "2xl": "0", "3xl": "0", full: "9999px" },
+    boxShadow: { none: "none", sm: "none", DEFAULT: "none", md: "none", lg: "none", xl: "none", "2xl": "none", inner: "none" },
     extend: {
       colors: {
         ink: { DEFAULT: c("ink"), 800: c("ink"), 700: c("ink"), 600: c("ink") },
@@ -34,10 +25,13 @@ const config: Config = {
         sans: ["var(--font-body)"],
         display: ["var(--font-display)"],
         mono: ["var(--font-outlier)"],
+        script: ["var(--font-script)"],
       },
       maxWidth: { content: "var(--container)" },
     },
   },
+  // Le conteneur est défini dans app/base.css (.container, 1400 px) : celui de Tailwind le remplacerait par ses paliers.
+  corePlugins: { container: false },
   plugins: [],
 };
 

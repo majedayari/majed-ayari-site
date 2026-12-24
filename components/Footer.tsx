@@ -4,18 +4,24 @@ import { NAV, childrenOf, PAGES } from "@/lib/structure";
 // LinkGroup « Pied de page » : navigation, services, formations, liens utiles et légal.
 const UTILES = ["/contact/", "/tarifs/", "/avis/", "/outils/modeles/", "/formations/calendrier/"];
 
-/** Pied de page « mast » : le nom en grand au-dessus des liens. */
+/** Pied de page : le nom en géant sur deux lignes, puis les colonnes de liens. */
 export function Footer() {
   const services = childrenOf("/services/");
   const formations = childrenOf("/formations/").filter((p) => p.pageType.startsWith("Formation"));
   const legal = PAGES.filter((p) => p.cluster === "Légal");
+  // Le nom en deux lignes : la seconde prend la couleur d'accent.
+  const [first, ...others] = SITE.name.split(" ");
+  const rest = others.join(" ");
   const utiles = UTILES.map((u) => PAGES.find((p) => p.url === u)!).filter(Boolean);
 
   return (
     <footer className="foot">
       <div className="container">
-        <a href="/" className="foot__mark">{SITE.name}</a>
-        <p className="lead" style={{ marginTop: "var(--space-md)", color: "var(--color-paper)" }}>{SITE.role}.</p>
+        <a href="/" className="foot__mark" aria-label={SITE.name}>
+          {first}
+          <span>{rest}.</span>
+        </a>
+        <p className="foot__role mono">{SITE.role}</p>
 
         <div className="foot__grid">
           <div>

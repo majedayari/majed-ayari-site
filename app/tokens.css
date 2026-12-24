@@ -1,34 +1,36 @@
-/* Tokens issus de design/DESIGN-seancoburn-com.md (reprise fidèle du style : navy, rouge CTA, vert liens, Poppins + Roboto). */
+/* Tokens du système sombre (voir design/DESIGN-monsieur-est-freelance.md) : fond #191919, deux accents en aplats (safran + bleu), Lexend + Inter + Pacifico + IBM Plex Mono. */
 :root {
-  color-scheme: light;
+  color-scheme: dark;
   --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
-  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1.125rem; --text-lg: 1.25rem; --text-xl: 1.5rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
-  --text-display-s: clamp(2rem, 2.4vw + 1.2rem, 3rem); --text-display: clamp(2rem, 2.4vw + 1.2rem, 3rem);
-  --text-section: clamp(1.75rem, 1.2vw + 1.3rem, 2.125rem); --text-title: 1.5rem; --text-lead: 1.1875rem;
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.5rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-hero: clamp(2.5rem, 6.7vw, 6.75rem);
+  --text-display-s: clamp(2.125rem, 4.6vw, 4.25rem); --text-display: clamp(2.375rem, 5.4vw, 5.25rem);
+  --text-section: clamp(1.875rem, 3.5vw, 3.375rem); --text-title: 1.25rem; --text-lead: 1.125rem;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
   --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
-  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
-  --container: 1080px; --gutter: 20px; --gap-columns: 32px; --section-gap-s: 72px; --section-gap: 88px; --section-gap-l: 104px;
+  --color-error: #ff8a80; --color-success: #7fe0a3;
+  --container: 1400px; --gutter: clamp(18px, 4vw, 48px); --gap-columns: clamp(20px, 3vw, 48px);
+  --section-gap-s: clamp(48px, 5vw, 72px); --section-gap: clamp(56px, 6.2vw, 96px); --section-gap-l: clamp(72px, 9vw, 140px);
   --z-base: 2; --z-raised: 10; --z-dropdown: 50; --z-sticky: 100; --z-sticky-nav: 100; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
 
-  /* palette : paper = fond blanc, ink = texte #212121, navy #182334, accent = rouge #CF2E2E, link = vert #539B63 */
-  --color-paper: oklch(100% 0 0); --color-paper-2: oklch(96.8% 0.006 255); --color-paper-3: oklch(92% 0.01 255);
-  --color-ink: oklch(24% 0 0); --color-ink-2: oklch(30% 0.01 255); --color-muted: oklch(46% 0.02 255);
-  --color-navy: oklch(26% 0.04 255); --color-navy-muted: oklch(86% 0.015 255);
-  --color-rule: oklch(92% 0.01 255); --color-rule-2: oklch(78% 0.015 255);
-  --color-accent: oklch(55% 0.21 27); --color-accent-2: oklch(48% 0.19 27); --color-accent-ink: oklch(100% 0 0); --color-focus: oklch(26% 0.04 255);
-  --color-link: oklch(60% 0.12 150); --color-link-ink: oklch(48% 0.11 150); --color-link-tint: oklch(94% 0.04 150);
-  --color-sheet: oklch(100% 0 0);
-  /* canaux pour les utilitaires Tailwind a opacite (bg-ink/10) */
-  --ch-ink: 24% 0 0; --ch-muted: 46% 0.02 255; --ch-accent: 55% 0.21 27; --ch-accent-2: 48% 0.19 27; --ch-sheet: 100% 0 0; --ch-paper: 100% 0 0; --ch-paper-2: 96.8% 0.006 255; --ch-navy: 26% 0.04 255;
-  --font-display: var(--font-poppins), "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", ui-sans-serif, sans-serif;
-  --font-body: var(--font-roboto), "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", ui-sans-serif, sans-serif;
-  --font-outlier: var(--font-roboto), "Roboto", ui-sans-serif, sans-serif;
-  --radius-btn: 6px; --radius-input: 12px; --radius-card: 16px; --radius-pill: 6px; --rule-hair: 1px; --rule-bar: 1px;
-  --border-card: 1px solid rgba(24, 35, 52, 0.09);
-  --shadow-card: 0 1px 2px rgba(24, 35, 52, 0.05), 0 12px 32px -12px rgba(24, 35, 52, 0.16);
-  --shadow-card-hover: 0 2px 4px rgba(24, 35, 52, 0.12), 0 12px 24px -10px rgba(207, 46, 46, 0.6);
-  --shadow-btn: 0 1px 2px rgba(24, 35, 52, 0.12), 0 6px 16px -8px rgba(207, 46, 46, 0.55);
-  --shadow-btn-navy: 0 1px 2px rgba(24, 35, 52, 0.12), 0 6px 16px -8px rgba(24, 35, 52, 0.6);
-  --tracking-display: -0.028em; --display-weight: 700;
+  /* palette : k = fond, ink = texte, a = safran (accent principal), b = bleu (accent secondaire). Texte sombre (--color-k) sur les deux aplats : 11,4 et 5,6. */
+  --color-k: #191919;
+  --color-paper: #191919; --color-paper-2: #232323; --color-paper-3: #2c2c2c;
+  --color-ink: #efefef; --color-ink-2: #d6d6d6; --color-muted: #b4b4b4;
+  --color-rule: #3a3a3a; --color-rule-2: #8a8a8a;
+  --color-accent: #ffc83d; --color-accent-2: #5b8cff; --color-accent-ink: #191919; --color-focus: #ffc83d;
+  --color-link: #ffc83d; --color-link-ink: #ffc83d; --color-link-tint: #ffc83d;
+  --color-light: #efefef; --color-sheet: #232323;
+  /* Anciens noms conservés pour les composants non refondus. */
+  --color-navy: #191919; --color-navy-muted: #b4b4b4;
+  /* canaux RVB pour les utilitaires Tailwind à opacité (bg-ink/10). « white » = surface sombre : text-white reste lisible sur un aplat d'accent. */
+  --ch-ink: 239 239 239; --ch-muted: 180 180 180; --ch-accent: 255 200 61; --ch-accent-2: 91 140 255; --ch-sheet: 25 25 25; --ch-paper: 25 25 25; --ch-paper-2: 35 35 35; --ch-navy: 25 25 25;
+  --font-display: var(--font-lexend), "Lexend", system-ui, sans-serif;
+  --font-body: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-script: var(--font-pacifico), "Pacifico", cursive;
+  --font-outlier: var(--font-plex), "IBM Plex Mono", Menlo, monospace;
+  --radius-btn: 6px; --radius-input: 0; --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-bar: 1px;
+  --border-card: 1px solid var(--color-rule);
+  --shadow-hard: 5px 5px 0;
+  --tracking-display: -0.035em; --display-weight: 800;
 }

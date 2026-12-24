@@ -1,8 +1,41 @@
 import type { Metadata } from "next";
-import { MefHome } from "@/components/MefHome";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
+import { HeroXL } from "@/components/home/HeroXL";
+import { LogoBand } from "@/components/home/LogoBand";
+import { PressWall } from "@/components/home/PressWall";
+import { Constat } from "@/components/home/Constat";
+import { QuoteBand } from "@/components/home/QuoteBand";
+import { Offers } from "@/components/home/Offers";
+import { ProofRows } from "@/components/home/ProofRows";
+import { ExpertiseList } from "@/components/home/ExpertiseList";
+import { LocalAnchor } from "@/components/home/LocalAnchor";
+import { GuideAccordion } from "@/components/home/GuideAccordion";
+import { FaqSplit } from "@/components/home/FaqSplit";
+import { ContactXL } from "@/components/home/ContactXL";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
+/** Accueil : simple assemblage. Chaque section lit ses données dans lib/ (aucun texte chiffré saisi ici). */
 export default function Home() {
-  return <MefHome />;
+  return (
+    <>
+      <Header />
+      <main>
+        <HeroXL />
+        <LogoBand />
+        <PressWall />
+        <Constat />
+        <QuoteBand />
+        <Offers />
+        <ProofRows />
+        <ExpertiseList />
+        <LocalAnchor />
+        <GuideAccordion />
+        <FaqSplit />
+        <ContactXL />
+      </main>
+      <Footer />
+    </>
+  );
 }

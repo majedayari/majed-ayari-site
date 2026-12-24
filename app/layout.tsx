@@ -4,24 +4,16 @@ import "./globals.css";
 import { SITE } from "@/lib/data";
 import { siteJsonLd } from "@/lib/jsonld";
 
-// Polices auto-hébergées (app/fonts) : le build ne dépend plus de Google Fonts.
-const poppins = localFont({
+// Polices auto-hébergées (public/fonts) : le build ne dépend pas de Google Fonts.
+const lexend = localFont({ src: "../public/fonts/lexend-latin.woff2", weight: "100 900", variable: "--font-lexend", display: "swap" });
+const inter = localFont({ src: "../public/fonts/inter-latin.woff2", weight: "100 900", variable: "--font-inter", display: "swap" });
+const pacifico = localFont({ src: "../public/fonts/pacifico-latin.woff2", weight: "400", variable: "--font-pacifico", display: "swap" });
+const plex = localFont({
   src: [
-    { path: "./fonts/poppins-500.woff2", weight: "500", style: "normal" },
-    { path: "./fonts/poppins-600.woff2", weight: "600", style: "normal" },
-    { path: "./fonts/poppins-700.woff2", weight: "700", style: "normal" },
+    { path: "../public/fonts/ibm-plex-mono-500-latin.woff2", weight: "500", style: "normal" },
+    { path: "../public/fonts/ibm-plex-mono-600-latin.woff2", weight: "600", style: "normal" },
   ],
-  variable: "--font-poppins",
-  display: "swap",
-});
-
-const roboto = localFont({
-  src: [
-    { path: "./fonts/roboto-400.woff2", weight: "400", style: "normal" },
-    { path: "./fonts/roboto-500.woff2", weight: "500", style: "normal" },
-    { path: "./fonts/roboto-700.woff2", weight: "700", style: "normal" },
-  ],
-  variable: "--font-roboto",
+  variable: "--font-plex",
   display: "swap",
 });
 
@@ -69,7 +61,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="fr" className={`${poppins.variable} ${roboto.variable}`}>
+    <html lang="fr" className={`${lexend.variable} ${inter.variable} ${pacifico.variable} ${plex.variable}`}>
       <body>
         <script
           type="application/ld+json"

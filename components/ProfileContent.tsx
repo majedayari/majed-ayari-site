@@ -15,7 +15,7 @@ export function ProfileContent() {
           alt={`${SITE.name}, consultant SEO, Google Ads et référencement IA`}
           width={400}
           height={400}
-          className="w-full max-w-xs rounded-[2rem] object-cover shadow-xl"
+          className="w-full max-w-xs -rotate-2 border-[12px] border-accent object-cover grayscale"
         />
         <div className="mt-8">
           <Offices />
@@ -24,7 +24,7 @@ export function ProfileContent() {
 
       <div className="space-y-10">
         <section aria-labelledby="qui">
-          <h2 id="qui" className="font-display text-2xl font-bold">Qui est Majed Ayari</h2>
+          <h2 id="qui">Qui est Majed Ayari</h2>
           <p className="mt-4 leading-relaxed text-muted">
             Je suis Majed Ayari, consultant SEO, Google Ads, Meta Ads et visibilité dans les IA (GEO). {SITE.workFrom}
           </p>
@@ -35,21 +35,21 @@ export function ProfileContent() {
         </section>
 
         <section aria-labelledby="parcours">
-          <h2 id="parcours" className="font-display text-2xl font-bold">Parcours vérifiable</h2>
-          <ol className="mt-4 space-y-4 border-l-2 border-accent/30 pl-5">
+          <h2 id="parcours">Parcours vérifiable</h2>
+          <ol className="mt-5 space-y-5 border-l-4 border-accent pl-5">
             <li>
-              <p className="text-sm font-medium text-accent">11 janvier 2019</p>
+              <p className="mono text-accent">11 janvier 2019</p>
               <p className="mt-1 text-sm leading-relaxed text-ink">Intervenant au SEO CAMP Day de Lille (compte rendu d'Axecibles).</p>
             </li>
             <li>
-              <p className="text-sm font-medium text-accent">Livre blanc</p>
+              <p className="mono text-accent">Livre blanc</p>
               <p className="mt-1 text-sm leading-relaxed text-ink">Co-auteur de « Les secrets du netlinking révélés par 9 experts SEO » (Rocketlinks).</p>
             </li>
             {CASES.map((c) => {
               const page = PAGES.find((p) => p.id === c.id);
               return (
                 <li key={c.id}>
-                  <p className="text-sm font-medium text-accent">{c.period}</p>
+                  <p className="mono text-accent">{c.period}</p>
                   <p className="mt-1 text-sm leading-relaxed text-ink">
                     {c.service} pour {c.client}.{" "}
                     <a href={page?.url ?? "/etudes-de-cas/"} className="font-medium text-accent hover:underline">Lire l'étude de cas</a>
@@ -61,7 +61,7 @@ export function ProfileContent() {
         </section>
 
         <section aria-labelledby="profils">
-          <h2 id="profils" className="font-display text-2xl font-bold">Me retrouver en ligne</h2>
+          <h2 id="profils">Me retrouver en ligne</h2>
           <p className="mt-4 leading-relaxed text-muted">
             Plusieurs personnes portent le nom de Majed Ayari. Ce sont mes profils :
           </p>
