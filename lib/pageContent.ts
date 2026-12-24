@@ -8,7 +8,9 @@ export type Block =
   | { type: "list"; items: string[] }
   | { type: "steps"; items: { title: string; text: string }[] }
   | { type: "table"; head: string[]; rows: string[][] }
-  | { type: "link"; text: string; href: string };
+  | { type: "link"; text: string; href: string }
+  /** Graphique ou visuel : fichier de public/, dimensions réelles, légende qui dit d'où viennent les chiffres. */
+  | { type: "figure"; src: string; alt: string; width: number; height: number; caption?: string };
 
 export type Section = {
   id: string;
@@ -110,7 +112,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Google Ads",
+            "text": "Consultant Google Ads : campagnes et audit de compte",
             "href": "/services/google-ads/"
           },
           {
@@ -1650,17 +1652,18 @@ export const CONTENT: Record<string, PageContent> = {
       "label": "Demander mon audit GEO"
     }
   },
-  // ───────────────────────── S30 · Consultant Google Ads (chaîne entités → écart → rédaction → humanizer/boileau, 14/10/2026) ─────────────────────────
+  // ───────── S30 · Consultant Google Ads en Tunisie (seo-contentX, entités + HCU, 24/12/2026 ; remplace l.ancien contenu S30 et la page N02 supprimée) ─────────
   S30: {
-    "answer": "Un consultant Google Ads pilote vos campagnes de publicité sur Google : structure du compte, mots-clés, annonces, suivi des conversions et arbitrage du budget. Je suis Majed Ayari, consultant freelance. Je travaille depuis Hammamet (Tunisie) et Scott (Québec), pour des entreprises en France, au Québec et en Tunisie. Un audit de compte coûte de 400 à 500 DT, une gestion mensuelle de 400 à 1 500 DT par mois en forfait fixe, hors taxes. Je ne prends aucun pourcentage sur votre budget publicitaire.",
+    "meta": "Consultant Google Ads en Tunisie : audit de compte, gestion des campagnes et lien avec votre référencement naturel (SEO). Forfait de 400 à 1 500 DT par mois.",
+    "answer": "Je suis Majed Ayari, consultant Google Ads en Tunisie. Je travaille depuis Hammamet. Un consultant Google Ads pilote vos campagnes de publicité sur Google : compte, mots-clés, annonces, enchères et suivi des conversions. L'audit de compte coûte 400 à 500 DT et la gestion mensuelle coûte 400 à 1 500 DT par mois, hors taxes. Je ne prends aucun pourcentage sur votre budget publicitaire. Vous restez propriétaire de votre compte Google Ads. Je réponds sous 48 heures.",
     "sections": [
       {
-        "id": "role",
+        "id": "ce-que-fait-un-consultant-google-ads",
         "h2": "Ce que fait un consultant Google Ads",
         "blocks": [
           {
             "type": "p",
-            "text": "Il s'occupe du compte à votre place, ou à vos côtés. Mon travail tient en cinq activités."
+            "text": "Sur le Réseau de recherche, Google Ads affiche vos annonces au moment où une personne cherche ce que vous vendez. Vous y payez au clic, et le prix de ce clic se décide aux enchères. Le consultant Google Ads pilote les campagnes pour que chaque dinar investi serve une demande ou une vente."
           },
           {
             "type": "table",
@@ -1677,13 +1680,13 @@ export const CONTENT: Record<string, PageContent> = {
               ],
               [
                 "Mots-clés et termes de recherche",
-                "Ce que les gens tapent vraiment, mots-clés négatifs à exclure",
-                "Stopper les clics sans intention d'achat"
+                "Ce que les gens tapent vraiment, mots-clés négatifs à exclure, par exemple « gratuit » ou « emploi »",
+                "Arrêter les clics sans intention d'achat"
               ],
               [
                 "Annonces et pages de destination",
-                "Titres, descriptions et page d'arrivée",
-                "Tester des angles, garder ce qui gagne"
+                "Titres, descriptions et page d'arrivée de votre site web",
+                "Tester des angles (prix, délai, garantie), garder ce qui gagne"
               ],
               [
                 "Suivi des conversions",
@@ -1698,127 +1701,189 @@ export const CONTENT: Record<string, PageContent> = {
             ]
           },
           {
+            "type": "p",
+            "text": "Le métier porte plusieurs noms : consultant SEA, expert Google Ads, gestionnaire de campagnes. SEA veut dire Search Engine Advertising, le référencement payant. Je propose aussi Bing Ads, la publicité sur le moteur Bing de Microsoft."
+          }
+        ]
+      },
+      {
+        "id": "l-audit-de-compte-google-ads-premiere-et",
+        "h2": "L'audit de compte Google Ads, première étape",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "L'audit de compte Google Ads dit où part votre budget et quoi corriger d'abord. Je le rends en une semaine, par écrit."
+          },
+          {
+            "type": "p",
+            "text": "L'audit couvre quatre points :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Structure du compte : campagnes, groupes d'annonces, mots-clés.",
+              "Suivi des conversions : ce qui est compté, et combien de fois.",
+              "Termes de recherche : les requêtes qui ont déclenché vos annonces.",
+              "Dépenses : les clics payés sans demande derrière."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Je vérifie d'abord ce qui est compté comme « conversion ». Google Ads optimise vers l'objectif qu'on lui donne. Si le suivi compte des demandes qui ne sont pas de vrais prospects, le compte avance vers le mauvais but. Exemples d'erreurs : un appel compté deux fois, un formulaire sans suite, un clic sur un numéro."
+          },
+          {
             "type": "link",
-            "text": "Voir comment je mène un audit de compte",
+            "text": "Audit Google Ads : le détail",
             "href": "/services/google-ads/audit-compte/"
           }
         ]
       },
       {
-        "id": "mesure",
-        "h2": "Je vérifie d'abord ce que le compte compte comme « conversion »",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Google Ads optimise vers l'objectif qu'on lui donne, et il le fait vite. Si le suivi compte comme conversions des demandes qui ne sont pas de vrais prospects, le compte avance vers le mauvais but. Avant de toucher aux campagnes, je contrôle donc ce qui est compté : un appel compté deux fois, un formulaire sans suite, un clic sur un numéro."
-          },
-          {
-            "type": "link",
-            "text": "Vérifier que vos conversions sont de vrais clients",
-            "href": "/ressources/mesure/conversions-ga4-google-ads/"
-          },
-          {
-            "type": "link",
-            "text": "Mon travail de suivi des conversions (GA4 pour les statistiques, Google Tag Manager pour poser les balises de suivi)",
-            "href": "/services/mesure-conversions/"
-          }
-        ]
-      },
-      {
-        "id": "campagnes",
+        "id": "quel-type-de-campagne-pour-quel-objectif",
         "h2": "Quel type de campagne pour quel objectif",
         "blocks": [
           {
             "type": "p",
-            "text": "Le bon type de campagne dépend de ce que vous vendez et de la qualité de votre suivi."
+            "text": "Le type de campagne dépend de ce que vous vendez et de la qualité de votre suivi."
           },
           {
             "type": "table",
             "head": [
-              "Type",
+              "Type de campagne",
+              "Où vos annonces s'affichent",
               "Quand je le propose"
             ],
             "rows": [
               [
                 "Réseau de recherche (Search)",
-                "Capter une demande qui existe déjà : « agence », « prix », « devis »"
+                "Dans les résultats de Google, au-dessus ou en dessous des résultats naturels",
+                "Capter une demande qui existe déjà : « devis », « prix », « près de moi »"
               ],
               [
                 "Performance Max",
-                "Google diffuse vos annonces sur tous ses espaces : boutique en ligne ou flux produits, quand le suivi des ventes est fiable"
-              ],
-              [
-                "Display et YouTube",
-                "Se faire connaître, relancer les visiteurs"
+                "Sur tous les espaces de Google à la fois : recherche, YouTube, Gmail, Maps, sites partenaires",
+                "Quand le suivi des ventes ou des demandes est fiable"
               ],
               [
                 "Shopping",
-                "Catalogue produits relié à Google Merchant Center"
+                "Fiches produits avec photo et prix",
+                "Catalogue relié à Google Merchant Center"
+              ],
+              [
+                "Display et YouTube",
+                "Bannières sur des sites partenaires, vidéos sur YouTube",
+                "Se faire connaître, relancer les visiteurs de votre site"
               ]
             ]
           },
           {
-            "type": "link",
-            "text": "Google Ads ou Facebook Ads : lequel choisir",
-            "href": "/ressources/google-ads/google-ads-ou-facebook-ads/"
+            "type": "p",
+            "text": "Une boutique en ligne utilise Google Shopping quand elle vend dans un pays où Google propose ce format. Je mets Shopping en place pour des clients qui vendent hors de Tunisie, pas pour le marché tunisien."
           },
           {
-            "type": "link",
-            "text": "Mon travail sur Meta Ads",
-            "href": "/services/meta-ads/"
+            "type": "p",
+            "text": "Une PME de services commence le plus souvent par le Réseau de recherche : la personne qui tape « devis » a déjà un besoin."
           }
         ]
       },
       {
-        "id": "budget",
-        "h2": "Budget et enchères : comment je décide",
+        "id": "budget-encheres-et-ia-de-google",
+        "h2": "Budget, enchères et IA de Google",
         "blocks": [
           {
             "type": "p",
-            "text": "Le budget se calcule à l'envers. On part du nombre de demandes ou de ventes visé et du coût d'acquisition que votre marge accepte. On en déduit la dépense mensuelle, puis on vérifie qu'elle tient face au coût par clic de votre secteur."
+            "text": "Le budget se calcule à l'envers. Je pars du nombre de demandes ou de ventes visé et du coût d'acquisition que votre marge accepte. J'en déduis la dépense mensuelle, puis je la compare au coût par clic de votre secteur."
           },
           {
             "type": "p",
-            "text": "Avec les enchères automatiques (Smart Bidding), Google règle l'enchère à chaque recherche selon l'objectif choisi. Il lui faut des conversions fiables pour apprendre. Tant que le suivi ne l'est pas, je préfère des enchères plus simples, que je contrôle."
+            "text": "Je n'impose ni budget minimum ni taille de site minimum."
           },
           {
             "type": "p",
-            "text": "Je n'impose ni budget minimum ni taille de site minimum : on démarre avec le budget dont vous disposez."
+            "text": "Deux chiffres mesurent le résultat :"
+          },
+          {
+            "type": "table",
+            "head": [
+              "Indicateur",
+              "Calcul",
+              "Pour qui"
+            ],
+            "rows": [
+              [
+                "Coût par demande",
+                "Dépense publicitaire ÷ nombre de demandes reçues",
+                "Services, formation, B2B"
+              ],
+              [
+                "ROAS",
+                "Chiffre d'affaires des publicités ÷ dépense publicitaire",
+                "Boutique en ligne"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Exemple de calcul, avec des chiffres inventés : 1 000 DT de dépense et 4 000 DT de ventes donnent un ROAS de 4. Le ROAS ne compte pas votre marge. Le retour sur investissement, lui, la compte : un ROAS de 4 peut perdre de l'argent si la marge est faible."
+          },
+          {
+            "type": "p",
+            "text": "Smart Bidding regroupe les enchères automatiques de Google fondées sur les conversions ; elles reposent sur l'IA. À chaque recherche, les enchères automatiques calculent la probabilité de conversion et ajustent l'enchère. Ces stratégies d'enchères ont besoin de conversions fiables pour apprendre. Tant que le suivi n'est pas fiable, je préfère des enchères plus simples, que je contrôle, comme le coût par clic manuel."
           },
           {
             "type": "link",
-            "text": "Prix de Google Ads : budget et coût par clic",
+            "text": "Prix de Google Ads : budget et coût par clic",
             "href": "/ressources/google-ads/prix-google-ads/"
           }
         ]
       },
       {
-        "id": "methode",
+        "id": "suivi-des-conversions-appels-formulaires",
+        "h2": "Suivi des conversions : appels, formulaires, WhatsApp",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une conversion est l'action que vous attendez du visiteur : un appel, un formulaire envoyé, un rendez-vous, un achat. Chaque demande doit être comptée une seule fois."
+          },
+          {
+            "type": "p",
+            "text": "Je pose le suivi avec deux outils de Google :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Google Tag Manager pose les balises de suivi sur votre site.",
+              "GA4 compte les visites et les actions."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Je rapproche ensuite ces chiffres de votre CRM quand vous en avez un. J'ai mis en place le suivi des appels et de WhatsApp chez des clients."
+          },
+          {
+            "type": "link",
+            "text": "Suivi des conversions : le service",
+            "href": "/services/mesure-conversions/"
+          },
+          {
+            "type": "link",
+            "text": "Vérifier que vos conversions Google Ads sont de vrais clients",
+            "href": "/ressources/mesure/conversions-ga4-google-ads/"
+          }
+        ]
+      },
+      {
+        "id": "ma-methode-en-cinq-etapes",
         "h2": "Ma méthode en cinq étapes",
         "blocks": [
           {
-            "type": "steps",
+            "type": "list",
             "items": [
-              {
-                "title": "Audit du compte",
-                "text": "Structure, suivi, dépenses inutiles, termes de recherche. L'audit est payant et rendu en une semaine, par écrit."
-              },
-              {
-                "title": "Correction du suivi",
-                "text": "Appels, formulaires et rendez-vous comptés une seule fois, au bon endroit."
-              },
-              {
-                "title": "Restructuration",
-                "text": "Campagnes regroupées par objectif, mots-clés négatifs, budgets déplacés vers ce qui convertit."
-              },
-              {
-                "title": "Annonces",
-                "text": "Nouvelles variantes testées par angle, pages de destination alignées avec l'annonce."
-              },
-              {
-                "title": "Pilotage",
-                "text": "Arbitrages réguliers et point chiffré, avec la décision prise et la raison."
-              }
+              "Audit du compte : structure, suivi, dépenses inutiles, termes de recherche.",
+              "Correction du suivi : appels, formulaires et rendez-vous comptés une seule fois.",
+              "Restructuration : campagnes regroupées par objectif, mots-clés négatifs, budgets déplacés vers ce qui convertit.",
+              "Annonces : nouvelles variantes testées par angle, pages de destination alignées avec l'annonce.",
+              "Pilotage : arbitrages réguliers et rapport mensuel commenté."
             ]
           },
           {
@@ -1829,140 +1894,321 @@ export const CONTENT: Record<string, PageContent> = {
         ]
       },
       {
-        "id": "tarifs",
-        "usp": "U7",
-        "h2": "Tarifs",
+        "id": "tarifs-d-un-consultant-google-ads-en-tun",
+        "h2": "Tarifs d'un consultant Google Ads en Tunisie",
         "blocks": [
+          {
+            "type": "p",
+            "text": "Un devis écrit précise le périmètre avant tout engagement."
+          },
           {
             "type": "table",
             "head": [
               "Formule",
-              "Pour quoi",
-              "Prix (hors taxes)"
+              "Ce que vous recevez",
+              "Prix (hors taxes)",
+              "Condition"
             ],
             "rows": [
               [
                 "Audit de compte",
-                "Où part le budget, quoi corriger d'abord. Rendu en une semaine",
-                "400 à 500 DT"
+                "Où part le budget, quoi corriger d'abord",
+                "400 à 500 DT",
+                "Payant, rendu en une semaine"
               ],
               [
                 "Gestion mensuelle",
-                "Pilotage continu des campagnes, engagement minimum de 3 mois",
-                "400 à 1 500 DT par mois, forfait fixe"
+                "Pilotage continu des campagnes, rapport mensuel commenté",
+                "400 à 1 500 DT par mois, forfait fixe",
+                "Engagement minimum de 3 mois"
               ],
               [
                 "Mission ponctuelle",
-                "Refonte de compte, intervention sur un point précis",
-                "500 DT par jour"
+                "Intervention ponctuelle sur le compte",
+                "500 DT par jour",
+                "Sur devis"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "Je ne prends aucun pourcentage sur votre budget publicitaire : mon forfait ne change pas si vous dépensez davantage. Le règlement se fait par virement bancaire. Les clients en France sont facturés en euros, sans taxe, ainsi que ceux du Québec ; pour la Tunisie, la TVA de 19 % s'ajoute."
+            "text": "Mon forfait ne change pas si vous dépensez davantage. Le budget publicitaire, payé à Google, s'ajoute à ces prix."
+          },
+          {
+            "type": "p",
+            "text": "Le règlement se fait par virement bancaire. Une entreprise en Tunisie paie la TVA de 19 %. Une entreprise en France ou au Québec est facturée sans taxe."
           },
           {
             "type": "link",
-            "text": "Comprendre le prix de Google Ads",
-            "href": "/ressources/google-ads/prix-google-ads/"
+            "text": "Tous les tarifs",
+            "href": "/tarifs/"
           }
         ]
       },
       {
-        "id": "tunisie-marche",
-        "h2": "Vos clients sont en Tunisie ?",
+        "id": "google-ads-en-tunisie-langues-et-paiemen",
+        "h2": "Google Ads en Tunisie : langues et paiement",
         "blocks": [
           {
             "type": "p",
-            "text": "Les recherches se tapent en français, en arabe ou en mélange des deux. Je construis les listes de mots-clés dans les deux langues, et les annonces suivent la langue de la recherche. J'ai aussi mis en place le suivi des appels et de WhatsApp chez des clients, utile quand vos clients vous contactent ainsi."
+            "text": "Vos clients tapent leurs recherches en français, en arabe ou dans un mélange des deux. Je construis les listes de mots-clés dans les deux langues, et les annonces suivent la langue de la recherche."
+          },
+          {
+            "type": "p",
+            "text": "Votre compte Google Ads n'a pas à être ouvert en Tunisie. Vous gardez la main sur le compte et sur son moyen de paiement."
           },
           {
             "type": "link",
-            "text": "Consultant Google Ads en Tunisie",
-            "href": "/tunisie/google-ads/"
+            "text": "Payer Google Ads depuis la Tunisie",
+            "href": "/ressources/google-ads/payer-google-ads-depuis-la-tunisie/"
           }
         ]
       },
       {
-        "id": "freelance-agence",
-        "h2": "Consultant freelance ou agence",
+        "id": "resultats-sur-deux-comptes-google-ads",
+        "h2": "Résultats sur deux comptes Google Ads",
         "blocks": [
           {
             "type": "p",
-            "text": "Freelance ou agence, le bon choix dépend de votre situation. Posez ces questions à moi comme à une agence."
+            "text": "Ces deux relevés viennent de comptes que je pilote. Les clients restent anonymes, et les graphiques sont établis à partir des données des comptes."
+          },
+          {
+            "type": "p",
+            "text": "Sur le compte d'une boutique en ligne de cosmétiques au Canada, j'ai plafonné les enchères et réduit les budgets quotidiens entre le 19 et le 31 août 2026. D'une période de 30 jours à la suivante, la dépense est passée de 3 377 à 2 040 dollars canadiens, soit 40 % de moins. Les clics sont passés de 6 286 à 7 259, et le coût par clic de 0,54 à 0,28 dollar. Je ne cite pas les ventes : le suivi des ventes était trop récent sur la première période pour comparer."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/google-ads-boutique-en-ligne-avant-apres.svg",
+            "alt": "Graphique : dépense, clics et coût par clic d'une boutique en ligne de cosmétiques, deux périodes de 30 jours avant et après le 26 août 2026",
+            "width": 960,
+            "height": 440,
+            "caption": "Données Google Ads du compte, extraites le 24 décembre 2026. Client anonymisé. Avant : du 27 juillet au 25 août 2026. Après : du 26 août au 24 septembre 2026."
+          },
+          {
+            "type": "p",
+            "text": "Sur le compte d'un fabricant de vitrines et de présentoirs de magasin au Québec, qui vend à des entreprises, j'ai posé un plafond de coût par clic. En 22 jours, les clics sont passés de 99 à 216 et le coût par clic de 3,69 à 1,97 dollar canadien, pour une dépense de 366 puis 425 dollars. Le compte a compté 0 puis 2 demandes sur ces deux périodes : ce nombre est trop faible pour conclure sur le coût par demande."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/google-ads-fabricant-b2b-avant-apres.svg",
+            "alt": "Graphique : dépense, clics et coût par clic d'un fabricant de vitrines et de présentoirs, 22 jours avant et après le plafond de coût par clic",
+            "width": 960,
+            "height": 440,
+            "caption": "Données Google Ads du compte, extraites le 24 décembre 2026. Client anonymisé. Avant : du 12 juillet au 2 août 2026. Après : du 4 au 25 août 2026."
+          },
+          {
+            "type": "p",
+            "text": "Ces chiffres décrivent deux comptes, pas le vôtre. Un clic à 0,28 dollar ne vaut que s'il amène une demande ou une vente."
+          }
+        ]
+      },
+      {
+        "id": "ce-que-je-ne-promets-pas",
+        "h2": "Ce que je ne promets pas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Je ne promets ni ROAS, ni coût par demande, ni délai de résultat. Une stratégie d'enchères automatiques passe par une phase d'apprentissage, et une tendance se juge sur des données propres."
+          },
+          {
+            "type": "p",
+            "text": "Je vous montre les chiffres au fil du pilotage, avec la décision prise et sa raison."
+          }
+        ]
+      },
+      {
+        "id": "google-ads-et-referencement-naturel-seo",
+        "h2": "Google Ads et référencement naturel (SEO)",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le référencement naturel complète Google Ads : les deux placent votre site sur la même page de résultats, par deux chemins."
+          },
+          {
+            "type": "table",
+            "head": [
+              "",
+              "Google Ads",
+              "Référencement naturel (SEO)"
+            ],
+            "rows": [
+              [
+                "Ce que vous payez",
+                "Chaque clic sur le Réseau de recherche",
+                "Le travail sur le site, pas le clic"
+              ],
+              [
+                "Délai d'apparition",
+                "Dès que Google approuve les annonces",
+                "Après indexation et classement des pages"
+              ],
+              [
+                "Quand vous arrêtez",
+                "Les annonces disparaissent",
+                "Les pages restent en ligne ; leur classement peut évoluer"
+              ],
+              [
+                "Ce que je mesure",
+                "Demandes et coût par demande",
+                "Clics et positions, dans la Search Console"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Les deux canaux s'échangent des données. Les termes de recherche de Google Ads montrent quelles requêtes amènent des demandes : ces requêtes méritent une page travaillée en SEO. Une page bien classée en SEO permet ensuite de tester une enchère plus basse sur la même requête, en vérifiant le total des demandes."
+          },
+          {
+            "type": "p",
+            "text": "Je fais du SEO depuis 2013, et je peux piloter les deux canaux pour le même client."
+          },
+          {
+            "type": "link",
+            "text": "Consultant SEO en Tunisie : le service",
+            "href": "/services/seo/"
+          },
+          {
+            "type": "p",
+            "text": "Une partie des recherches passe aussi par les IA comme ChatGPT. Être cité par ces IA relève d'un autre travail, le GEO."
+          },
+          {
+            "type": "link",
+            "text": "Consultant GEO en Tunisie : le service",
+            "href": "/services/geo/"
+          }
+        ]
+      },
+      {
+        "id": "google-ads-et-publicite-sur-les-reseaux-",
+        "h2": "Google Ads et publicité sur les réseaux sociaux",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sur le Réseau de recherche, Google Ads répond à une recherche. La publicité sur les réseaux sociaux, Facebook et Instagram, montre une offre à une personne qui ne cherchait pas. Ces deux formes de publicité en ligne comptent chacune la même demande : le rapprochement avec le CRM évite le double compte."
+          },
+          {
+            "type": "link",
+            "text": "Google Ads ou Facebook Ads : lequel choisir",
+            "href": "/ressources/google-ads/google-ads-ou-facebook-ads/"
+          },
+          {
+            "type": "link",
+            "text": "Consultant Facebook Ads : le service",
+            "href": "/services/meta-ads/"
+          }
+        ]
+      },
+      {
+        "id": "consultant-google-ads-ou-agence-google-a",
+        "h2": "Consultant Google Ads ou agence Google Ads",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Posez ces questions à un consultant comme à une agence."
           },
           {
             "type": "table",
             "head": [
               "Question à poser",
-              "Consultant freelance",
+              "Consultant",
               "Agence"
             ],
             "rows": [
               [
-                "Qui optimise votre compte ?",
-                "Moi, la personne que vous avez rencontrée",
-                "À demander : une équipe, avec parfois un chef de projet entre vous et le compte"
+                "Qui pilote votre compte ?",
+                "Moi, la personne à qui vous avez parlé",
+                "À demander : une équipe, avec parfois un chef de projet entre vous et le compte"
               ],
               [
                 "Plusieurs canaux en parallèle",
-                "Limités à une personne : je ne fais pas tout en même temps",
+                "Limités à une personne",
                 "Équipes par canal possibles"
               ],
               [
                 "Continuité en cas d'absence",
-                "Point faible du modèle freelance : à discuter avant de signer",
+                "Point faible d'un consultant seul",
                 "Point fort habituel d'une équipe"
+              ],
+              [
+                "Rémunération",
+                "Forfait fixe, sans pourcentage du budget",
+                "À demander : forfait ou pourcentage du budget"
               ]
             ]
           },
           {
             "type": "link",
-            "text": "Freelance ou agence : comment choisir",
+            "text": "Consultant ou agence : comment choisir",
             "href": "/ressources/choisir/freelance-ou-agence-seo/"
           }
-        ],
-        "usp": "U3"
+        ]
+      },
+      {
+        "id": "qui-pilote-votre-compte",
+        "h2": "Qui pilote votre compte",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Je pilote moi-même votre compte, de l'audit au rapport mensuel. Je pilote des comptes Google Ads depuis 2022. Je suis consultant en marketing digital : SEO, GEO, Google Ads et Meta Ads."
+          },
+          {
+            "type": "p",
+            "text": "J'ai obtenu la certification Google Ads sur le Réseau de Recherche. Je détiens la certification Google Ads pour le Réseau Display, obtenue le 19 juin 2026. Je détiens aussi deux certifications Google Marketing Platform, obtenues le 18 février 2026 : Display & Video 360 et Campaign Manager 360."
+          },
+          {
+            "type": "link",
+            "text": "Parcours de Majed Ayari",
+            "href": "/a-propos/"
+          },
+          {
+            "type": "link",
+            "text": "Formation Google Ads",
+            "href": "/formations/google-ads/"
+          }
+        ]
       }
     ],
     "faq": [
       {
-        "q": "Quel est le tarif d'un consultant Google Ads ?",
-        "a": "Chez moi, l'audit de compte coûte de 400 à 500 DT et la gestion mensuelle de 400 à 1 500 DT par mois en forfait fixe, hors taxes. Je ne prends aucun pourcentage sur le budget publicitaire. Le budget publicitaire lui-même, payé à Google, s'ajoute."
+        "q": "Quel est le tarif d'un consultant Google Ads en Tunisie ?",
+        "a": "Mon audit de compte coûte 400 à 500 DT et ma gestion mensuelle 400 à 1 500 DT par mois, hors taxes. Le budget publicitaire payé à Google s'ajoute."
       },
       {
-        "q": "Quel budget minimum pour démarrer ?",
-        "a": "Je n'impose pas de budget minimum. On part du nombre de demandes visé et du coût que votre marge accepte, puis on vérifie face au coût par clic de votre secteur."
+        "q": "Quel budget Google Ads faut-il pour démarrer ?",
+        "a": "Je n'impose aucun budget minimum pour démarrer une campagne Google Ads. Le budget part du nombre de demandes visé et du coût que votre marge accepte."
       },
       {
-        "q": "Qui est propriétaire du compte Google Ads ?",
-        "a": "Vous. Je travaille dans votre compte, avec les accès que vous me donnez, et vous gardez la main sur le compte et sur la carte de paiement."
+        "q": "Qui est propriétaire du compte Google Ads ?",
+        "a": "Vous êtes propriétaire du compte Google Ads. Je travaille avec les accès que vous me donnez."
       },
       {
-        "q": "L'audit est-il payant ?",
-        "a": "Oui : de 400 à 500 DT pour un compte Google Ads, rendu en une semaine, par écrit."
+        "q": "L'audit de compte Google Ads est-il payant ?",
+        "a": "Oui, l'audit de compte est payant. Son prix figure dans le tableau des tarifs, et je le rends par écrit."
       },
       {
-        "q": "Combien de temps avant de voir des résultats ?",
-        "a": "Je ne peux pas vous donner de délai ferme. Les campagnes ont une phase d'apprentissage de quelques semaines, et on juge une tendance sur des données propres, pas sur quelques jours. Je vous montre les chiffres au fil du pilotage."
+        "q": "Quelle différence entre un consultant et un expert Google Ads ?",
+        "a": "Consultant Google Ads et expert Google Ads désignent le même métier. Demandez plutôt qui pilotera votre compte, et sur quel chiffre la personne sera jugée."
       },
       {
-        "q": "Comment suivez-vous les appels, WhatsApp et les formulaires ?",
-        "a": "Avec Google Tag Manager (qui pose les balises de suivi) et GA4 (qui compte les visites et les actions), et un rapprochement avec votre CRM quand vous en avez un. J'ai mis en place le suivi des appels et de WhatsApp chez des clients. Chaque demande doit être comptée une seule fois."
+        "q": "Combien de temps avant de voir des résultats sur Google Ads ?",
+        "a": "Je ne donne aucun délai ferme de résultat sur Google Ads. Les annonces peuvent s'afficher dès que Google les approuve, mais une tendance se juge après la phase d'apprentissage."
       },
       {
-        "q": "Y a-t-il un engagement de durée ?",
-        "a": "Pour la gestion mensuelle, l'engagement minimum est de 3 mois. L'audit est ponctuel."
+        "q": "Y a-t-il un engagement de durée ?",
+        "a": "Oui, la gestion mensuelle demande un engagement minimum de 3 mois. L'audit de compte est ponctuel."
       },
       {
-        "q": "Intervenez-vous aussi sur Meta Ads ?",
-        "a": "Oui, et sur le suivi des conversions. Les deux canaux se pilotent ensemble pour ne pas se disputer les mêmes demandes."
+        "q": "Faut-il choisir entre Google Ads et le SEO ?",
+        "a": "Non, Google Ads et le SEO se complètent. Google Ads peut amener des demandes pendant que les pages gagnent leur place en référencement naturel."
+      },
+      {
+        "q": "Travaillez-vous pour des entreprises hors de Tunisie ?",
+        "a": "Oui, je travaille aussi pour des entreprises en France et au Québec. Elles sont facturées sans taxe."
       }
     ],
     "cta": {
-      "title": "Parlons de votre compte",
-      "text": "Décrivez-moi votre situation. L'audit de compte est payant (400 à 500 DT) et rendu en une semaine : il vous dit où part le budget et quoi corriger d'abord.",
+      "title": "Parlons de votre compte Google Ads",
+      "text": "Décrivez votre activité et ce que vous attendez de vos campagnes, par le formulaire ou par WhatsApp au +216 50 908 530.",
       "label": "Demander un audit de compte"
     }
   },
@@ -2086,7 +2332,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Voir la gestion Google Ads",
+            "text": "Consultant Google Ads : la gestion mensuelle",
             "href": "/services/google-ads/"
           }
         ]
@@ -2101,7 +2347,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Voir comment je pilote un compte",
+            "text": "Comment un consultant Google Ads pilote un compte",
             "href": "/services/google-ads/"
           }
         ]
@@ -2152,8 +2398,8 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Google Ads depuis la Tunisie",
-            "href": "/tunisie/google-ads/"
+            "text": "Consultant Google Ads en Tunisie : le service",
+            "href": "/services/google-ads/"
           }
         ]
       }
@@ -2243,7 +2489,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Mon service Google Ads",
+            "text": "Consultant Google Ads : le service complet",
             "href": "/services/google-ads/"
           }
         ]
@@ -2837,7 +3083,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Voir mon travail sur Google Ads",
+            "text": "Consultant Google Ads en Tunisie",
             "href": "/services/google-ads/"
           },
           {

@@ -291,7 +291,7 @@
     "title": "Vous êtes en France et cherchez un consultant SEO en Tunisie ?",
     "text": "Cette page s'adresse d'abord aux entreprises tunisiennes. Si vous êtes en France, la même méthode s'applique à votre site sur Google.fr : je travaille depuis Hammamet, en français, à une heure de Paris au plus.",
     "query": "consultant seo hammamet",
-    "link": "P07"
+    "link": "H04"
    }
   },
   {
@@ -463,15 +463,18 @@
    "label": "Google Ads",
    "silo": "/services/google-ads/",
    "url": "/services/google-ads/",
-   "h1": "Consultant Google Ads : des campagnes pilotées sur vos rendez-vous, pas sur des clics",
+   "h1": "Consultant Google Ads en Tunisie : audit de compte, campagnes et suivi des conversions",
    "pageType": "Service (pilier silo)",
    "primaryQuery": "consultant google ads",
    "queries": [
+    "consultant google ads tunisie",
     "expert google ads",
-    "freelance google ads",
     "consultant sea",
-    "expert sea",
-    "freelance google ads tunisie"
+    "agence google ads",
+    "gestion google ads",
+    "google ads tunisie",
+    "agence google ads tunisie",
+    "gestion google ads depuis la tunisie"
    ],
    "cluster": "Services Google Ads",
    "intent": "commerciale",
@@ -494,10 +497,10 @@
    "lock": "",
    "status": "squelette",
    "tunisie": {
-    "title": "Un consultant Google Ads en Tunisie, des campagnes en euros",
-    "text": "Je gère vos campagnes depuis la Tunisie, mais elles tournent sur votre compte, en euros, ciblées sur la France. Vous gardez la main sur le compte et sur la carte de paiement.",
-    "query": "freelance google ads tunisie",
-    "link": "N02"
+    "title": "Vous êtes en France et cherchez un consultant Google Ads en Tunisie ?",
+    "text": "Je gère vos campagnes depuis Hammamet, mais elles tournent sur votre compte, en euros, ciblées sur la France. Vous gardez la main sur le compte et sur son moyen de paiement.",
+    "query": "gestion google ads depuis la tunisie",
+    "link": "S31"
    }
   },
   {
@@ -1663,7 +1666,7 @@
     "title": "Google Ads depuis la Tunisie",
     "text": "Ce guide part de la réalité tunisienne (paiement en devises, petits budgets) et la compare aux comptes français que je gère.",
     "query": "guide google ads tunisie",
-    "link": "N02"
+    "link": "S30"
    }
   },
   {
@@ -2268,45 +2271,6 @@
     "text": "Je ne suis pas une agence : vous travaillez directement avec moi, depuis Hammamet, sans intermédiaire ni chef de projet. Pour une entreprise française, la mesure se fait sur Google.fr, dans votre propre Search Console.",
     "query": "agence seo tunisie pour entreprise française",
     "link": "S10"
-   }
-  },
-  {
-   "id": "N02",
-   "label": "Google Ads en Tunisie",
-   "silo": "/tunisie/",
-   "url": "/tunisie/google-ads/",
-   "h1": "Consultant Google Ads en Tunisie : des campagnes rentables malgré le paiement en devises",
-   "pageType": "Service (marché Tunisie)",
-   "primaryQuery": "consultant google ads tunisie",
-   "queries": [
-    "google ads tunisie",
-    "agence google ads tunisie",
-    "publicité google tunisie",
-    "gestion google ads depuis la tunisie"
-   ],
-   "cluster": "Tunisie",
-   "intent": "commerciale",
-   "personas": [
-    "EXP",
-    "STA"
-   ],
-   "about": "Google Ads (Q271982)",
-   "mentions": [
-    "carte technologique",
-    "dinar tunisien",
-    "Google.tn"
-   ],
-   "schema": "Service + Offer + FAQPage + BreadcrumbList",
-   "inbound": "N01, S30, R-A01",
-   "gap": "Rapport SERP 06/10 : 10/10 agences, annuaires ou plateformes, aucun consultant nommé.",
-   "priority": "P1",
-   "lock": "",
-   "status": "squelette",
-   "tunisie": {
-    "title": "Annonceur en France ? Le paiement en devises ne vous concerne pas",
-    "text": "Les contraintes de carte technologique ne touchent que les annonceurs établis en Tunisie. Pour une entreprise française, je gère le compte depuis la Tunisie et vous payez Google directement en euros.",
-    "query": "gestion google ads depuis la tunisie",
-    "link": "S30"
    }
   },
   {
