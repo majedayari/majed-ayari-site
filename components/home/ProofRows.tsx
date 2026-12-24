@@ -31,7 +31,7 @@ export function ProofRows() {
         </div>
 
         <h3 className="cases__t">Publicité, recherche IA et automatisation</h3>
-        <p className="cases__i">Les captures viennent des comptes Google Ads et Meta Ads et de ChatGPT. Sauf le CNFSE, les clients publicitaires sont anonymisés : leurs noms sont recadrés et les noms des campagnes sont floutés. Le détail et les limites de chaque relevé sont sur la page du service.</p>
+        <p className="cases__i">Les captures viennent des comptes Google Ads et Meta Ads et de ChatGPT. Les clients publicitaires sont anonymisés : leurs noms sont recadrés et les noms des campagnes sont floutés. Le détail et les limites de chaque relevé sont sur la page du service.</p>
         <ul className="cases">
           {AD_CASES.map((c) => (
             <li key={c.img}>
