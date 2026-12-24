@@ -1,4 +1,5 @@
 import { backlinksOf, breadcrumbsOf, childrenOf, contextualLinks, isPublished, PERSONAS, type SitePage } from "@/lib/structure";
+import { Money } from "@/components/Money";
 import { assertNoPlaceholders, getContent } from "@/lib/pageContent";
 import { PageSections } from "@/components/PageSections";
 import { Differentiators } from "@/components/Differentiators";
@@ -45,7 +46,7 @@ export function PageTemplate({ page }: { page: SitePage }) {
               ))}
             </ol>
           </nav>
-          <h1>{page.h1}</h1>
+          <h1><Money text={page.h1} /></h1>
           {!isContact && page.cluster !== "Légal" && (
             <div className="actions">
               <a href="/contact/" className="btn btn--primary">Réserver un diagnostic →</a>
