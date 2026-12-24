@@ -7,6 +7,7 @@ export const PUBLISHED = new Set<string>([
   "C02", // étude de cas SEO habilitations-electrique.fr (accord client, 06/10/2026)
   "S00", // hub services
   "S10", // service SEO (tarifs validés 14/10/2026)
+  "S20", // consultant GEO en Tunisie (rédigée le 24/12/2026, chaîne entités + HCU)
   "S30", // service Google Ads
   "F02", // formation SEO (10 h en ligne, 800 DT)
   "H03", // méthode

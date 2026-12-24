@@ -378,18 +378,15 @@
    "label": "Référencement IA (GEO)",
    "silo": "/services/geo/",
    "url": "/services/geo/",
-   "h1": "Consultant GEO : faire citer votre entreprise par ChatGPT, Gemini, Perplexity et AI Overviews",
+   "h1": "Consultant GEO en Tunisie : votre visibilité dans ChatGPT, Gemini, Perplexity et les AI Overviews",
    "pageType": "Service (pilier silo)",
    "primaryQuery": "consultant geo",
    "queries": [
-    "agence geo",
-    "expert geo",
-    "agence référencement ia",
-    "optimisation chatgpt",
-    "agence seo ia",
-    "agence de référencement ia",
-    "agence seo geo",
+    "consultant geo tunisie",
     "consultant seo geo",
+    "agence seo geo",
+    "agence geo",
+    "agence seo ia",
     "référencement ia tunisie"
    ],
    "cluster": "Services GEO",
@@ -415,8 +412,8 @@
    "lock": "",
    "status": "squelette",
    "tunisie": {
-    "title": "Le référencement IA depuis la Tunisie, pour être cité en France",
-    "text": "Je mesure depuis la Tunisie ce que ChatGPT, Gemini et Perplexity répondent à vos clients français, puis je corrige ce qui empêche votre marque d'être citée.",
+    "title": "Vous êtes en France et cherchez un consultant GEO en Tunisie ?",
+    "text": "Cette page s'adresse d'abord aux entreprises tunisiennes. Si vous êtes en France, je mesure depuis Hammamet ce que ChatGPT, Gemini, Perplexity et les AI Overviews répondent à vos clients français, et je vous livre le même rapport de visibilité.",
     "query": "référencement ia tunisie",
     "link": "S21"
    }
