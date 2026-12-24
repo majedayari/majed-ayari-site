@@ -48,7 +48,7 @@ export function PageTemplate({ page }: { page: SitePage }) {
           <h1>{page.h1}</h1>
           {!isContact && page.cluster !== "Légal" && (
             <div className="actions">
-              <a href="/contact/" className="btn btn--primary">Réserver un diagnostic</a>
+              <a href="/contact/" className="btn btn--primary">Réserver un diagnostic →</a>
             </div>
           )}
         </div>
@@ -63,20 +63,21 @@ export function PageTemplate({ page }: { page: SitePage }) {
           {showContent && <PageSections content={content} />}
 
           {!cs && page.id !== "H02" && !showContent && page.status !== "publie" && (
-            <p className="rounded-2xl border border-ink/10 bg-cream px-6 py-5 text-sm text-muted">
+            <p className="mono border border-ink/20 bg-cream px-6 py-5 text-muted">
               Cette page est en cours de rédaction.
             </p>
           )}
 
           {children.length > 0 && (
-            <div className="mt-12">
-              <h2 className="font-display text-2xl font-bold">Dans cette rubrique</h2>
-              <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-16">
+              <h2>Dans cette rubrique</h2>
+              <ul className="mt-6 grid gap-[18px] sm:grid-cols-2 lg:grid-cols-3">
                 {children.map((c) => (
                   <li key={c.id}>
-                    <a href={c.url} className="group block h-full rounded-2xl border border-ink/10 p-6 transition-all hover:-translate-y-0.5 hover:border-accent/40 hover:shadow-lg">
-                      <span className="font-display text-lg font-semibold group-hover:text-accent">{c.label}</span>
+                    <a href={c.url} className="card group h-full">
+                      <span className="block font-display text-xl font-extrabold uppercase tracking-tight text-ink group-hover:text-accent">{c.label}</span>
                       <span className="mt-2 block text-sm leading-relaxed text-muted">{c.h1}</span>
+                      <span className="mono mt-4 block text-accent">Voir la page →</span>
                     </a>
                   </li>
                 ))}
@@ -85,12 +86,12 @@ export function PageTemplate({ page }: { page: SitePage }) {
           )}
 
           {linked.length > 0 && (
-            <div className="mt-12">
-              <h2 className="font-display text-2xl font-bold">Guides et outils liés</h2>
-              <ul className="mt-4 space-y-2">
+            <div className="mt-16">
+              <h2>Guides et outils liés</h2>
+              <ul className="ticks mt-5 list-none p-0">
                 {linked.map((r) => (
                   <li key={r.id}>
-                    <a href={r.url} className="font-medium text-accent hover:underline">{r.label}</a>
+                    <a href={r.url} className="font-medium text-accent">{r.label}</a>
                   </li>
                 ))}
               </ul>
@@ -98,13 +99,13 @@ export function PageTemplate({ page }: { page: SitePage }) {
           )}
 
           {related.length > 0 && (
-            <div className="mt-12">
-              <h2 className="font-display text-2xl font-bold">À lire aussi</h2>
-              <ul className="mt-4 space-y-2">
+            <div className="mt-16">
+              <h2>À lire aussi</h2>
+              <ul className="ticks mt-5 list-none p-0">
                 {related.map((r) => (
                   // Ancre = requête primaire de la page cible (règle de maillage seovoc)
                   <li key={r.id}>
-                    <a href={r.url} className="font-medium text-accent hover:underline">{r.primaryQuery}</a>
+                    <a href={r.url} className="font-medium text-accent">{r.primaryQuery}</a>
                   </li>
                 ))}
               </ul>
@@ -120,7 +121,7 @@ export function PageTemplate({ page }: { page: SitePage }) {
 
       {SHOW_BRIEF && page.cluster !== "Légal" && (
         <aside className="container-content pb-16">
-          <details open className="rounded-2xl border-2 border-dashed border-amber-400 bg-amber-50 p-6 text-sm text-ink">
+          <details open className="border-2 border-dashed border-amber-400 bg-cream p-6 text-sm text-ink">
             <summary className="cursor-pointer font-semibold">Brief seovoc · {page.id} · {page.priority} (visible en dev uniquement)</summary>
             <dl className="mt-4 grid gap-x-6 gap-y-2 sm:grid-cols-[200px_1fr]">
               <dt className="font-semibold">Requête primaire</dt><dd>{page.primaryQuery}</dd>
@@ -133,7 +134,7 @@ export function PageTemplate({ page }: { page: SitePage }) {
               <dt className="font-semibold">Requête Tunisie (encart)</dt><dd>{page.tunisie?.query ?? "—"}</dd>
               <dt className="font-semibold">Liens entrants clés</dt><dd>{page.inbound}</dd>
               <dt className="font-semibold">Écart concurrents</dt><dd>{page.gap || "—"}</dd>
-              {page.lock && (<><dt className="font-semibold text-red-700">Verrou</dt><dd className="text-red-700">{page.lock}</dd></>)}
+              {page.lock && (<><dt className="font-semibold text-red-400">Verrou</dt><dd className="text-red-400">{page.lock}</dd></>)}
             </dl>
           </details>
         </aside>

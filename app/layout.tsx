@@ -1,22 +1,13 @@
 import type { Metadata } from "next";
-import { Poppins, Roboto } from "next/font/google";
+import { IBM_Plex_Mono, Inter, Lexend, Pacifico } from "next/font/google";
 import "./globals.css";
 import { SITE } from "@/lib/data";
 import { siteJsonLd } from "@/lib/jsonld";
 
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  variable: "--font-poppins",
-  display: "swap",
-});
-
-const roboto = Roboto({
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
-  variable: "--font-roboto",
-  display: "swap",
-});
+const lexend = Lexend({ subsets: ["latin"], variable: "--font-lexend", display: "swap" });
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+const pacifico = Pacifico({ subsets: ["latin"], weight: "400", variable: "--font-pacifico", display: "swap" });
+const plex = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-plex", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -62,7 +53,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="fr" className={`${poppins.variable} ${roboto.variable}`}>
+    <html lang="fr" className={`${lexend.variable} ${inter.variable} ${pacifico.variable} ${plex.variable}`}>
       <body>
         <script
           type="application/ld+json"
