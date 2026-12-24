@@ -1,14 +1,16 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { Send, CheckCircle2 } from "lucide-react";
 import { SITE } from "@/lib/data";
+import { track } from "@/lib/track";
 import { Reveal } from "./ui/Reveal";
 import { DrawCheck } from "./anime/DrawCheck";
 import { Offices } from "./Offices";
 
 const PROJECT_TYPES = ["Formule Demandes (Google Ads + Meta Ads)", "Formule Visibilité (SEO + GEO)", "Formule Pilotage complet", "Un seul canal", "Automatisation IA", "Audit ou mission ponctuelle", "Formation", "Je ne sais pas encore"];
+const FORM_ID = "demande-devis";
 const BUDGETS = ["À définir ensemble", "Moins de 1 000 DT par mois", "1 000 à 2 500 DT par mois", "Plus de 2 500 DT par mois"];
 
 /** Formulaire de demande (ouvre le client mail, pas de back-end). Réutilisé par la page Contact et par l'accueil. */
@@ -23,9 +25,25 @@ export function QuoteFormCard() {
     message: "",
   });
 
+  // Contexte commun aux événements envoyés à Tag Manager (lib/track.ts) : aucune donnée personnelle.
+  const started = useRef(false);
+  const context = () => ({
+    form_id: FORM_ID,
+    form_name: "Demande de devis",
+    form_location: window.location.pathname,
+    devise_affichee: document.documentElement.dataset.cur ?? "TND",
+  });
+
   const update = (key: keyof typeof form) => (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
-  ) => setForm({ ...form, [key]: e.target.value });
+  ) => {
+    // Première saisie : le visiteur commence le formulaire.
+    if (!started.current) {
+      started.current = true;
+      track({ event: "form_start", ...context(), premier_champ: key });
+    }
+    setForm({ ...form, [key]: e.target.value });
+  };
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -34,6 +52,15 @@ export function QuoteFormCard() {
       `Nom : ${form.name}\nEmail : ${form.email}\nTéléphone : ${form.phone}\n` +
         `Type de projet : ${form.type}\nBudget : ${form.budget}\n\nProjet :\n${form.message}`
     );
+    // Le formulaire ouvre le logiciel de messagerie : l'événement marque la demande préparée, pas l'e-mail envoyé.
+    track({
+      event: "form_submit",
+      ...context(),
+      type_projet: form.type,
+      budget: form.budget,
+      telephone_renseigne: form.phone.trim() !== "",
+      longueur_message: form.message.trim().length,
+    });
     window.location.href = `mailto:${SITE.email}?subject=${subject}&body=${body}`;
     setSent(true);
   };
@@ -55,7 +82,7 @@ export function QuoteFormCard() {
         </p>
       </div>
     ) : (
-      <form onSubmit={handleSubmit} className="grid gap-4">
+      <form id={FORM_ID} name={FORM_ID} onSubmit={handleSubmit} className="grid gap-4">
         <div className="grid gap-4 sm:grid-cols-2">
           <div>
             <label htmlFor="qf-name" className="mono mb-1.5 block text-muted">
