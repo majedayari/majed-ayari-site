@@ -24,14 +24,14 @@ export default function Home() {
       <main>
         <HeroXL />
         <LogoBand />
-        <PressWall />
         <Constat />
-        <QuoteBand />
+        <ExpertiseList />
         <Offers />
         <ProofRows />
-        <ExpertiseList />
-        <LocalAnchor />
+        <QuoteBand />
         <GuideAccordion />
+        <PressWall />
+        <LocalAnchor />
         <FaqSplit />
         <ContactXL />
       </main>

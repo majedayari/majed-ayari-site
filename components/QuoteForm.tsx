@@ -8,8 +8,8 @@ import { Reveal } from "./ui/Reveal";
 import { DrawCheck } from "./anime/DrawCheck";
 import { Offices } from "./Offices";
 
-const PROJECT_TYPES = ["SEO", "Google Ads", "Meta Ads", "Visibilité IA (GEO)", "Multi-canal"];
-const BUDGETS = ["< 1 000 $/mois", "1 000 – 3 000 $/mois", "3 000 – 5 000 $/mois", "5 000 $+/mois"];
+const PROJECT_TYPES = ["Formule Demandes (Google Ads + Meta Ads)", "Formule Visibilité (SEO + GEO)", "Formule Pilotage complet", "Un seul canal", "Automatisation IA", "Audit ou mission ponctuelle", "Formation", "Je ne sais pas encore"];
+const BUDGETS = ["À définir ensemble", "Moins de 1 000 DT par mois", "1 000 à 2 500 DT par mois", "Plus de 2 500 DT par mois"];
 
 /** Formulaire de demande (ouvre le client mail, pas de back-end). Réutilisé par la page Contact et par l'accueil. */
 export function QuoteFormCard() {

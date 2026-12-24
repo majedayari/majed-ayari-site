@@ -10,12 +10,11 @@ export const NAV = [
 ];
 
 /** Icône du menu : nom d'un pictogramme lucide, résolu dans components/Header.tsx. */
-export type MenuIcon = "home" | "briefcase" | "star" | "pencil" | "school" | "user";
+export type MenuIcon = "home" | "tag" | "briefcase" | "star" | "pencil" | "school" | "user";
 export type MenuItem = { label: string; url: string; icon: MenuIcon; children?: { label: string; url: string }[] };
 
 /** Barre de navigation : six entrées à icône. Les huit liens de NAV restent tous accessibles (en entrée ou en sous-menu). */
 export const MENU: MenuItem[] = [
-  { label: "Accueil", url: "/", icon: "home" },
   {
     label: "Services", url: "/services/", icon: "briefcase",
     children: [
@@ -27,9 +26,9 @@ export const MENU: MenuItem[] = [
       { label: "Mesure des conversions", url: "/services/mesure-conversions/" },
       { label: "Automatisation IA", url: "/services/automatisation-ia/" },
       { label: "Pour qui", url: "/pour/" },
-      { label: "Tarifs", url: "/tarifs/" },
     ],
   },
+  { label: "Tarifs", url: "/tarifs/", icon: "tag" },
   { label: "Études de cas", url: "/etudes-de-cas/", icon: "star" },
   {
     label: "Ressources", url: "/ressources/", icon: "pencil",

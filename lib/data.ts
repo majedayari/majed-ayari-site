@@ -55,19 +55,19 @@ export type Pain = { title: string; description: string };
 
 export const PAINS: Pain[] = [
   {
+    title: "Des chiffres qu'on ne peut pas croire",
+    description:
+      "Un appel très court ou un formulaire sans suite sont comptés comme des demandes. Vous décidez alors sur des résultats gonflés.",
+  },
+  {
     title: "Des canaux qui s'ignorent",
     description:
-      "Votre SEO travaille dans son coin, vos pubs dans un autre. Aucun message commun, aucune donnée partagée — et des budgets qui se cannibalisent au lieu de s'additionner.",
+      "Le référencement avance d'un côté, la publicité de l'autre. Aucun message commun, aucune donnée partagée.",
   },
   {
-    title: "Un budget qui se dilue",
+    title: "Personne pour tenir l'ensemble",
     description:
-      "Des dépenses éparpillées entre plusieurs outils et prestataires, sans vision unifiée du coût d'acquisition réel ni de ce qui génère vraiment du chiffre.",
-  },
-  {
-    title: "La fatigue de tout coordonner",
-    description:
-      "Une agence SEO, un freelance Ads, un autre pour le social… et vous au milieu, à recoller les morceaux. Un seul interlocuteur stratégique change tout.",
+      "Plusieurs prestataires à coordonner, ou aucun. Dans les deux cas, c'est vous qui recollez les morceaux.",
   },
 ];
 
@@ -188,7 +188,7 @@ export const FORMULES: Formule[] = [
     price: "1 000 DT",
     note: "Budget publicitaire en plus, payé par vous aux régies.",
     highlight: true,
-    href: "/services/google-ads/",
+    href: "/tarifs/#formules",
     features: [
       "Audit du compte le premier mois",
       "Mise en place du suivi des conversions, incluse",
@@ -204,7 +204,7 @@ export const FORMULES: Formule[] = [
     price: "1 000 DT",
     note: "Pour être trouvé sur Google et cité par les IA.",
     highlight: false,
-    href: "/services/seo/",
+    href: "/tarifs/#formules",
     features: [
       "Audit SEO le premier mois",
       "Rapport de visibilité dans les IA",
@@ -220,7 +220,7 @@ export const FORMULES: Formule[] = [
     price: "2 500 DT",
     note: "Budget publicitaire en plus, payé par vous aux régies.",
     highlight: false,
-    href: "/services/",
+    href: "/tarifs/#formules",
     features: [
       "Audit complet et plan sur trois mois",
       "SEO et visibilité dans les IA",
@@ -315,29 +315,39 @@ export type Faq = { question: string; answer: string };
 
 export const FAQS: Faq[] = [
   {
-    question: "Concrètement, que fait un consultant SEO & média comme vous ?",
+    question: "Concrètement, que faites-vous ?",
     answer:
-      "J'aligne vos canaux d'acquisition (SEO, Google Ads, Meta Ads) autour d'une seule stratégie et d'un seul objectif : faire baisser votre coût d'acquisition tout en augmentant le volume. Audit, plan, exécution ou accompagnement de vos équipes — selon votre besoin.",
+      "Je prends en charge votre référencement sur Google, votre visibilité dans les IA et vos campagnes Google Ads et Meta Ads. La règle est la même partout : mesurer d'abord, dépenser ensuite. Selon votre besoin, je réalise un audit, je gère vos comptes chaque mois ou je forme votre équipe.",
   },
   {
     question: "Sur quels canaux puis-je travailler avec vous ?",
     answer:
-      "SEO (technique, contenu, autorité), Google Ads (Search, Shopping, Performance Max, DV360), Meta Ads (Facebook & Instagram) et la visibilité IA / GEO. L'idée n'est pas de tout activer, mais d'orchestrer les bons canaux pour votre marché.",
+      "SEO (technique, contenu, autorité), Google Ads (Search, Shopping, Performance Max, DV360), Meta Ads (Facebook & Instagram), la visibilité dans les IA (GEO), le suivi des conversions et l'automatisation IA. Vous n'avez pas à tout activer : les trois formules regroupent ces canaux par besoin.",
+  },
+  {
+    question: "Quelle formule choisir ?",
+    answer:
+      "Demandes si vous voulez des appels et des formulaires dès ce mois. Visibilité si l'on ne vous trouve ni sur Google ni dans les IA. Pilotage complet si vous voulez un seul interlocuteur pour tout. Pour un seul canal ou un besoin ponctuel, la page Tarifs donne les prix prestation par prestation.",
+  },
+  {
+    question: "Y a-t-il un engagement ?",
+    answer:
+      "Les formules mensuelles demandent un engagement de trois mois. Un devis écrit précise le périmètre avant tout engagement.",
   },
   {
     question: "Travaillez-vous avec le e-commerce et le B2B ?",
     answer:
-      "Oui. J'accompagne aussi bien des e-commerces (cosmétiques, retail) que des entreprises B2B et de services, au Québec, en France et en Tunisie. Chaque secteur a sa logique d'intention que j'adapte.",
+      "Oui. J'accompagne aussi bien des e-commerces (cosmétiques, retail) que des entreprises B2B et de services, au Québec, en France et en Tunisie.",
   },
   {
     question: "Comment mesurez-vous les résultats ?",
     answer:
-      "Tout est piloté par la donnée : tracking propre (GA4, CAPI, UTM/ValueTrack), KPIs définis ensemble (CAC, ROAS, positions, trafic qualifié) et reporting commenté. Vous savez toujours ce que chaque euro produit.",
+      "Je commence par vérifier ce que vos outils comptent comme une demande : appels, formulaires, rendez-vous. Nous fixons ensemble les indicateurs à suivre, et vous recevez chaque mois un rapport commenté.",
   },
   {
     question: "Comment se passe le démarrage ?",
     answer:
-      "On commence par un échange pour cadrer vos objectifs, suivi d'un audit. Je vous remets ensuite un plan d'action priorisé et chiffré — puis on exécute, par sprints, avec des points réguliers. Pas de boîte noire.",
+      "Un premier échange cadre vos objectifs. Le premier mois sert à l'audit, puis je vous remets un plan d'action classé par priorité. Ensuite je l'exécute, avec un rapport et un appel chaque mois.",
   },
 ];
 
