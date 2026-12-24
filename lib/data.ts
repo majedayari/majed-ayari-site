@@ -387,9 +387,10 @@ export type Certification = {
 };
 const SKILLSHOP = "https://skillshop.withgoogle.com/";
 const KLAVIYO = "https://www.klaviyo.com/";
-// Certifications valides uniquement (relevées le 09/11/2026) : pas de doublons, pas d'expirées.
+// Relevées le 09/11/2026. La certification Search est affichée à la demande de Majed (24/12/2026) ; les dates restent ici comme trace mais ne sont plus affichées sur le site.
 export const CERTIFICATIONS: Certification[] = [
   { name: "Klaviyo practitioner certificate", issuer: "Klaviyo", issuerUrl: KLAVIYO, url: "https://credential.klaviyo.com/ea48d736-28c0-4db5-801c-cbeb17f25d9d", status: "valide", period: "obtenue le 06/11/2026, valable jusqu'au 06/11/2028", image: "/certifications/klaviyo-practitioner.png", issued: "2026-11-06", expires: "2028-11-06", credentialId: "199690546" },
+  { name: "Certification Google Ads sur le Réseau de Recherche", issuer: "Google", issuerUrl: SKILLSHOP, url: "https://skillshop.credential.net/db101be0-5fa4-4014-b9a1-827ed3030e09", status: "expirée", period: "obtenue le 08/10/2023, expirée le 08/10/2024", image: "/certifications/google-ads-search.png", issued: "2023-10-08", expires: "2024-10-08", credentialId: "212043715" },
   { name: "Certification Google Ads pour la publicité sur le Réseau Display", issuer: "Google", issuerUrl: SKILLSHOP, url: "https://skillshop.credential.net/518f8469-f11d-4036-80ab-ec151e70d591", status: "valide", period: "obtenue le 19/06/2026, valable jusqu'au 19/06/2027", image: "/certifications/google-ads-display-2026-fr.png", issued: "2026-06-19", expires: "2027-06-19", credentialId: "185877751" },
   { name: "Display & Video 360 Certification Exam", issuer: "Google", issuerUrl: SKILLSHOP, url: "https://skillshop.credential.net/791c02af-8507-425e-a99a-2133da6f6e00", status: "valide", period: "obtenue le 18/02/2026, valable jusqu'au 18/02/2027", image: "/certifications/dv360-en.png", issued: "2026-02-18", expires: "2027-02-18", credentialId: "174821804" },
   { name: "Examen de certification Campaign Manager 360", issuer: "Google", issuerUrl: SKILLSHOP, url: "https://skillshop.credential.net/2ed04b11-b8fc-4494-a401-bbd0c73e247b", status: "valide", period: "obtenue le 18/02/2026, valable jusqu'au 18/02/2027", image: "/certifications/cm360.png", issued: "2026-02-18", expires: "2027-02-18", credentialId: "174826106" },

@@ -178,9 +178,6 @@ export const siteJsonLd = {
         ...(c.url && { url: c.url }),
         ...(c.credentialId && { identifier: c.credentialId }),
         ...(c.image && { image: `${SITE.url}${c.image}` }),
-        ...(c.issued && { dateCreated: c.issued }),
-        // Les certificats expirés restent déclarés : la date d'expiration est publiée telle quelle.
-        ...(c.expires && { expires: c.expires }),
       })),
       // sameAs : uniquement des profils fournis par Majed / vérifiés (06/10/2026)
       sameAs: [...SOCIALS.map((s) => s.href), `https://www.google.com/search?kgmid=${GBP.kgId}`],
