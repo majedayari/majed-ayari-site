@@ -1,25 +1,6 @@
-import { PLANS } from "@/lib/data";
-import { getContent } from "@/lib/pageContent";
+import { FORMULES } from "@/lib/data";
 
-// Page de service de chaque offre, et ligne correspondante de la grille tarifaire publiée (page Tarifs, H04).
-// Les prix sont lus dans cette grille : rien n'est saisi ici. PLANS ne fournit que le nom, la description et le contenu.
-const HREF: Record<string, string> = { SEO: "/services/seo/", "Google Ads": "/services/google-ads/", "Meta Ads": "/services/meta-ads/" };
-const GRID_ROW: Record<string, string> = { SEO: "Accompagnement SEO mensuel", "Google Ads": "Gestion Google Ads mensuelle", "Meta Ads": "Gestion Meta Ads mensuelle" };
 const TONES = ["on-b", "on-light"];
-
-/** Prix d'une offre dans la grille H04, découpé en montant et cadence (« 600 à 2 000 DT » + « par mois »). */
-function gridPrice(name: string): { amount: string; cadence: string } | null {
-  for (const s of getContent("H04")?.sections ?? []) {
-    for (const b of s.blocks) {
-      if (b.type !== "table") continue;
-      const row = b.rows.find((r) => r[0] === GRID_ROW[name]);
-      if (!row) continue;
-      const m = row[1].match(/^(.*? DT)\s*(.*)$/);
-      return m ? { amount: m[1], cadence: m[2] } : { amount: row[1], cadence: "" };
-    }
-  }
-  return null;
-}
 
 // Trois refus tirés de la page Méthode (règles 1 à 3).
 const NOPE = [
@@ -28,45 +9,42 @@ const NOPE = [
   { title: "La boîte noire", text: "Chaque changement important est noté avec sa raison, dans un compte rendu en langage simple." },
 ];
 
-/** Offres : un bandeau pleine largeur par offre, prix affiché. L'offre mise en avant passe en premier, sur l'accent principal. */
+/** Offres : un bandeau pleine largeur par formule, prix affiché. Les formules sont découpées par besoin du client, pas par canal. */
 export function Offers() {
-  const plans = [...PLANS]
-    .sort((a, b) => Number(b.highlight) - Number(a.highlight))
-    .map((p) => ({ ...p, grid: gridPrice(p.name) }))
-    .filter((p) => p.grid);
   let tone = 0;
   return (
     <section className="sx" id="offres" aria-labelledby="offres-titre">
       <div className="container">
         <div className="sx-head">
           <div>
-            <span className="lab">Mes offres</span>
-            <h2 id="offres-titre">Trois accompagnements, <span>prix affichés.</span></h2>
+            <span className="lab">Par où commencer</span>
+            <h2 id="offres-titre">Une formule <span>par besoin.</span></h2>
           </div>
-          <p>Prix en dinars, hors taxes. Un devis écrit précise le périmètre avant tout engagement.</p>
+          <p>Prix en dinars, hors taxes, engagement de trois mois. Un devis écrit précise le périmètre avant tout engagement.</p>
         </div>
         <div className="offers">
-          {plans.map((p) => (
-            <article key={p.name} className={`offer ${p.highlight ? "on-a" : TONES[tone++ % TONES.length]}`}>
+          {FORMULES.map((f) => (
+            <article key={f.name} className={`offer ${f.highlight ? "on-a" : TONES[tone++ % TONES.length]}`}>
               <div>
-                <span className="mono">Accompagnement mensuel</span>
-                <h3>{p.name}</h3>
-                {p.highlight && <span className="offer__tag mono">Recommandé</span>}
+                <span className="mono">{f.scope}</span>
+                <h3>{f.name}</h3>
+                {f.highlight && <span className="offer__tag mono">Recommandée</span>}
+                <p className="offer__who">{f.forWho}</p>
               </div>
               <div>
-                <p className="offer__p">{p.grid!.amount}</p>
-                <p><b>{p.grid!.cadence}</b> · {p.description}</p>
+                <p className="offer__p">{f.price}</p>
+                <p><b>HT par mois</b> · {f.note}</p>
               </div>
               <ul>
-                {p.features.map((f) => (<li key={f}>{f}</li>))}
+                {f.features.map((x) => (<li key={x}>{x}</li>))}
               </ul>
-              <a href={HREF[p.name] ?? "/services/"} className="btn btn--dark" aria-label={`Voir l'offre ${p.name}`}>Voir l’offre →</a>
+              <a href={f.href} className="btn btn--dark" aria-label={`Voir la formule ${f.name}`}>Voir le détail →</a>
             </article>
           ))}
         </div>
         <p className="offers__more">
-          Un besoin plus large ou plusieurs canaux à la fois ?
-          <a className="golink" href="/tarifs/">Voir les tarifs en détail →</a>
+          Un seul canal, ou un besoin ponctuel ?
+          <a className="golink" href="/tarifs/">Voir les tarifs prestation par prestation →</a>
         </p>
 
         <div className="nope">
