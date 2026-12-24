@@ -105,7 +105,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Référencement IA (GEO)",
+            "text": "Consultant GEO : référencement IA",
             "href": "/services/geo/"
           },
           {
@@ -398,7 +398,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Découvrir le service de référencement IA (GEO)",
+            "text": "Consultant GEO en Tunisie : le service",
             "href": "/services/geo/"
           }
         ]
@@ -935,7 +935,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Découvrir le service GEO",
+            "text": "Consultant GEO : le service",
             "href": "/services/geo/"
           }
         ]
@@ -1152,55 +1152,6 @@ export const CONTENT: Record<string, PageContent> = {
         ]
       },
       {
-        "id": "le-referencement-naturel-soutient-le-geo",
-        "h2": "Le référencement naturel soutient le GEO",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Une IA qui cherche sur le web lit des pages que les moteurs de recherche ont déjà indexées. Une page absente de l'index de Google ne sert pas de source aux AI Overviews, et Gemini, quand il cherche sur le web, passe par la recherche Google."
-          },
-          {
-            "type": "table",
-            "head": [
-              "",
-              "SEO",
-              "GEO"
-            ],
-            "rows": [
-              [
-                "Objectif",
-                "La place de vos pages dans Google",
-                "La présence de votre marque dans les réponses des IA"
-              ],
-              [
-                "Ce que je mesure",
-                "Clics et positions, dans la Search Console",
-                "Entreprises citées et sources, dans chaque réponse"
-              ]
-            ]
-          },
-          {
-            "type": "link",
-            "text": "Voir le service SEO",
-            "href": "/services/seo/"
-          }
-        ]
-      },
-      {
-        "id": "ce-que-je-ne-promets-pas",
-        "h2": "Ce que je ne promets pas",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Je ne promets pas qu'une IA citera votre marque. Une IA change de réponse d'un jour à l'autre, et d'une formulation à l'autre. Aucun prestataire ne contrôle les sources qu'elle choisit."
-          },
-          {
-            "type": "p",
-            "text": "Je mesure ce que les IA répondent aujourd'hui."
-          }
-        ]
-      },
-      {
         "id": "prix-d-un-consultant-geo-en-tunisie",
         "h2": "Prix d'un consultant GEO en Tunisie",
         "blocks": [
@@ -1237,8 +1188,57 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Voir tous les tarifs",
+            "text": "Tous les tarifs, SEO et GEO",
             "href": "/tarifs/"
+          }
+        ]
+      },
+      {
+        "id": "ce-que-je-ne-promets-pas",
+        "h2": "Ce que je ne promets pas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Je ne promets pas qu'une IA citera votre marque. Une IA change de réponse d'un jour à l'autre, et d'une formulation à l'autre. Aucun prestataire ne contrôle les sources qu'elle choisit."
+          },
+          {
+            "type": "p",
+            "text": "Je mesure ce que les IA répondent aujourd'hui."
+          }
+        ]
+      },
+      {
+        "id": "le-referencement-naturel-soutient-le-geo",
+        "h2": "Le référencement naturel soutient le GEO",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une IA qui cherche sur le web lit des pages que les moteurs de recherche ont déjà indexées. Une page absente de l'index de Google ne sert pas de source aux AI Overviews, et Gemini, quand il cherche sur le web, passe par la recherche Google."
+          },
+          {
+            "type": "table",
+            "head": [
+              "",
+              "SEO",
+              "GEO"
+            ],
+            "rows": [
+              [
+                "Objectif",
+                "La place de vos pages dans Google",
+                "La présence de votre marque dans les réponses des IA"
+              ],
+              [
+                "Ce que je mesure",
+                "Clics et positions, dans la Search Console",
+                "Entreprises citées et sources, dans chaque réponse"
+              ]
+            ]
+          },
+          {
+            "type": "link",
+            "text": "Consultant SEO en Tunisie : le service",
+            "href": "/services/seo/"
           }
         ]
       },
@@ -1256,7 +1256,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Lire l'étude de cas",
+            "text": "Étude de cas SEO : habilitations-electrique.fr",
             "href": "/etudes-de-cas/seo-habilitation-electrique/"
           }
         ]
@@ -1282,8 +1282,13 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Voir mon parcours",
+            "text": "Parcours de Majed Ayari",
             "href": "/a-propos/"
+          },
+          {
+            "type": "link",
+            "text": "Consultant Google Ads : le service",
+            "href": "/services/google-ads/"
           }
         ]
       }
@@ -1298,20 +1303,20 @@ export const CONTENT: Record<string, PageContent> = {
         "a": "Mon audit GEO coûte 450 à 1 500 DT hors taxes. Une entreprise en Tunisie paie en plus la TVA de 19 %."
       },
       {
-        "q": "Pouvez-vous garantir que ChatGPT citera mon entreprise ?",
-        "a": "Non, je ne garantis aucune citation dans ChatGPT ni dans une autre IA. Je mesure les réponses et je vous livre un rapport de visibilité."
-      },
-      {
-        "q": "Quelle différence entre le GEO et le SEO ?",
-        "a": "Le SEO vise la place de vos pages dans Google ; le GEO vise la présence de votre marque dans les réponses des IA. Les deux partent d'un site indexé."
+        "q": "En combien de temps recevez-vous le rapport d'audit GEO ?",
+        "a": "Vous recevez le rapport de visibilité sous 3 jours. Il contient les corrections à faire, classées par priorité."
       },
       {
         "q": "Proposez-vous un abonnement GEO ?",
         "a": "Non, en GEO je vends l'audit seul, sans abonnement. La mise en œuvre passe par l'accompagnement SEO mensuel, avec un engagement minimum de 3 mois."
       },
       {
-        "q": "En combien de temps recevez-vous le rapport d'audit GEO ?",
-        "a": "Vous recevez le rapport de visibilité sous 3 jours. Il contient les corrections à faire, classées par priorité."
+        "q": "Pouvez-vous garantir que ChatGPT citera mon entreprise ?",
+        "a": "Non, je ne garantis aucune citation dans ChatGPT ni dans une autre IA. Je mesure les réponses et je vous livre un rapport de visibilité."
+      },
+      {
+        "q": "Quelle différence entre le GEO et le SEO ?",
+        "a": "Le SEO vise la place de vos pages dans Google ; le GEO vise la présence de votre marque dans les réponses des IA. Les deux partent d'un site indexé."
       },
       {
         "q": "Les AI Overviews s'affichent-ils en Tunisie ?",
@@ -1579,7 +1584,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Le référencement IA (GEO) en détail",
+            "text": "Le service de consultant GEO en détail",
             "href": "/services/geo/"
           },
           {
