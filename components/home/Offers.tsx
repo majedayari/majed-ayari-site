@@ -18,7 +18,7 @@ export function Offers() {
       <div className="container">
         <div className="sx-head">
           <div>
-            <span className="lab">Par où commencer</span>
+            <span className="lab">Les formules</span>
             <h2 id="offres-titre">Une formule <span>par besoin.</span></h2>
           </div>
           <p>Prix<span data-only="TND"> en dinars</span>, hors taxes, engagement de trois mois. Un devis écrit précise le périmètre avant tout engagement.</p>

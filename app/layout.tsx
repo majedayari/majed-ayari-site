@@ -22,11 +22,11 @@ const plex = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: `${SITE.name} · Consultant marketing digital, SEO et Google Ads`,
+    default: `${SITE.name} · Consultant marketing digital en Tunisie, SEO et Google Ads`,
     template: `%s · ${SITE.name}`,
   },
   description:
-    "Majed Ayari, consultant SEO, Google Ads et référencement IA basé en Tunisie (Hammamet), pour les entreprises françaises et canadiennes : un consultant senior francophone, à une heure de Paris.",
+    "Majed Ayari, consultant marketing digital indépendant à Hammamet, en Tunisie : SEO depuis 2013, Google Ads, Meta Ads et IA. Diagnostic gratuit de 30 minutes.",
   keywords: [
     "consultant SEO",
     "Google Ads",
@@ -41,8 +41,8 @@ export const metadata: Metadata = {
   authors: [{ name: SITE.name }],
   ...socialMeta({
     url: "/",
-    title: `${SITE.name} · Consultant marketing digital, SEO et Google Ads`,
-    description: "Consultant SEO, Google Ads et IA basé en Tunisie, pour les entreprises françaises et canadiennes.",
+    title: `${SITE.name} · Consultant marketing digital en Tunisie, SEO et Google Ads`,
+    description: "Consultant marketing digital indépendant à Hammamet, en Tunisie. SEO, Google Ads, Meta Ads et IA. Diagnostic gratuit de 30 minutes.",
   }),
   robots: { index: true, follow: true },
 };

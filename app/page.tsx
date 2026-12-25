@@ -9,6 +9,9 @@ import { QuoteBand } from "@/components/home/QuoteBand";
 import { Offers } from "@/components/home/Offers";
 import { ProofRows } from "@/components/home/ProofRows";
 import { ExpertiseList } from "@/components/home/ExpertiseList";
+import { Audience } from "@/components/home/Audience";
+import { SoloOrAgency } from "@/components/home/SoloOrAgency";
+import { Diagnostic } from "@/components/home/Diagnostic";
 import { LocalAnchor } from "@/components/home/LocalAnchor";
 import { ReviewsBand } from "@/components/home/ReviewsBand";
 import { GuideAccordion } from "@/components/home/GuideAccordion";
@@ -28,7 +31,10 @@ export default function Home() {
         <HeroXL />
         <LogoBand />
         <Constat />
+        <Audience />
         <ExpertiseList />
+        <SoloOrAgency />
+        <Diagnostic />
         <Offers />
         <ProofRows />
         <QuoteBand />

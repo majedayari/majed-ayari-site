@@ -3,8 +3,7 @@
 // Règle : aucun fait inventé. Tout ce que Majed doit fournir ou confirmer est marqué « [À COMPLÉTER : …] » ou « [À CONFIRMER : …] ».
 // Une page qui contient encore un marqueur ne peut pas être publiée (voir assertNoPlaceholders, appelé par PageTemplate).
 
-import { FORMULES, GBP, GOOGLE_REVIEWS, ICPS } from "@/lib/data";
-import { AD_CASES } from "@/lib/proofs";
+import { DIAGNOSTIC_STEPS, FORMULES, GBP, GOOGLE_REVIEWS, ICPS } from "@/lib/data";
 
 export type Block =
   | { type: "p"; text: string }
@@ -4519,11 +4518,7 @@ export const CONTENT: Record<string, PageContent> = {
         blocks: [
           {
             type: "steps",
-            items: [
-              { title: "Vous décrivez votre situation", text: "Le formulaire de cette page demande votre type de projet, votre budget et quelques lignes sur votre activité. C'est le point de départ de l'appel." },
-              { title: "Nous échangeons 30 minutes en visio", text: "L'appel a lieu aux heures de bureau de votre pays. Il est gratuit et ne vous engage à rien." },
-              { title: "Vous recevez un compte rendu écrit", text: "Sous 48 heures, par e-mail : les trois priorités relevées pendant l'appel." },
-            ],
+            items: DIAGNOSTIC_STEPS,
           },
         ],
       },
@@ -4601,115 +4596,6 @@ export const CONTENT: Record<string, PageContent> = {
     cta: {
       title: "Vous faire votre propre avis",
       text: "Un diagnostic gratuit de 30 minutes, suivi d'un compte rendu écrit sous 48 heures.",
-      label: "Réserver un diagnostic",
-    },
-  },
-
-  // ───────────── S70 · Consultant marketing digital en Tunisie (audit IA du 24/12/2026) ─────────────
-  S70: {
-    meta: "Majed Ayari, consultant marketing digital indépendant à Hammamet : SEO depuis 2013, Google Ads, Meta Ads et IA. Diagnostic gratuit de 30 minutes.",
-    answer:
-      "Je suis Majed Ayari, consultant marketing digital indépendant basé à Hammamet, en Tunisie. Je fais du SEO depuis 2013 et je gère des comptes Google Ads et Meta Ads depuis 2022. Vous traitez avec une seule personne, celle qui fait le travail. Premier pas : un diagnostic gratuit de 30 minutes, suivi d'un compte rendu écrit sous 48 heures.",
-    sections: [
-      {
-        id: "pour-qui",
-        h2: "Pour qui je travaille",
-        blocks: [
-          { type: "p", text: "Je travaille pour quatre types de clients, en Tunisie, en France et au Canada." },
-          { type: "list", items: ICPS.map((i) => `${i.label}. ${i.need}`) },
-        ],
-      },
-      {
-        id: "independant-ou-agence",
-        h2: "Consultant indépendant ou agence : ce qui change pour vous",
-        blocks: [
-          { type: "p", text: "Je ne suis pas une agence. Il n'y a ni commercial ni chef de projet entre vous et moi : la personne qui vous répond est celle qui règle vos campagnes et écrit vos pages." },
-          {
-            type: "list",
-            items: [
-              "Un seul interlocuteur pour le SEO, la publicité, la mesure et l'automatisation.",
-              "Vos comptes Google Ads, Google Analytics, Search Console et Tag Manager restent à votre nom.",
-              "Chaque point d'étape se termine par un compte rendu écrit.",
-            ],
-          },
-          { type: "p", text: "Une agence garde l'avantage quand il vous faut plusieurs métiers au même moment : production vidéo, développement, relations presse. Ces métiers ne font pas partie de mes services." },
-          { type: "link", text: "Voir ma méthode", href: "/methode/" },
-        ],
-      },
-      {
-        id: "diagnostic",
-        h2: "Par où commencer : un diagnostic gratuit de 30 minutes",
-        blocks: [
-          {
-            type: "steps",
-            items: [
-              { title: "Vous décrivez votre situation", text: "Type de projet, budget et quelques lignes sur votre activité, dans le formulaire de contact." },
-              { title: "Nous échangeons 30 minutes en visio", text: "L'appel est gratuit, sans engagement, aux heures de bureau de votre pays." },
-              { title: "Vous recevez un compte rendu écrit", text: "Sous 48 heures, par e-mail : les trois priorités relevées pendant l'appel." },
-            ],
-          },
-          { type: "link", text: "Réserver le diagnostic gratuit", href: "/contact/" },
-        ],
-      },
-      {
-        id: "services",
-        h2: "Ce que je fais",
-        blocks: [
-          { type: "p", text: "Cinq services, pilotés par la même personne. Chacun a sa page, avec son contenu, ses prix et ses résultats." },
-          { type: "link", text: "SEO : être trouvé sur Google", href: "/services/seo/" },
-          { type: "link", text: "GEO : être cité par ChatGPT, Gemini et Perplexity", href: "/services/geo/" },
-          { type: "link", text: "Google Ads : des appels et des formulaires", href: "/services/google-ads/" },
-          { type: "link", text: "Meta Ads : publicité Facebook et Instagram", href: "/services/meta-ads/" },
-          { type: "link", text: "Automatisation IA : workflows et agents IA", href: "/services/automatisation-ia/" },
-        ],
-      },
-      {
-        id: "resultats",
-        h2: "Des résultats datés, relevés dans les comptes",
-        blocks: [
-          { type: "p", text: "Chaque ligne vient d'un compte client. Les clients publicitaires sont anonymisés : seul le secteur est indiqué. Les captures sont sur la page d'accueil." },
-          { type: "table", head: ["Canal", "Secteur", "Résultat", "Ce qui est mesuré"], rows: AD_CASES.map((c) => [c.channel, c.sector, c.value, c.detail]) },
-          { type: "p", text: "En SEO, le site habilitations-electrique.fr du CNFSE est passé de 2 417 à 3 941 clics Google par mois entre septembre 2025 et septembre 2026, soit +63 %." },
-          { type: "link", text: "Lire l'étude de cas SEO", href: "/etudes-de-cas/seo-habilitation-electrique/" },
-        ],
-      },
-      {
-        id: "avis",
-        h2: "Ce que disent mes clients",
-        blocks: [{ type: "reviews" }, { type: "link", text: "Voir la page des avis", href: "/avis/" }],
-      },
-      {
-        id: "tarifs",
-        h2: "Combien coûte un consultant marketing digital en Tunisie",
-        blocks: [
-          { type: "p", text: "Trois formules mensuelles, hors taxes, avec un engagement de trois mois. Le suivi est inclus." },
-          { type: "table", head: ["Formule", "Pour qui", "Ce qu'elle regroupe", "Prix"], rows: FORMULES.map((f) => [f.name, f.forWho, f.scope, `${f.price} par mois`]) },
-          { type: "p", text: "Le budget publicitaire n'est pas compris : vous le payez directement aux régies." },
-          { type: "link", text: "Voir tous les tarifs", href: "/tarifs/" },
-        ],
-      },
-      {
-        id: "parcours",
-        h2: "Qui je suis",
-        blocks: [
-          { type: "p", text: "Je fais du SEO depuis 2013. Je suis intervenu au SEO CAMP Day de Lille, le 11 janvier 2019, et j'ai co-écrit le livre blanc de Rocketlinks « Les secrets du netlinking révélés par 9 experts SEO »." },
-          { type: "p", text: "J'ai obtenu les certifications Google Ads pour le Réseau de Recherche et le Réseau Display, Display & Video 360 et Campaign Manager 360. Je parle français, arabe et anglais." },
-          { type: "link", text: "Lire mon parcours", href: "/a-propos/" },
-        ],
-      },
-    ],
-    faq: [
-      { q: "Qui est le meilleur consultant marketing digital en Tunisie ?", a: "Personne ne peut le dire à votre place. Comparez sur des éléments vérifiables : une offre d'entrée écrite, des résultats datés, des avis publics et des comptes qui restent à votre nom." },
-      { q: "Faut-il choisir un consultant indépendant ou une agence ?", a: "Un consultant indépendant vous donne un interlocuteur unique, celui qui fait le travail. Une agence convient mieux quand il faut plusieurs métiers au même moment, comme la vidéo ou le développement." },
-      { q: "Combien coûte un consultant marketing digital en Tunisie ?", a: `Mes formules mensuelles vont de ${FORMULES.map((f) => f.price).sort((a, b) => parseInt(a.replace(/\D/g, ""), 10) - parseInt(b.replace(/\D/g, ""), 10))[0]} à ${FORMULES.map((f) => f.price).sort((a, b) => parseInt(b.replace(/\D/g, ""), 10) - parseInt(a.replace(/\D/g, ""), 10))[0]} par mois, hors taxes, avec un engagement de trois mois.` },
-      { q: "Le diagnostic est-il vraiment gratuit ?", a: "Oui. L'appel de 30 minutes et le compte rendu écrit sont gratuits, sans engagement." },
-      { q: "Travaillez-vous pour des entreprises hors de Tunisie ?", a: "Oui. Je travaille depuis Hammamet pour des entreprises en Tunisie, en France et au Canada, en visio aux heures de bureau de votre pays." },
-      { q: "Où lire des avis sur votre travail ?", a: `Sur ma fiche Google, qui compte ${GOOGLE_REVIEWS.length} avis au ${GBP.reviewsCheckedOn}, et sur la page Avis de ce site, qui les reproduit avec leur source.` },
-      { q: "À qui appartiennent les comptes publicitaires ?", a: "À vous. Je travaille dans vos comptes avec les accès que vous me donnez, et vous pouvez les retirer à tout moment." },
-    ],
-    cta: {
-      title: "Commencer par un diagnostic gratuit",
-      text: "30 minutes en visio, puis un compte rendu écrit avec trois priorités sous 48 heures.",
       label: "Réserver un diagnostic",
     },
   },

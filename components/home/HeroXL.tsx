@@ -8,8 +8,8 @@ export function HeroXL() {
         <p className="hx__place mono"><b>Hammamet</b>, Tunisie · <b>Scott</b>, Québec</p>
         <div className="hx__title">
           <h1>
-            <span>Consultant en</span>{" "}
-            <span className="a">marketing digital.</span>
+            <span>Consultant marketing digital</span>{" "}
+            <span className="a">en Tunisie.</span>
           </h1>
           <figure className="hx__ph">
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -17,9 +17,9 @@ export function HeroXL() {
           </figure>
         </div>
         <div className="hx__row">
-          <p><b>SEO, Google Ads, Meta Ads et référencement IA,</b> mesurés sur vos ventes.</p>
+          <p><b>Consultant indépendant à Hammamet.</b> SEO depuis 2013, Google Ads et Meta Ads depuis 2022. Premier pas : un diagnostic gratuit de 30 minutes.</p>
           <div className="hx__ctas">
-            <a href="/contact/" className="btn btn--primary">Réserver un diagnostic →</a>
+            <a href="/contact/" className="btn btn--primary">Réserver un diagnostic gratuit →</a>
             <a href="/etudes-de-cas/" className="btn">Voir les études de cas</a>
           </div>
         </div>

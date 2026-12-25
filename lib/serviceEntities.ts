@@ -25,23 +25,6 @@ export const SERVICE_ENTITIES: Record<string, { about: LinkedEntity[]; mentions:
       e("Mots-clés", "Q1128340", "https://fr.wikipedia.org/wiki/Mot_cl%C3%A9"),
     ],
   },
-  // Page transversale : entités choisies parmi celles des cinq pages de service, déjà vérifiées.
-  S70: {
-    about: [
-      e("Marketing digital", "Q189507", "https://fr.wikipedia.org/wiki/Marketing_%C3%A9lectronique"),
-      e("Consultant", "Q15978655", "https://fr.wikipedia.org/wiki/Consultant"),
-    ],
-    mentions: [
-      e("Tunisie", "Q948", "https://fr.wikipedia.org/wiki/Tunisie"),
-      e("Référencement", "Q1958286", "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rencement"),
-      e("Audit", "Q181487", "https://fr.wikipedia.org/wiki/Audit"),
-      e("Google", "Q95", "https://fr.wikipedia.org/wiki/Google"),
-      e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),
-      e("Meta", "Q380", "https://fr.wikipedia.org/wiki/Meta_(entreprise)"),
-      e("Publicité", "Q37038", "https://fr.wikipedia.org/wiki/Publicit%C3%A9"),
-      e("Intelligence artificielle", "Q11660", "https://fr.wikipedia.org/wiki/Intelligence_artificielle"),
-    ],
-  },
   S20: {
     about: [
       e("Optimisation pour les moteurs génératifs (GEO)", "Q134083964", "https://fr.wikipedia.org/wiki/Optimisation_pour_les_moteurs_g%C3%A9n%C3%A9ratifs"),
