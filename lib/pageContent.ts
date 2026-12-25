@@ -2698,7 +2698,7 @@ export const CONTENT: Record<string, PageContent> = {
   },
   // ───────── S40 · Consultant Meta Ads en Tunisie (seo-contentX, entités + HCU, 24/12/2026 ; remplace l.ancien contenu S40 et la page N03 supprimée) ─────────
   S40: {
-    "meta": "Majed Ayari, consultant Meta Ads indépendant en Tunisie, à Hammamet : publicité Facebook et Instagram. Audit gratuit, gestion de 400 à 1 500 DT par mois.",
+    "meta": "Majed Ayari, consultant Meta Ads indépendant en Tunisie, à Hammamet : publicité Facebook et Instagram. Diagnostic gratuit, gestion de 400 à 1 500 DT par mois.",
     "answer": "Je suis Majed Ayari, consultant Meta Ads indépendant en Tunisie. Je travaille depuis Hammamet et je gère des comptes Meta Ads depuis 2022. Le premier échange est un diagnostic gratuit de 30 minutes. Un consultant Meta Ads pilote vos campagnes de publicité sur Facebook et Instagram : objectif, ciblage, annonces et suivi des demandes. La gestion mensuelle coûte 400 à 1 500 DT par mois, hors taxes, au forfait fixe. Je ne prends aucun pourcentage sur votre budget publicitaire. Le compte publicitaire reste à votre nom. Je réponds sous 48 heures.",
     "sections": [
       {
@@ -2756,7 +2756,7 @@ export const CONTENT: Record<string, PageContent> = {
         "blocks": [
           {
             "type": "p",
-            "text": "L'audit dit où part votre budget et quoi corriger d'abord. Il est gratuit, et je le rends en une semaine, par écrit."
+            "text": "L'audit dit où part votre budget et quoi corriger d'abord. Je ne le vends pas à part : il ouvre la gestion mensuelle, et je le rends en une semaine, par écrit."
           },
           {
             "type": "p",
@@ -2966,12 +2966,6 @@ export const CONTENT: Record<string, PageContent> = {
               "Condition"
             ],
             "rows": [
-              [
-                "Audit du compte publicitaire",
-                "Rapport écrit, rendu en une semaine",
-                "Gratuit",
-                "Ponctuel"
-              ],
               [
                 "Gestion mensuelle",
                 "Pilotage continu des campagnes Facebook et Instagram",
@@ -3375,7 +3369,7 @@ export const CONTENT: Record<string, PageContent> = {
               [
                 "Une rémunération claire",
                 "Forfait fixe ou pourcentage du budget",
-                "Audit gratuit, puis forfait fixe de 400 à 1 500 DT par mois, sans pourcentage"
+                "Diagnostic gratuit, puis forfait fixe de 400 à 1 500 DT par mois, sans pourcentage"
               ],
               [
                 "Un résultat daté",
@@ -3425,7 +3419,7 @@ export const CONTENT: Record<string, PageContent> = {
         "blocks": [
           {
             "type": "p",
-            "text": "Le diagnostic est gratuit : un appel de 30 minutes, puis un compte rendu écrit avec trois priorités, envoyé sous 48 heures. L'audit du compte publicitaire, gratuit lui aussi, peut suivre."
+            "text": "Le diagnostic est gratuit : un appel de 30 minutes, puis un compte rendu écrit avec trois priorités, envoyé sous 48 heures. Ce n'est pas un audit du compte publicitaire."
           },
           {
             "type": "steps",
@@ -3478,7 +3472,7 @@ export const CONTENT: Record<string, PageContent> = {
       },
       {
         "q": "Combien coûte un consultant Meta Ads en Tunisie ?",
-        "a": "L'audit du compte est gratuit. Ma gestion mensuelle coûte 400 à 1 500 DT par mois, hors taxes, au forfait fixe. Le budget des annonces payé à Meta s'ajoute."
+        "a": "Le diagnostic de 30 minutes est gratuit. Ma gestion mensuelle coûte 400 à 1 500 DT par mois, hors taxes, au forfait fixe. Le budget des annonces payé à Meta s'ajoute."
       },
       {
         "q": "Faut-il un budget publicitaire minimum ?",
@@ -3498,7 +3492,7 @@ export const CONTENT: Record<string, PageContent> = {
       },
       {
         "q": "Combien de temps dure l'engagement ?",
-        "a": "La gestion mensuelle demande un engagement minimum de 3 mois. L'audit et la mise en place du suivi sont ponctuels."
+        "a": "La gestion mensuelle demande un engagement minimum de 3 mois. La mise en place du suivi est ponctuelle."
       },
       {
         "q": "Travaillez-vous pour des entreprises hors de Tunisie ?",
