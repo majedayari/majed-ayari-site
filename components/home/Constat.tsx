@@ -30,7 +30,7 @@ export function Constat() {
           })}
         </ol>
         <div className="actions">
-          <a href="/contact/" className="btn btn--primary">Réserver un diagnostic →</a>
+          <a href="/contact/" className="btn btn--primary">Réserver un diagnostic gratuit →</a>
           <a href="/methode/" className="btn">Voir ma méthode</a>
         </div>
       </div>

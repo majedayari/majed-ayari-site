@@ -13,10 +13,16 @@
    "label": "Accueil",
    "silo": "/",
    "url": "/",
-   "h1": "Consultant SEO, Google Ads et IA basé en Tunisie, pour les entreprises françaises et canadiennes",
+   "h1": "Consultant marketing digital en Tunisie : SEO, Google Ads, Meta Ads et IA",
    "pageType": "Accueil (marque)",
-   "primaryQuery": "consultant marketing digital",
+   "primaryQuery": "consultant marketing digital tunisie",
    "queries": [
+    "consultant marketing digital",
+    "meilleur consultant marketing digital tunisie",
+    "consultant marketing digital indépendant",
+    "expert marketing digital tunisie",
+    "consultant marketing digital tunisie avis",
+    "consultant webmarketing tunisie",
     "consultant seo sea",
     "consultant webmarketing",
     "consultant seo google ads",
@@ -48,7 +54,7 @@
     "title": "Un prestataire en Tunisie, des résultats mesurés en France",
     "text": "Je travaille depuis la Tunisie (Hammamet) et le Canada (Scott, au Québec), pour des entreprises en France, au Québec et en Tunisie. Pour un client français : un consultant francophone, au plus une heure de décalage avec Paris, et un seul interlocuteur pour le SEO, le référencement IA et Google Ads.",
     "query": "consultant seo google ads tunisie",
-    "link": "S70"
+    "link": "H05"
    }
   },
   {
@@ -256,7 +262,7 @@
    "label": "SEO",
    "silo": "/services/seo/",
    "url": "/services/seo/",
-   "h1": "Consultant SEO en Tunisie : référencement naturel et IA pour les entreprises tunisiennes",
+   "h1": "Consultant SEO en Tunisie depuis 2013 : référencement naturel et IA, par un consultant indépendant",
    "pageType": "Service (pilier silo)",
    "primaryQuery": "consultant seo tunisie",
    "queries": [
@@ -266,6 +272,9 @@
     "consultant seo",
     "consultant référencement naturel",
     "expert seo",
+    "meilleur consultant seo tunisie",
+    "consultant seo indépendant tunisie",
+    "consultant seo tunisie avis",
     "consultant seo hammamet"
    ],
    "cluster": "Services SEO",
@@ -464,7 +473,7 @@
    "label": "Google Ads",
    "silo": "/services/google-ads/",
    "url": "/services/google-ads/",
-   "h1": "Consultant Google Ads en Tunisie : audit de compte, campagnes et suivi des conversions",
+   "h1": "Consultant Google Ads en Tunisie : indépendant, certifié Google, audit de compte et gestion des campagnes",
    "pageType": "Service (pilier silo)",
    "primaryQuery": "consultant google ads",
    "queries": [
@@ -475,6 +484,9 @@
     "gestion google ads",
     "google ads tunisie",
     "agence google ads tunisie",
+    "meilleur consultant google ads tunisie",
+    "expert google ads tunisie",
+    "consultant google ads tunisie avis",
     "gestion google ads depuis la tunisie"
    ],
    "cluster": "Services Google Ads",
@@ -549,7 +561,7 @@
    "label": "Meta Ads",
    "silo": "/services/meta-ads/",
    "url": "/services/meta-ads/",
-   "h1": "Consultant Meta Ads en Tunisie : publicité Facebook et Instagram, ciblage et suivi des demandes",
+   "h1": "Consultant Meta Ads en Tunisie : indépendant, publicité Facebook et Instagram, suivi des demandes",
    "pageType": "Service (pilier silo)",
    "primaryQuery": "consultant meta ads",
    "queries": [
@@ -561,6 +573,8 @@
     "agence meta ads",
     "prix sponsoring facebook tunisie",
     "publicité facebook tunisie",
+    "meilleur consultant meta ads tunisie",
+    "consultant meta ads tunisie avis",
     "gestion meta ads depuis la tunisie"
    ],
    "cluster": "Services Meta Ads",
@@ -2239,54 +2253,6 @@
     "text": "Les séances se font en visio depuis la Tunisie, aux heures qui vous conviennent, que vous soyez en France, au Québec ou en Tunisie.",
     "query": "coaching seo tunisie",
     "link": "F00"
-   }
-  },
-  {
-   "id": "S70",
-   "label": "Consultant marketing digital",
-   "silo": "/services/",
-   "url": "/services/consultant-marketing-digital/",
-   "h1": "Consultant marketing digital en Tunisie : un interlocuteur unique pour le SEO, la publicité et l'IA",
-   "pageType": "Service (transversal)",
-   "primaryQuery": "consultant marketing digital tunisie",
-   "queries": [
-    "meilleur consultant marketing digital tunisie",
-    "consultant marketing digital indépendant",
-    "expert marketing digital tunisie",
-    "consultant marketing digital tunisie avis",
-    "consultant webmarketing tunisie",
-    "consultant marketing digital tunisie pour la france"
-   ],
-   "cluster": "Marque & consultant",
-   "intent": "commerciale",
-   "personas": [
-    "EXP",
-    "MKT",
-    "STA",
-    "FRC"
-   ],
-   "about": "Marketing numérique (Q1323528)",
-   "mentions": [
-    "Tunisie",
-    "Hammamet",
-    "consultant indépendant",
-    "SEO",
-    "Google Ads",
-    "Meta Ads",
-    "GEO",
-    "automatisation IA"
-   ],
-   "schema": "Service + Offer + FAQPage + BreadcrumbList",
-   "inbound": "Accueil, hub services, à propos, contact, avis",
-   "gap": "Audit IA du 24/12/2026 : la consultante citée en premier l'est pour une offre d'entrée précise (durée, diagnostic, plan écrit), son ancrage local et un témoignage public ; la longueur de la liste de services ne pèse pas.",
-   "priority": "P1",
-   "lock": "",
-   "status": "squelette",
-   "tunisie": {
-    "title": "Vous êtes en France et cherchez un consultant marketing digital en Tunisie ?",
-    "text": "Je travaille depuis Hammamet. Le diagnostic se fait en visio, aux heures de bureau françaises, et vos comptes restent à votre nom.",
-    "query": "consultant marketing digital tunisie pour la france",
-    "link": "P07"
    }
   },
   {

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" font-family="Inter, system-ui, sans-serif"><title>Agence de voyage en Tunisie : 2024 et 2025, indice base 100 en 2024</title>
+<rect width="960" height="440" fill="#232323"/>
+<text x="40" y="52" fill="#efefef" font-size="19" font-weight="700">Agence de voyage en Tunisie : 2024 et 2025, indice base 100 en 2024</text>
+<rect x="40" y="74" width="14" height="14" fill="#8a8a8a"/><text x="62" y="86" fill="#b4b4b4" font-size="14">2024</text>
+<rect x="480" y="74" width="14" height="14" fill="#ffc83d"/><text x="502" y="86" fill="#b4b4b4" font-size="14">2025</text>
+<rect x="130" y="150" width="120" height="210" fill="#8a8a8a"/>
+<text x="190" y="140" fill="#efefef" font-size="17" font-weight="700" text-anchor="middle">100</text>
+<rect x="270" y="276" width="120" height="84" fill="#ffc83d"/>
+<text x="330" y="266" fill="#efefef" font-size="17" font-weight="700" text-anchor="middle">40</text>
+<text x="130" y="390" fill="#efefef" font-size="16" font-weight="700">Coût par demande (CPA)</text>
+<text x="130" y="414" fill="#ffc83d" font-size="15">−60 %</text>
+<line x1="120" y1="360" x2="400" y2="360" stroke="#3a3a3a"/>
+<rect x="560" y="150" width="120" height="210" fill="#8a8a8a"/>
+<text x="620" y="140" fill="#efefef" font-size="17" font-weight="700" text-anchor="middle">100</text>
+<rect x="700" y="213" width="120" height="147" fill="#ffc83d"/>
+<text x="760" y="203" fill="#efefef" font-size="17" font-weight="700" text-anchor="middle">70</text>
+<text x="560" y="390" fill="#efefef" font-size="16" font-weight="700">Coût par clic (CPC)</text>
+<text x="560" y="414" fill="#ffc83d" font-size="15">−30 %</text>
+<line x1="550" y1="360" x2="830" y2="360" stroke="#3a3a3a"/>
+</svg>

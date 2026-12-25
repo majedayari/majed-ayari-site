@@ -349,7 +349,43 @@ export const FAQS: Faq[] = [
     answer:
       "Un premier échange cadre vos objectifs. Le premier mois sert à l'audit, puis je vous remets un plan d'action classé par priorité. Ensuite je l'exécute, avec un rapport et un appel chaque mois.",
   },
+  {
+    question: "Le diagnostic est-il vraiment gratuit ?",
+    answer: "Oui. L'appel de 30 minutes et le compte rendu écrit, envoyé sous 48 heures, sont gratuits et sans engagement.",
+  },
+  {
+    question: "Faut-il choisir un consultant indépendant ou une agence ?",
+    answer:
+      "Un consultant indépendant vous donne un interlocuteur unique, celui qui fait le travail. Une agence convient mieux quand il faut plusieurs métiers au même moment, comme la vidéo ou le développement.",
+  },
+  {
+    question: "Qui est le meilleur consultant marketing digital en Tunisie ?",
+    answer:
+      "Personne ne peut le dire à votre place. Comparez sur des éléments vérifiables : une offre d'entrée écrite, des résultats datés, des avis publics et des comptes qui restent à votre nom.",
+  },
+  {
+    question: "Où lire des avis sur votre travail ?",
+    answer: "Sur ma fiche Google et sur la page Avis de ce site, qui reproduit les avis avec leur source.",
+  },
 ];
+
+/** Diagnostic gratuit : déroulé confirmé par Majed le 24/12/2026. Lu par l'accueil et par la page Contact. */
+export const DIAGNOSTIC_STEPS: { title: string; text: string }[] = [
+  { title: "Vous décrivez votre situation", text: "Type de projet, budget et quelques lignes sur votre activité, dans le formulaire de contact." },
+  { title: "Nous échangeons 30 minutes en visio", text: "L'appel est gratuit, sans engagement, aux heures de bureau de votre pays." },
+  { title: "Vous recevez un compte rendu écrit", text: "Sous 48 heures, par e-mail : les trois priorités relevées pendant l'appel." },
+];
+
+/** Consultant indépendant ou agence : texte validé le 24/12/2026. */
+export const SOLO = {
+  intro: "Je ne suis pas une agence. Il n'y a ni commercial ni chef de projet entre vous et moi : la personne qui vous répond est celle qui règle vos campagnes et écrit vos pages.",
+  points: [
+    "Un seul interlocuteur pour le SEO, la publicité, la mesure et l'automatisation.",
+    "Vos comptes Google Ads, Google Analytics, Search Console et Tag Manager restent à votre nom.",
+    "Chaque point d'étape se termine par un compte rendu écrit.",
+  ],
+  limit: "Une agence garde l'avantage quand il vous faut plusieurs métiers au même moment : production vidéo, développement, relations presse. Ces métiers ne font pas partie de mes services.",
+};
 
 // Profils fournis par Majed le 06/10/2026 (Facebook et LinkedIn bloquent les robots : non testables, mais ce sont ses comptes).
 export const SOCIALS = [

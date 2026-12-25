@@ -11,7 +11,7 @@ export function PressWall() {
             <span className="lab">Mes références</span>
             <h2 id="references-titre">Vu en conférence. <span>Et certifié.</span></h2>
           </div>
-          <p>Des références publiques. Chacune renvoie à sa source.</p>
+          <p>Je fais du SEO depuis 2013 et je parle français, arabe et anglais. Des références publiques : chacune renvoie à sa source.</p>
         </div>
         <div className="wall">
           {PROOFS.map((p, i) => (
