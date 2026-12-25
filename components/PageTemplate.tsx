@@ -55,9 +55,13 @@ export function PageTemplate({ page }: { page: SitePage }) {
         </div>
       </section>
 
-      {isContact ? (
-        <QuoteForm />
-      ) : (
+      {isContact && <QuoteForm />}
+      {isContact && showContent && (
+        <section className="container-content pagebody">
+          <PageSections content={content} />
+        </section>
+      )}
+      {isContact ? null : (
         <section className="container-content pagebody">
           {cs && <CaseStudyContent cs={cs} />}
           {page.id === "H02" && <ProfileContent />}

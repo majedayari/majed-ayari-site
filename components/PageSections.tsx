@@ -2,6 +2,7 @@ import { ArrowRight } from "lucide-react";
 import type { Block, PageContent } from "@/lib/pageContent";
 import { USPS } from "@/lib/data";
 import { Money } from "@/components/Money";
+import { Reviews } from "@/components/Reviews";
 
 const MARKER = /(\[À (?:COMPLÉTER|CONFIRMER)[^\]]*\])/g;
 
@@ -68,6 +69,8 @@ export function BlockView({ b }: { b: Block }) {
           {b.caption ? <figcaption className="mono border-t border-ink/15 px-4 py-3 text-xs text-muted">{b.caption}</figcaption> : null}
         </figure>
       );
+    case "reviews":
+      return <Reviews />;
     case "link":
       return (
         <p className="mt-5">

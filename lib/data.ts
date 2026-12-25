@@ -366,7 +366,15 @@ export const GBP = {
   mapsUrl: "https://maps.google.com/?cid=14636634352696021967",
   kgId: "/g/11s58kq936",
   geo: { lat: 36.3966393, lng: 10.6141516 },
+  /** Date du dernier relevé des avis sur la fiche (lecture seule dans Google Maps). */
+  reviewsCheckedOn: "24 décembre 2026",
 };
+
+/** Avis de la fiche Google, relevés le 24/12/2026 : texte exact, prénom et initiale, ancienneté telle que Google l'affiche. */
+export const GOOGLE_REVIEWS: { author: string; when: string; text: string }[] = [
+  { author: "Sébastien P.", when: "il y a 4 ans", text: "Avec une très bonne communication, Majed vous apporte une solution (pas seulement en SEO)." },
+  { author: "Aymen T.", when: "il y a 3 ans", text: "Excellent stratégiste SEO ! Un redoutable expert en SEO." },
+];
 
 /** Certifications déclarées par Majed (06/10/2026). Ajouter l'URL du badge/certificat public dès qu'elle est fournie. */
 /** `status` : "valide" ou "expirée" ; `period` : texte affiché (dates relevées sur la page du certificat). */
