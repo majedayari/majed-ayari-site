@@ -2698,7 +2698,7 @@ export const CONTENT: Record<string, PageContent> = {
   },
   // ───────── S40 · Consultant Meta Ads en Tunisie (seo-contentX, entités + HCU, 24/12/2026 ; remplace l.ancien contenu S40 et la page N03 supprimée) ─────────
   S40: {
-    "meta": "Majed Ayari, consultant Meta Ads indépendant en Tunisie, à Hammamet : publicité Facebook et Instagram. Avis Google publics, gestion de 400 à 1 500 DT par mois.",
+    "meta": "Majed Ayari, consultant Meta Ads indépendant en Tunisie, à Hammamet : publicité Facebook et Instagram. Audit gratuit, gestion de 400 à 1 500 DT par mois.",
     "answer": "Je suis Majed Ayari, consultant Meta Ads indépendant en Tunisie. Je travaille depuis Hammamet et je gère des comptes Meta Ads depuis 2022. Le premier échange est un diagnostic gratuit de 30 minutes. Un consultant Meta Ads pilote vos campagnes de publicité sur Facebook et Instagram : objectif, ciblage, annonces et suivi des demandes. La gestion mensuelle coûte 400 à 1 500 DT par mois, hors taxes, au forfait fixe. Je ne prends aucun pourcentage sur votre budget publicitaire. Le compte publicitaire reste à votre nom. Je réponds sous 48 heures.",
     "sections": [
       {
@@ -2756,7 +2756,7 @@ export const CONTENT: Record<string, PageContent> = {
         "blocks": [
           {
             "type": "p",
-            "text": "L'audit dit où part votre budget et quoi corriger d'abord. Il est payant, sur devis, et je le rends en une semaine, par écrit."
+            "text": "L'audit dit où part votre budget et quoi corriger d'abord. Il est gratuit, et je le rends en une semaine, par écrit."
           },
           {
             "type": "p",
@@ -2966,6 +2966,12 @@ export const CONTENT: Record<string, PageContent> = {
               "Condition"
             ],
             "rows": [
+              [
+                "Audit du compte publicitaire",
+                "Rapport écrit, rendu en une semaine",
+                "Gratuit",
+                "Ponctuel"
+              ],
               [
                 "Gestion mensuelle",
                 "Pilotage continu des campagnes Facebook et Instagram",
@@ -3369,7 +3375,7 @@ export const CONTENT: Record<string, PageContent> = {
               [
                 "Une rémunération claire",
                 "Forfait fixe ou pourcentage du budget",
-                "Forfait fixe de 400 à 1 500 DT par mois, sans pourcentage"
+                "Audit gratuit, puis forfait fixe de 400 à 1 500 DT par mois, sans pourcentage"
               ],
               [
                 "Un résultat daté",
@@ -3381,6 +3387,21 @@ export const CONTENT: Record<string, PageContent> = {
           {
             "type": "p",
             "text": "Aucun classement ne désigne le meilleur consultant Meta Ads en Tunisie. Ces quatre points permettent de comparer sur pièces."
+          }
+        ]
+      },
+      {
+        "id": "zone-servie",
+        "h2": "Où je travaille : Hammamet et toute la Tunisie",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Je travaille depuis Hammamet, pour des entreprises de toute la Tunisie. Le travail se fait à distance, et les points d'étape en visio, en français, en arabe ou en anglais."
+          },
+          {
+            "type": "link",
+            "text": "Voir ma fiche Google à Hammamet",
+            "href": GBP.mapsUrl
           }
         ]
       },
@@ -3404,7 +3425,7 @@ export const CONTENT: Record<string, PageContent> = {
         "blocks": [
           {
             "type": "p",
-            "text": "Le diagnostic est gratuit : un appel de 30 minutes, puis un compte rendu écrit avec trois priorités, envoyé sous 48 heures. Ce n'est pas un audit du compte publicitaire."
+            "text": "Le diagnostic est gratuit : un appel de 30 minutes, puis un compte rendu écrit avec trois priorités, envoyé sous 48 heures. L'audit du compte publicitaire, gratuit lui aussi, peut suivre."
           },
           {
             "type": "steps",
@@ -3423,7 +3444,7 @@ export const CONTENT: Record<string, PageContent> = {
         "blocks": [
           {
             "type": "p",
-            "text": "Je suis consultant indépendant : je pilote moi-même votre compte, de l'audit au rapport mensuel. Je suis consultant en marketing digital : SEO, GEO, Google Ads et Meta Ads. Je gère des comptes Meta Ads depuis 2022. Ma règle est la même sur chaque canal : mesurer avant de dépenser."
+            "text": "Je suis consultant indépendant : je pilote moi-même votre compte, de l'audit au rapport mensuel. Je suis consultant en marketing digital : SEO, GEO, Google Ads et Meta Ads. Je gère des comptes Meta Ads depuis 2022 : une quarantaine de comptes, pour des budgets publicitaires de 500 à 1 000 DT par mois. Je règle aussi Google Analytics 4 et Google Tag Manager, qui servent au suivi des conversions. Ma règle est la même sur chaque canal : mesurer avant de dépenser."
           },
           {
             "type": "link",
@@ -3444,8 +3465,8 @@ export const CONTENT: Record<string, PageContent> = {
         "a": "Aucun classement officiel ne le dit. Comparez sur quatre points vérifiables : des avis publics, un compte à votre nom, une rémunération claire et un résultat daté."
       },
       {
-        "q": "Êtes-vous une agence ou un consultant indépendant ?",
-        "a": "Je suis consultant indépendant. Vous traitez avec moi, sans commercial ni chef de projet, et je pilote moi-même votre compte."
+        "q": "Êtes-vous une agence, un freelance ou un media buyer ?",
+        "a": "Je suis consultant indépendant. L'achat média sur Meta fait partie de mon travail : je règle moi-même les campagnes, le ciblage et les budgets. Vous traitez avec moi, sans commercial ni chef de projet."
       },
       {
         "q": "Où lire des avis sur votre travail ?",
@@ -3453,11 +3474,11 @@ export const CONTENT: Record<string, PageContent> = {
       },
       {
         "q": "Quelle est la différence entre Facebook Ads et Meta Ads ?",
-        "a": "Facebook Ads et Meta Ads désignent le même outil publicitaire. Meta est le nom du groupe qui possède Facebook et Instagram, et une même campagne peut s'afficher sur les deux."
+        "a": "Facebook Ads et Meta Ads désignent le même outil publicitaire. Meta est le nom du groupe qui possède Facebook et Instagram, et une même campagne peut s'afficher sur les deux. Un consultant Facebook Ads et un consultant Meta Ads font donc le même métier."
       },
       {
         "q": "Combien coûte un consultant Meta Ads en Tunisie ?",
-        "a": "Ma gestion mensuelle coûte 400 à 1 500 DT par mois, hors taxes, au forfait fixe. Le budget des annonces payé à Meta s'ajoute."
+        "a": "L'audit du compte est gratuit. Ma gestion mensuelle coûte 400 à 1 500 DT par mois, hors taxes, au forfait fixe. Le budget des annonces payé à Meta s'ajoute."
       },
       {
         "q": "Faut-il un budget publicitaire minimum ?",
