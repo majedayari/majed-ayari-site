@@ -185,7 +185,7 @@ export function MefHome() {
         <div className="wrap two">
           <div>
             <span className="kicker">Où je travaille</span>
-            <h2>Hammamet et Scott, <span className="g">un seul interlocuteur.</span></h2>
+            <h2>Hammamet et le Québec, <span className="g">un seul interlocuteur.</span></h2>
           </div>
           <div className="cst-right">
             <p className="cst-intro">{SITE.workFrom}</p>

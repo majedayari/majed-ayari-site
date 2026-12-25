@@ -9,7 +9,7 @@ export function Hero() {
     <section className="hero" id="top">
       <div className="container">
         <div className="hero__base">
-          <p className="hero__place">Hammamet, Tunisie, et Scott, Québec.</p>
+          <p className="hero__place">Hammamet, Tunisie, et Québec.</p>
           <h1>Consultant en marketing digital.</h1>
           <p className="lead">SEO, Google Ads, Meta Ads et référencement IA, mesurés sur vos ventes.</p>
 
