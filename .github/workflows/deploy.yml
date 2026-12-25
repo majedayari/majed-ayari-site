@@ -45,6 +45,31 @@ jobs:
           test -f out/sitemap.xml
           echo "$(find out -type f | wc -l) fichiers dans out/"
 
+      # Les fichiers de /_next/static/ changent de nom à chaque version. L'envoi FTP supprime du serveur
+      # ce qui n'est plus dans out/ : une page gardée en cache, ou une session Clarity, appellerait alors
+      # une feuille de style disparue. On remet donc dans out/ les fichiers des versions des 30 derniers jours.
+      - name: Fichiers statiques des versions précédentes (cache)
+        uses: actions/cache@v4
+        with:
+          path: .static-precedents
+          key: static-precedents-${{ github.run_id }}
+          restore-keys: |
+            static-precedents-
+
+      - name: Conserver les anciens fichiers statiques (30 jours)
+        run: |
+          mkdir -p .static-precedents
+          # Anciens fichiers vers out/, sans écraser ceux de la version du jour.
+          cp -rnp .static-precedents/. out/_next/static/
+          # La version du jour rejoint la réserve, pour le prochain déploiement.
+          cp -rnp out/_next/static/. .static-precedents/
+          # Ménage : on retire de la réserve et de out/ ce qui a plus de 30 jours.
+          find .static-precedents -type f -mtime +30 -print | while read -r f; do
+            rm -f "$f" "out/_next/static/${f#.static-precedents/}"
+          done
+          find .static-precedents out/_next/static -type d -empty -delete
+          echo "$(find out/_next/static -type f | wc -l) fichiers statiques envoyés, dont les versions précédentes"
+
       - name: Secrets de déploiement présents ?
         id: cfg
         env:
