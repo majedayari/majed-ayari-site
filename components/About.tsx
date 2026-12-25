@@ -52,7 +52,7 @@ export function About() {
             </h2>
             <p className="mt-5 text-base leading-relaxed text-muted">
               Je suis Majed Ayari, consultant en acquisition. Je travaille depuis
-              la Tunisie (Hammamet) et le Canada (Scott, au Québec), et j'aide des
+              la Tunisie (Hammamet) et le Canada (Québec), et j'aide des
               marques en Tunisie, en France et au Québec à transformer le SEO et la
               publicité en un véritable système de croissance — du e-commerce
               cosmétique au manufacturier B2B centenaire.

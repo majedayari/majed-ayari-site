@@ -35,7 +35,7 @@ export function Header() {
     <>
       <div className="banner">
         <div className="container">
-          <span>Depuis Hammamet (Tunisie) et Scott (Québec), pour la France, le Canada et la Tunisie.</span>
+          <span>Depuis Hammamet (Tunisie) et le Québec, pour la France, le Canada et la Tunisie.</span>
           <a href="/contact/">Me contacter →</a>
         </div>
       </div>

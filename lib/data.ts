@@ -17,7 +17,7 @@ export const SITE = {
   tagline: "Arrêtez de choisir entre visibilité et rentabilité.",
   zones: "Basé en Tunisie · Clients en France et au Canada",
   /** Phrase de positionnement géographique, reprise dans le pied de page et le contact. */
-  workFrom: "Je travaille depuis la Tunisie (Hammamet) et le Canada (Scott, Québec), pour des entreprises en France, au Canada et en Tunisie.",
+  workFrom: "Je travaille depuis la Tunisie (Hammamet) et le Canada (Québec), pour des entreprises en France, au Canada et en Tunisie.",
   calendly: "/contact/",
 };
 

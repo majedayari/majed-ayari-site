@@ -5,7 +5,7 @@ export function HeroXL() {
   return (
     <section className="hx" id="top">
       <div className="container">
-        <p className="hx__place mono"><b>Hammamet</b>, Tunisie · <b>Scott</b>, Québec</p>
+        <p className="hx__place mono"><b>Hammamet</b>, Tunisie · <b>Québec</b>, Canada</p>
         <div className="hx__title">
           <h1>
             <span>Consultant marketing digital</span>{" "}
