@@ -19,6 +19,7 @@ export const MENU: MenuItem[] = [
     label: "Services", url: "/services/", icon: "briefcase",
     children: [
       { label: "Tous les services", url: "/services/" },
+      { label: "Consultant marketing digital", url: "/services/consultant-marketing-digital/" },
       { label: "SEO", url: "/services/seo/" },
       { label: "Référencement IA (GEO)", url: "/services/geo/" },
       { label: "Google Ads", url: "/services/google-ads/" },

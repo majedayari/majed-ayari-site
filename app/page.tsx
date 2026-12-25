@@ -10,6 +10,7 @@ import { Offers } from "@/components/home/Offers";
 import { ProofRows } from "@/components/home/ProofRows";
 import { ExpertiseList } from "@/components/home/ExpertiseList";
 import { LocalAnchor } from "@/components/home/LocalAnchor";
+import { ReviewsBand } from "@/components/home/ReviewsBand";
 import { GuideAccordion } from "@/components/home/GuideAccordion";
 import { FaqSplit } from "@/components/home/FaqSplit";
 import { ContactXL } from "@/components/home/ContactXL";
@@ -33,6 +34,7 @@ export default function Home() {
         <QuoteBand />
         <GuideAccordion />
         <PressWall />
+        <ReviewsBand />
         <LocalAnchor />
         <FaqSplit />
         <ContactXL />

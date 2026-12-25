@@ -14,4 +14,7 @@ export const PUBLISHED = new Set<string>([
   "F02", // formation SEO (10 h en ligne, 800 DT)
   "H03", // méthode
   "H04", // tarifs
+  "H05", // contact : diagnostic gratuit de 30 minutes, compte rendu écrit sous 48 heures (confirmé par Majed le 24/12/2026)
+  "H06", // avis : 2 avis Google relevés le 24/12/2026, avec lien vers la fiche, sans note balisée
+  "S70", // consultant marketing digital en Tunisie (audit IA du 24/12/2026)
 ]);
