@@ -305,8 +305,8 @@ export const CONTENT: Record<string, PageContent> = {
   },
   // ───────── S10 · Consultant SEO en Tunisie (seo-contentX, entités + HCU, 24/12/2026 ; remplace l'ancien contenu S10 et la page N01 supprimée) ─────────
   S10: {
-    "meta": "Consultant SEO en Tunisie, à Hammamet : audit, stratégie de référencement et netlinking. Audit de 500 à 1 500 DT, accompagnement de 600 à 2 000 DT par mois.",
-    "answer": "Je suis Majed Ayari, consultant SEO en Tunisie. Je travaille depuis Hammamet sur le référencement naturel des entreprises tunisiennes : audit, stratégie, puis mise en œuvre. L'audit coûte 500 à 1 500 DT, l'accompagnement 600 à 2 000 DT par mois, hors taxes. Je réponds sous 48 heures. Cette page s'adresse aux entreprises tunisiennes qui ont un site de services, un site de formation ou une boutique en ligne, et qui veulent recevoir plus de demandes de Google.",
+    "meta": "Majed Ayari, consultant SEO indépendant en Tunisie depuis 2013, à Hammamet : audit, référencement naturel, netlinking et IA. Tarifs publiés, avis Google, un seul interlocuteur.",
+    "answer": "Je suis Majed Ayari, consultant SEO indépendant en Tunisie. Je fais du référencement naturel depuis 2013. Je travaille depuis Hammamet pour des entreprises de toute la Tunisie : audit, stratégie, puis mise en œuvre. Le premier échange est un diagnostic gratuit de 30 minutes. L'audit coûte 500 à 1 500 DT, l'accompagnement 600 à 2 000 DT par mois, hors taxes. Je réponds sous 48 heures. Cette page s'adresse aux entreprises tunisiennes qui ont un site de services, un site de formation ou une boutique en ligne, et qui veulent recevoir plus de demandes de Google.",
     "sections": [
       {
         "id": "l-audit-seo-identifie-les-points-de-bloc",
@@ -433,6 +433,94 @@ export const CONTENT: Record<string, PageContent> = {
         ]
       },
       {
+        "id": "comment-choisir-un-consultant-seo-en-tunisie",
+        "h2": "Comment choisir un consultant SEO en Tunisie",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Cinq points se vérifient avant de signer, chez moi comme chez un autre consultant ou une agence."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Critère",
+              "Ce qu'il faut demander",
+              "Ma réponse"
+            ],
+            "rows": [
+              [
+                "Un tarif publié",
+                "Le prix de l'audit et du suivi mensuel, par écrit",
+                "Audit de 500 à 1 500 DT, suivi de 600 à 2 000 DT par mois, hors taxes"
+              ],
+              [
+                "Des comptes à votre nom",
+                "Qui détient la Search Console, Google Analytics et le site",
+                "Vos comptes restent à votre nom"
+              ],
+              [
+                "Un résultat daté",
+                "Un chiffre, sa période et sa source",
+                "+63 % de clics en un an sur habilitations-electrique.fr, source Search Console"
+              ],
+              [
+                "Des avis publics",
+                "Des avis lisibles sur une plateforme tierce",
+                "Deux avis sur ma fiche Google, reproduits plus bas avec leur lien"
+              ],
+              [
+                "Un interlocuteur direct",
+                "Qui fait réellement le travail",
+                "Je fais moi-même l'audit et la mise en œuvre"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Aucun classement ne désigne le meilleur consultant SEO en Tunisie. Ces cinq points permettent de comparer sur pièces."
+          }
+        ]
+      },
+      {
+        "id": "zone-servie",
+        "h2": "Où je travaille : Hammamet, toute la Tunisie, la France et le Canada",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Mon bureau est à Hammamet, avenue de la République, dans le gouvernorat de Nabeul. Je travaille à distance pour des entreprises de toute la Tunisie, et aussi pour des entreprises en France et au Canada. Les échanges se font en visio, en français, en arabe ou en anglais."
+          },
+          {
+            "type": "link",
+            "text": "Ouvrir ma fiche Google",
+            "href": GBP.mapsUrl
+          }
+        ]
+      },
+      {
+        "id": "suivi-et-rapport-mensuel",
+        "h2": "Suivi : un rapport et un appel chaque mois",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "L'accompagnement mensuel comprend un rapport commenté et un appel. Le rapport montre les clics, les positions et les demandes reçues. Je l'écris moi-même, en langage simple. Chaque changement important y est noté avec sa raison."
+          }
+        ]
+      },
+      {
+        "id": "avis-clients",
+        "h2": "Avis clients sur Google",
+        "blocks": [
+          {
+            "type": "reviews"
+          },
+          {
+            "type": "link",
+            "text": "Voir la page Avis",
+            "href": "/avis/"
+          }
+        ]
+      },
+      {
         "id": "prix-d-un-consultant-seo-en-tunisie",
         "h2": "Prix d'un consultant SEO en Tunisie",
         "blocks": [
@@ -471,7 +559,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "p",
-            "text": "Un devis écrit précise le périmètre avant tout engagement. Le paiement se fait par virement bancaire."
+            "text": "Un devis écrit précise le périmètre avant tout engagement."
           },
           {
             "type": "link",
@@ -481,12 +569,31 @@ export const CONTENT: Record<string, PageContent> = {
         ]
       },
       {
+        "id": "diagnostic-gratuit-ou-audit-payant",
+        "h2": "Diagnostic gratuit ou audit payant",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le diagnostic est gratuit : un appel de 30 minutes, puis un compte rendu écrit avec trois priorités, envoyé sous 48 heures. Ce n'est pas un audit. L'audit SEO est payant, de 500 à 1 500 DT hors taxes, et rendu en une semaine avec un plan d'action complet."
+          },
+          {
+            "type": "steps",
+            "items": DIAGNOSTIC_STEPS
+          },
+          {
+            "type": "link",
+            "text": "Réserver le diagnostic gratuit",
+            "href": "/contact/"
+          }
+        ]
+      },
+      {
         "id": "qui-fait-le-travail",
         "h2": "Qui fait le travail",
         "blocks": [
           {
             "type": "p",
-            "text": "Je fais moi-même le travail, de l'audit à la mise en œuvre. Je fais du SEO depuis 2013. Je travaille aussi depuis Scott, au Québec. Je suis intervenu au SEO CAMP Day de Lille, le 11 janvier 2019. Mes outils : Screaming Frog, Semrush, la Search Console et Google Analytics 4. Je gère aussi Google Ads et Meta Ads."
+            "text": "Je suis consultant indépendant : je fais moi-même le travail, de l'audit à la mise en œuvre. Je fais du SEO depuis 2013. Je travaille aussi depuis Scott, au Québec. Je suis intervenu au SEO CAMP Day de Lille, le 11 janvier 2019. Mes outils : Screaming Frog, Semrush, la Search Console et Google Analytics 4. Je gère aussi Google Ads et Meta Ads, depuis 2022. Je suis co-auteur du livre blanc « Les secrets du netlinking révélés par 9 experts SEO », publié par Rocketlinks."
           },
           {
             "type": "p",
@@ -508,6 +615,22 @@ export const CONTENT: Record<string, PageContent> = {
       }
     ],
     "faq": [
+      {
+        "q": "Qui est le meilleur consultant SEO en Tunisie ?",
+        "a": "Aucun classement officiel ne le dit. Comparez sur cinq points vérifiables : un tarif publié, des comptes à votre nom, un résultat daté, des avis publics et un interlocuteur direct."
+      },
+      {
+        "q": "Êtes-vous une agence, un consultant ou un freelance ?",
+        "a": "Je suis consultant indépendant. Vous traitez avec moi, sans commercial ni chef de projet, et je fais moi-même l'audit et la mise en œuvre."
+      },
+      {
+        "q": "Où lire des avis sur votre travail ?",
+        "a": "Sur ma fiche Google, qui compte deux avis, et sur la page Avis de ce site, qui les reproduit avec leur source."
+      },
+      {
+        "q": "Travaillez-vous en direct avec le client ?",
+        "a": "Oui. Vous avez un seul interlocuteur, du premier appel au rapport mensuel."
+      },
       {
         "q": "Combien coûte un consultant SEO en Tunisie ?",
         "a": "Mon audit SEO coûte 500 à 1 500 DT et mon accompagnement 600 à 2 000 DT par mois, hors taxes. Une mission ponctuelle, par exemple une migration, coûte 500 DT par jour."
@@ -1658,8 +1781,8 @@ export const CONTENT: Record<string, PageContent> = {
   },
   // ───────── S30 · Consultant Google Ads en Tunisie (seo-contentX, entités + HCU, 24/12/2026 ; remplace l.ancien contenu S30 et la page N02 supprimée) ─────────
   S30: {
-    "meta": "Consultant Google Ads en Tunisie : audit de compte, gestion des campagnes et lien avec votre référencement naturel (SEO). Forfait de 400 à 1 500 DT par mois.",
-    "answer": "Je suis Majed Ayari, consultant Google Ads en Tunisie. Je travaille depuis Hammamet. Un consultant Google Ads pilote vos campagnes de publicité sur Google : compte, mots-clés, annonces, enchères et suivi des conversions. L'audit de compte coûte 400 à 500 DT et la gestion mensuelle coûte 400 à 1 500 DT par mois, hors taxes. Je ne prends aucun pourcentage sur votre budget publicitaire. Vous restez propriétaire de votre compte Google Ads. Je réponds sous 48 heures.",
+    "meta": "Majed Ayari, consultant Google Ads indépendant en Tunisie, à Hammamet. Certifié Google, avis Google publics, audit et gestion de 400 à 1 500 DT par mois.",
+    "answer": "Je suis Majed Ayari, consultant Google Ads indépendant en Tunisie, certifié par Google. Je travaille depuis Hammamet et je pilote des comptes Google Ads depuis 2022. Le premier échange est un diagnostic gratuit de 30 minutes. Un consultant Google Ads pilote vos campagnes de publicité sur Google : compte, mots-clés, annonces, enchères et suivi des conversions. L'audit de compte coûte 400 à 500 DT et la gestion mensuelle coûte 400 à 1 500 DT par mois, hors taxes. Je ne prends aucun pourcentage sur votre budget publicitaire. Vous restez propriétaire de votre compte Google Ads. Je réponds sous 48 heures.",
     "sections": [
       {
         "id": "ce-que-fait-un-consultant-google-ads",
@@ -1940,7 +2063,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "p",
-            "text": "Le règlement se fait par virement bancaire. Une entreprise en Tunisie paie la TVA de 19 %. Une entreprise en France ou au Québec est facturée sans taxe."
+            "text": "Une entreprise en Tunisie paie la TVA de 19 %. Une entreprise en France ou au Québec est facturée sans taxe."
           },
           {
             "type": "link",
@@ -1970,11 +2093,11 @@ export const CONTENT: Record<string, PageContent> = {
       },
       {
         "id": "resultats-sur-deux-comptes-google-ads",
-        "h2": "Résultats sur deux comptes Google Ads",
+        "h2": "Résultats sur trois comptes Google Ads",
         "blocks": [
           {
             "type": "p",
-            "text": "Ces deux relevés viennent de comptes que je pilote. Les clients restent anonymes, et les graphiques sont établis à partir des données des comptes."
+            "text": "Ces trois relevés viennent de comptes que je pilote. Les clients restent anonymes. Les deux premiers graphiques sont établis à partir des données des comptes."
           },
           {
             "type": "p",
@@ -2002,7 +2125,19 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "p",
-            "text": "Ces chiffres décrivent deux comptes, pas le vôtre. Un clic à 0,28 dollar ne vaut que s'il amène une demande ou une vente."
+            "text": "Pour une agence de voyage en Tunisie, en 2025, j'ai mis en place le suivi des conversions, optimisé les pages d'atterrissage et géré les campagnes. Entre 2024 et 2025, le coût par demande (CPA) a baissé de 60 % et le coût par clic (CPC) de 30 %."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/google-ads-agence-voyage-tunisie-2024-2025.svg",
+            "alt": "Graphique : coût par demande et coût par clic d'une agence de voyage en Tunisie, en indice base 100 en 2024, comparés à 2025",
+            "width": 960,
+            "height": 440,
+            "caption": "Client anonymisé. Indice base 100 en 2024 : le graphique montre les deux baisses, pas les montants."
+          },
+          {
+            "type": "p",
+            "text": "Ces chiffres décrivent trois comptes, pas le vôtre. Un clic à 0,28 dollar ne vaut que s'il amène une demande ou une vente."
           }
         ]
       },
@@ -2148,16 +2283,113 @@ export const CONTENT: Record<string, PageContent> = {
         ]
       },
       {
+        "id": "comment-choisir-un-consultant-google-ads-en-tunisie",
+        "h2": "Comment choisir un consultant Google Ads en Tunisie",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Cinq points se vérifient avant de confier un compte, chez moi comme chez un autre consultant ou une agence."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Critère",
+              "Ce qu'il faut demander",
+              "Ma réponse"
+            ],
+            "rows": [
+              [
+                "Des avis publics",
+                "Des avis lisibles sur une plateforme tierce, avec leur lien",
+                "Deux avis sur ma fiche Google, reproduits plus bas"
+              ],
+              [
+                "Une certification vérifiable",
+                "Le lien vers le certificat chez Google",
+                "Trois certificats Google en cours de validité, liens plus bas"
+              ],
+              [
+                "Un compte à votre nom",
+                "Qui est propriétaire du compte Google Ads",
+                "Vous. Je travaille avec les accès que vous me donnez"
+              ],
+              [
+                "Une rémunération claire",
+                "Forfait fixe ou pourcentage du budget",
+                "Forfait fixe de 400 à 1 500 DT par mois, sans pourcentage"
+              ],
+              [
+                "Un résultat daté",
+                "Un chiffre, sa période et sa source",
+                "Trois comptes présentés plus haut, dont une agence de voyage en Tunisie"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Aucun classement ne désigne le meilleur consultant Google Ads en Tunisie. Ces cinq points permettent de comparer sur pièces."
+          }
+        ]
+      },
+      {
+        "id": "avis-clients",
+        "h2": "Avis clients sur Google",
+        "blocks": [
+          {
+            "type": "reviews"
+          },
+          {
+            "type": "link",
+            "text": "Voir la page Avis",
+            "href": "/avis/"
+          }
+        ]
+      },
+      {
+        "id": "diagnostic-gratuit-ou-audit-payant",
+        "h2": "Diagnostic gratuit ou audit de compte payant",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le diagnostic est gratuit : un appel de 30 minutes, puis un compte rendu écrit avec trois priorités, envoyé sous 48 heures. Ce n'est pas un audit. L'audit de compte est payant, de 400 à 500 DT hors taxes, et rendu par écrit."
+          },
+          {
+            "type": "steps",
+            "items": DIAGNOSTIC_STEPS
+          },
+          {
+            "type": "link",
+            "text": "Réserver le diagnostic gratuit",
+            "href": "/contact/"
+          }
+        ]
+      },
+      {
         "id": "qui-pilote-votre-compte",
         "h2": "Qui pilote votre compte",
         "blocks": [
           {
             "type": "p",
-            "text": "Je pilote moi-même votre compte, de l'audit au rapport mensuel. Je pilote des comptes Google Ads depuis 2022. Je suis consultant en marketing digital : SEO, GEO, Google Ads et Meta Ads."
+            "text": "Je suis consultant indépendant : je pilote moi-même votre compte, de l'audit au rapport mensuel. Je pilote des comptes Google Ads depuis 2022 : une cinquantaine de comptes, pour des budgets publicitaires de 1 000 à 5 000 DT par mois. Je suis consultant en marketing digital : SEO, GEO, Google Ads et Meta Ads. Je règle aussi le suivi des conversions avec Google Analytics 4 et Google Tag Manager. Je travaille en français, en arabe et en anglais."
           },
           {
             "type": "p",
-            "text": "J'ai obtenu la certification Google Ads sur le Réseau de Recherche. Je détiens la certification Google Ads pour le Réseau Display, obtenue le 19 juin 2026. Je détiens aussi deux certifications Google Marketing Platform, obtenues le 18 février 2026 : Display & Video 360 et Campaign Manager 360."
+            "text": "J'ai obtenu la certification Google Ads sur le Réseau de Recherche. Je détiens la certification Google Ads pour le Réseau Display. Je détiens aussi deux certifications Google Marketing Platform, obtenues le 18 février 2026 : Display & Video 360 et Campaign Manager 360."
+          },
+          {
+            "type": "link",
+            "text": "Vérifier le certificat Google Ads Display",
+            "href": "https://skillshop.credential.net/518f8469-f11d-4036-80ab-ec151e70d591"
+          },
+          {
+            "type": "link",
+            "text": "Vérifier le certificat Display & Video 360",
+            "href": "https://skillshop.credential.net/791c02af-8507-425e-a99a-2133da6f6e00"
+          },
+          {
+            "type": "link",
+            "text": "Vérifier le certificat Campaign Manager 360",
+            "href": "https://skillshop.credential.net/2ed04b11-b8fc-4494-a401-bbd0c73e247b"
           },
           {
             "type": "link",
@@ -2173,6 +2405,26 @@ export const CONTENT: Record<string, PageContent> = {
       }
     ],
     "faq": [
+      {
+        "q": "Êtes-vous Google Partner ?",
+        "a": "Non, je n'ai pas le badge Google Partner. Mes certifications Google sont individuelles, et chacune renvoie à sa page de vérification chez Google."
+      },
+      {
+        "q": "Qui est le meilleur consultant Google Ads en Tunisie ?",
+        "a": "Aucun classement officiel ne le dit. Comparez sur cinq points vérifiables : des avis publics, une certification avec son lien, un compte à votre nom, une rémunération claire et un résultat daté."
+      },
+      {
+        "q": "Êtes-vous une agence, un consultant ou un freelance ?",
+        "a": "Je suis consultant indépendant. Vous traitez avec moi, sans commercial ni chef de projet, et je pilote moi-même votre compte."
+      },
+      {
+        "q": "Où lire des avis sur votre travail ?",
+        "a": "Sur ma fiche Google, qui compte deux avis, et sur la page Avis de ce site, qui les reproduit avec leur source."
+      },
+      {
+        "q": "Vos certifications Google Ads sont-elles vérifiables ?",
+        "a": "Oui. Chaque certificat renvoie à sa page chez Google, dans la section « Qui pilote votre compte »."
+      },
       {
         "q": "Quel est le tarif d'un consultant Google Ads en Tunisie ?",
         "a": "Mon audit de compte coûte 400 à 500 DT et ma gestion mensuelle 400 à 1 500 DT par mois, hors taxes. Le budget publicitaire payé à Google s'ajoute."
@@ -2446,8 +2698,8 @@ export const CONTENT: Record<string, PageContent> = {
   },
   // ───────── S40 · Consultant Meta Ads en Tunisie (seo-contentX, entités + HCU, 24/12/2026 ; remplace l.ancien contenu S40 et la page N03 supprimée) ─────────
   S40: {
-    "meta": "Consultant Meta Ads en Tunisie : publicité Facebook et Instagram, sponsoring, Pixel et suivi des demandes. Gestion de 400 à 1 500 DT par mois, forfait fixe.",
-    "answer": "Je suis Majed Ayari, consultant Meta Ads en Tunisie. Je travaille depuis Hammamet. Un consultant Meta Ads pilote vos campagnes de publicité sur Facebook et Instagram : objectif, ciblage, annonces et suivi des demandes. La gestion mensuelle coûte 400 à 1 500 DT par mois, hors taxes, au forfait fixe. Je ne prends aucun pourcentage sur votre budget publicitaire. Le compte publicitaire reste à votre nom. Je réponds sous 48 heures.",
+    "meta": "Majed Ayari, consultant Meta Ads indépendant en Tunisie, à Hammamet : publicité Facebook et Instagram. Avis Google publics, gestion de 400 à 1 500 DT par mois.",
+    "answer": "Je suis Majed Ayari, consultant Meta Ads indépendant en Tunisie. Je travaille depuis Hammamet et je gère des comptes Meta Ads depuis 2022. Le premier échange est un diagnostic gratuit de 30 minutes. Un consultant Meta Ads pilote vos campagnes de publicité sur Facebook et Instagram : objectif, ciblage, annonces et suivi des demandes. La gestion mensuelle coûte 400 à 1 500 DT par mois, hors taxes, au forfait fixe. Je ne prends aucun pourcentage sur votre budget publicitaire. Le compte publicitaire reste à votre nom. Je réponds sous 48 heures.",
     "sections": [
       {
         "id": "ce-que-fait-un-consultant-meta-ads",
@@ -2878,6 +3130,51 @@ export const CONTENT: Record<string, PageContent> = {
         ]
       },
       {
+        "id": "exemple-en-tunisie-une-agence-de-voyage",
+        "h2": "Exemple en Tunisie : une agence de voyage",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pour une agence de voyage en Tunisie, j'ai créé une campagne de prospection et une campagne de remarketing, installé le Pixel Meta et le suivi des conversions, et défini la stratégie des visuels publicitaires. Ces deux campagnes de formulaires ont amené 42 demandes en 30 jours, du 25 novembre au 24 décembre 2026. La dépense est de 1 111 dinars, soit 26,46 dinars par demande."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Campagne",
+              "Demandes",
+              "Coût par demande",
+              "Dépense"
+            ],
+            "rows": [
+              [
+                "Prospection",
+                "37",
+                "22,08 dinars",
+                "816,83 dinars"
+              ],
+              [
+                "Remarketing",
+                "5",
+                "58,92 dinars",
+                "294,61 dinars"
+              ]
+            ]
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/capture-meta-ads-agence-voyage.webp",
+            "alt": "Capture du gestionnaire de publicités Meta : résultats, coût par résultat, montant dépensé, impressions et couverture de deux campagnes, du 25 novembre au 24 décembre 2026",
+            "width": 1600,
+            "height": 250,
+            "caption": "Capture du gestionnaire de publicités Meta, 30 derniers jours au 24 décembre 2026. Client anonymisé : les noms des campagnes sont floutés."
+          },
+          {
+            "type": "p",
+            "text": "Ces chiffres comptent des formulaires remplis, pas des réservations. Ils décrivent un compte, pas le vôtre."
+          }
+        ]
+      },
+      {
         "id": "quand-meta-ads-ne-passe-pas-en-premier",
         "h2": "Quand Meta Ads ne passe pas en premier",
         "blocks": [
@@ -3044,12 +3341,89 @@ export const CONTENT: Record<string, PageContent> = {
         ]
       },
       {
+        "id": "comment-choisir-un-consultant-meta-ads-en-tunisie",
+        "h2": "Comment choisir un consultant Meta Ads en Tunisie",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Quatre points se vérifient avant de confier un compte publicitaire, chez moi comme chez un autre consultant ou une agence."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Critère",
+              "Ce qu'il faut demander",
+              "Ma réponse"
+            ],
+            "rows": [
+              [
+                "Des avis publics",
+                "Des avis lisibles sur une plateforme tierce, avec leur lien",
+                "Deux avis sur ma fiche Google, reproduits plus bas"
+              ],
+              [
+                "Un compte à votre nom",
+                "Qui est propriétaire du compte publicitaire et du Pixel",
+                "Vous. Le compte publicitaire reste à votre nom"
+              ],
+              [
+                "Une rémunération claire",
+                "Forfait fixe ou pourcentage du budget",
+                "Forfait fixe de 400 à 1 500 DT par mois, sans pourcentage"
+              ],
+              [
+                "Un résultat daté",
+                "Un chiffre, sa période et sa source",
+                "Trois comptes présentés plus haut, dont une agence de voyage en Tunisie"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Aucun classement ne désigne le meilleur consultant Meta Ads en Tunisie. Ces quatre points permettent de comparer sur pièces."
+          }
+        ]
+      },
+      {
+        "id": "avis-clients",
+        "h2": "Avis clients sur Google",
+        "blocks": [
+          {
+            "type": "reviews"
+          },
+          {
+            "type": "link",
+            "text": "Voir la page Avis",
+            "href": "/avis/"
+          }
+        ]
+      },
+      {
+        "id": "diagnostic-gratuit",
+        "h2": "Premier pas : un diagnostic gratuit de 30 minutes",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le diagnostic est gratuit : un appel de 30 minutes, puis un compte rendu écrit avec trois priorités, envoyé sous 48 heures. Ce n'est pas un audit du compte publicitaire."
+          },
+          {
+            "type": "steps",
+            "items": DIAGNOSTIC_STEPS
+          },
+          {
+            "type": "link",
+            "text": "Réserver le diagnostic gratuit",
+            "href": "/contact/"
+          }
+        ]
+      },
+      {
         "id": "qui-pilote-votre-compte",
         "h2": "Qui pilote votre compte",
         "blocks": [
           {
             "type": "p",
-            "text": "Je pilote moi-même votre compte, de l'audit au rapport mensuel. Je suis consultant en marketing digital : SEO, GEO, Google Ads et Meta Ads. Je gère des comptes Meta Ads depuis 2022. Ma règle est la même sur chaque canal : mesurer avant de dépenser."
+            "text": "Je suis consultant indépendant : je pilote moi-même votre compte, de l'audit au rapport mensuel. Je suis consultant en marketing digital : SEO, GEO, Google Ads et Meta Ads. Je gère des comptes Meta Ads depuis 2022. Ma règle est la même sur chaque canal : mesurer avant de dépenser."
           },
           {
             "type": "link",
@@ -3065,6 +3439,18 @@ export const CONTENT: Record<string, PageContent> = {
       }
     ],
     "faq": [
+      {
+        "q": "Qui est le meilleur consultant Meta Ads en Tunisie ?",
+        "a": "Aucun classement officiel ne le dit. Comparez sur quatre points vérifiables : des avis publics, un compte à votre nom, une rémunération claire et un résultat daté."
+      },
+      {
+        "q": "Êtes-vous une agence ou un consultant indépendant ?",
+        "a": "Je suis consultant indépendant. Vous traitez avec moi, sans commercial ni chef de projet, et je pilote moi-même votre compte."
+      },
+      {
+        "q": "Où lire des avis sur votre travail ?",
+        "a": "Sur ma fiche Google, qui compte deux avis, et sur la page Avis de ce site, qui les reproduit avec leur source."
+      },
       {
         "q": "Quelle est la différence entre Facebook Ads et Meta Ads ?",
         "a": "Facebook Ads et Meta Ads désignent le même outil publicitaire. Meta est le nom du groupe qui possède Facebook et Instagram, et une même campagne peut s'afficher sur les deux."
