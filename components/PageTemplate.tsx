@@ -120,7 +120,7 @@ export function PageTemplate({ page }: { page: SitePage }) {
       )}
 
       {page.id === "H02" && <Differentiators compact />}
-      {["H02", "H05", "H06"].includes(page.id) && <Proofs compact />}
+      {["H02", "H05", "H06"].includes(page.id) && <Proofs compact badgesOnly={page.id === "H02"} />}
 
       <TunisiaNote page={page} />
 

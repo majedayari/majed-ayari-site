@@ -439,6 +439,22 @@ export const CERTIFICATIONS: Certification[] = [
   { name: "Examen de certification Campaign Manager 360", issuer: "Google", issuerUrl: SKILLSHOP, url: "https://skillshop.credential.net/2ed04b11-b8fc-4494-a401-bbd0c73e247b", status: "valide", period: "obtenue le 18/02/2026, valable jusqu'au 18/02/2027", image: "/certifications/cm360.png", issued: "2026-02-18", expires: "2027-02-18", credentialId: "174826106" },
 ];
 
+/** Parcours : intitulés et dates identiques à LinkedIn (relevé du 31/12/2026). Modifier les deux en même temps.
+ *  `org` absent : employeur décrit sans être nommé. Dates ISO reprises dans le JSON-LD (Person.alumniOf). */
+export type Job = { role: string; org?: string; place?: string; period: string; start: string; end?: string; text: string };
+export const CAREER: Job[] = [
+  { role: "Senior Media Buyer et spécialiste GEO", place: "agence numérique, Québec", period: "Depuis septembre 2022", start: "2022-09", text: "Je pilote des comptes Google Ads. J'ai aussi créé la méthode de l'agence pour placer ses clients dans les réponses de ChatGPT, de Perplexity et de Gemini." },
+  { role: "Consultant SEO", org: "Satoripop", place: "Sousse", period: "Novembre 2016 – avril 2021", start: "2016-11", end: "2021-04", text: "Stratégies SEO complètes (technique, contenu, netlinking) et formation des équipes internes." },
+  { role: "Chargé SEO", org: "iDactiv", place: "Tunisie", period: "Février 2016 – novembre 2016", start: "2016-02", end: "2016-11", text: "Audits techniques, suivi des positions et rapport SEO mensuel aux clients." },
+  { role: "Responsable webmarketing", org: "Progena Services", period: "Mars 2015 – août 2016", start: "2015-03", end: "2016-08", text: "SEO, campagnes payantes, emailing et réseaux sociaux. Le suivi portait d'abord sur les demandes entrantes." },
+  { role: "Développeur web et responsable SEO", org: "Bic Best", period: "Janvier 2012 – février 2014", start: "2012-01", end: "2014-02", text: "Référencement et développement d'applications web." },
+  { role: "Responsable web marketing", org: "Radio Cap FM", period: "Février 2011 – janvier 2013", start: "2011-02", end: "2013-01", text: "Site de la radio, référencement naturel et premiers outils de mesure d'audience." },
+  { role: "Développeur web", org: "MajusTic", place: "Tunisie", period: "Mars 2009 – janvier 2011", start: "2009-03", end: "2011-01", text: "Sites et applications web pour des PME. C'est là que j'ai appris à lire un site par son code, avant de le lire comme Google." },
+];
+
+/** Formation, telle qu'affichée sur LinkedIn (relevé du 31/12/2026). */
+export const EDUCATION = { degree: "Master", school: "Institut Multimédia Tunis", period: "2004 – 2007", start: "2004", end: "2007" };
+
 /** Outils maîtrisés (affichés sur le site et repris dans knowsAbout). */
 export const TOOLS = ["Google Analytics 4", "Google Tag Manager", "Shopify", "Klaviyo", "Zapier", "n8n", "Semrush", "Screaming Frog"];
 
@@ -485,7 +501,7 @@ export const USPS: Usp[] = [
   {
     id: "U1",
     title: "Je mesure d'abord",
-    text: "Avant de toucher aux campagnes, je vérifie ce que le compte compte comme demande. Un appel très court, un clic sur un itinéraire ou un formulaire sans suite ne sont pas des demandes : je compte ce qui mène à un vrai prospect.",
+    text: "Avant de toucher aux campagnes, je vérifie ce que le compte enregistre comme demande. Un appel très court, un clic sur un itinéraire ou un formulaire sans suite ne sont pas des demandes : je compte ce qui mène à un vrai prospect.",
     proof: "Méthode de travail décrite sur la page Méthode",
     href: "/methode/",
     statut: "prouvee",
@@ -503,7 +519,7 @@ export const USPS: Usp[] = [
     title: "Un seul interlocuteur",
     text: "SEO, Google Ads, Meta Ads, visibilité dans les IA et mesure sont pilotés ensemble par la même personne. Vous ne réunissez pas trois prestataires pour savoir lequel a généré la demande.",
     proof: "Certifié Google Ads, Display & Video 360, Campaign Manager 360 et Klaviyo",
-    href: "/a-propos/",
+    href: "/a-propos/#preuves",
     statut: "prouvee",
   },
   {

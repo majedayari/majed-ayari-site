@@ -1,4 +1,4 @@
-import { CERTIFICATIONS, FAQS, GBP, ICPS, OFFICES, PROOFS, SITE, SOCIALS, TOOLS } from "@/lib/data";
+import { CAREER, CERTIFICATIONS, EDUCATION, FAQS, GBP, ICPS, OFFICES, PROOFS, SITE, SOCIALS, TOOLS } from "@/lib/data";
 import { sameAsOf, thing } from "@/lib/entities";
 import { formuleOffers, offerCatalog, offersOfPage } from "@/lib/offers";
 import { ogImage } from "@/lib/og";
@@ -84,7 +84,7 @@ function mainEntity(p: SitePage) {
       };
     }
     case "ProfilePage":
-      return { ...base, "@type": "ProfilePage", dateModified: "2026-10-13", mainEntity: { "@id": PERSON_ID } };
+      return { ...base, "@type": "ProfilePage", dateModified: "2026-12-31", mainEntity: { "@id": PERSON_ID } };
     case "CollectionPage":
       return {
         ...base,
@@ -172,6 +172,22 @@ export const siteJsonLd = {
       url: `${SITE.url}/a-propos/`,
       mainEntityOfPage: `${SITE.url}/a-propos/`,
       worksFor: { "@id": SERVICE_ID },
+      // Postes passés, dates identiques à LinkedIn et à la page À propos (motif Role de schema.org).
+      alumniOf: CAREER.filter((j) => j.org && j.end).map((j) => ({
+        "@type": "OrganizationRole",
+        roleName: j.role,
+        startDate: j.start,
+        endDate: j.end,
+        alumniOf: { "@type": "Organization", name: j.org, ...(sameAsOf(j.org!) && { sameAs: sameAsOf(j.org!) }) },
+      })).concat([
+        {
+          "@type": "OrganizationRole",
+          roleName: EDUCATION.degree,
+          startDate: EDUCATION.start,
+          endDate: EDUCATION.end,
+          alumniOf: { "@type": "CollegeOrUniversity", name: EDUCATION.school },
+        },
+      ]),
       email: `mailto:${SITE.email}`,
       telephone: OFFICES.map((o) => o.phoneE164),
       // Lieu de travail : Hammamet (une seule adresse)
@@ -206,7 +222,7 @@ export const siteJsonLd = {
       startDate: "2019-01-11",
       eventStatus: "https://schema.org/EventScheduled",
       location: { "@type": "Place", name: "Lille", address: { "@type": "PostalAddress", addressLocality: "Lille", addressCountry: "FR" } },
-      organizer: { "@type": "Organization", name: "SEO CAMP", url: "https://www.seo-camp.org/" },
+      organizer: { "@type": "Organization", name: "SEO CAMP", alternateName: "FePSeM", url: "https://fepsem.org/" },
       performer: { "@id": PERSON_ID },
     },
     {

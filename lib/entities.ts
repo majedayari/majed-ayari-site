@@ -45,6 +45,15 @@ const LIST: Entity[] = [
   { name: "Hammamet", q: "Q339535", fr: "Hammamet" },
 ];
 
+/** Entités sans fiche Wikidata vérifiée : site officiel, contrôlé le 31/12/2026. SEO CAMP est devenu la FePSeM en décembre 2023 (fepsem.org/manifeste/). */
+const OFFICIAL: Record<string, string> = {
+  "seo camp": "https://fepsem.org/",
+  rocketlinks: "https://www.rocketlinks.com/",
+  satoripop: "https://www.satoripop.com/",
+  "google skillshop": "https://skillshop.withgoogle.com/",
+  "display & video 360": "https://marketingplatform.google.com/about/display-video-360/",
+};
+
 const key = (s: string) => s.trim().toLowerCase();
 const INDEX = new Map<string, Entity>();
 for (const e of LIST) {
@@ -58,7 +67,10 @@ const wiki = (lang: "fr" | "en", title: string) => `https://${lang}.wikipedia.or
 /** Liens sameAs d'une entité connue : Wikidata puis Wikipédia (français si la page existe, sinon anglais). */
 export function sameAsOf(label: string): string[] | undefined {
   const e = INDEX.get(key(label.replace(/\s*\(Q\d+\)\s*$/, "")));
-  if (!e) return undefined;
+  if (!e) {
+    const site = OFFICIAL[key(label)];
+    return site ? [site] : undefined;
+  }
   return [`https://www.wikidata.org/wiki/${e.q}`, ...(e.fr ? [wiki("fr", e.fr)] : e.en ? [wiki("en", e.en)] : [])];
 }
 

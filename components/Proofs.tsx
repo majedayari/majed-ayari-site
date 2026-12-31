@@ -2,13 +2,14 @@ import { ArrowUpRight, BadgeCheck, BookOpen, Mic, MapPin, Wrench } from "lucide-
 import { CERTIFICATIONS, GBP, PROOFS, SOCIALS, TOOLS } from "@/lib/data";
 
 /** Preuves vérifiables (conférence, publication, fiche Google, profils) : à montrer AVANT de demander le contact. */
-export function Proofs({ compact = false }: { compact?: boolean }) {
+/** `badgesOnly` : page À propos, où la conférence, le livre blanc et les profils figurent déjà dans le texte. */
+export function Proofs({ compact = false, badgesOnly = false }: { compact?: boolean; badgesOnly?: boolean }) {
   return (
     <section aria-labelledby="preuves" className="sx section--well">
       <div className="container-content">
         <span className="lab">Les preuves</span>
-        <h2 id="preuves">Références, certifications <span className="accent-line">et outils</span></h2>
-        <ul className="mt-10 grid gap-[18px] md:grid-cols-2">
+        <h2 id="preuves">{badgesOnly ? "Certifications" : "Références, certifications"} <span className="accent-line">et outils</span></h2>
+        {!badgesOnly && <ul className="mt-10 grid gap-[18px] md:grid-cols-2">
           {PROOFS.map((p) => (
             <li key={p.url} className="border border-ink/15 bg-white p-6">
               <span className="mono flex items-center gap-2 text-accent">
@@ -24,7 +25,7 @@ export function Proofs({ compact = false }: { compact?: boolean }) {
               </a>
             </li>
           ))}
-        </ul>
+        </ul>}
         <div className="mt-[18px] grid gap-[18px] md:grid-cols-2">
           <div className="border border-ink/15 bg-white p-6 md:col-span-2">
             <h3 className="mono flex items-center gap-2 text-accent">
@@ -58,7 +59,7 @@ export function Proofs({ compact = false }: { compact?: boolean }) {
             </ul>
           </div>
         </div>
-        <p className="mt-8 flex max-w-none flex-wrap items-center gap-x-6 gap-y-2 text-sm">
+        {!badgesOnly && <p className="mt-8 flex max-w-none flex-wrap items-center gap-x-6 gap-y-2 text-sm">
           <a href={GBP.mapsUrl} target="_blank" rel="noopener" className="inline-flex items-center gap-1.5 font-medium text-accent hover:underline">
             <MapPin className="h-4 w-4" /> Fiche Google : {GBP.name}
           </a>
@@ -67,7 +68,7 @@ export function Proofs({ compact = false }: { compact?: boolean }) {
               {s.label}
             </a>
           ))}
-        </p>
+        </p>}
       </div>
     </section>
   );

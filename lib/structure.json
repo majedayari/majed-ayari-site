@@ -62,7 +62,7 @@
    "label": "À propos",
    "silo": "/",
    "url": "/a-propos/",
-   "h1": "Qui est Majed Ayari : parcours, méthode, comptes pilotés au Québec, en France et en Tunisie",
+   "h1": "Qui est Majed Ayari : parcours, références et certifications",
    "pageType": "Preuve (bio / ProfilePage)",
    "primaryQuery": "majed ayari",
    "queries": [
@@ -100,7 +100,7 @@
    "status": "squelette",
    "tunisie": {
     "title": "Pourquoi je travaille depuis la Tunisie",
-    "text": "Mon parcours s'est fait entre le Québec, la France et la Tunisie. Aujourd'hui, je travaille depuis Hammamet, en Tunisie : je pilote des comptes et des sites destinés aux marchés tunisien, français et canadien.",
+    "text": "J'ai fait mes études et mes premiers postes en Tunisie, et mon bureau est à Hammamet. J'y pilote des comptes et des sites destinés aux marchés tunisien, français et canadien.",
     "query": "consultant seo tunisien",
     "link": "H03"
    }
