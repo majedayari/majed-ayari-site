@@ -134,10 +134,12 @@ export function PageSections({ content }: { content: PageContent }) {
         </section>
       ))}
 
+      {content.faq.length > 0 && (
       <section aria-labelledby="faq" className="mt-16">
         <h2 id="faq" className="mb-6">Questions fréquentes</h2>
         <FaqList items={content.faq} />
       </section>
+      )}
 
       <section className="cta-box on-a">
         <h2>{content.cta.title}</h2>

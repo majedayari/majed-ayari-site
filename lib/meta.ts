@@ -7,7 +7,7 @@ const MAX = 160;
 /** Descriptions écrites à la main pour les pages publiées sans contenu dans pageContent.ts. Faits tirés de lib/data.ts. */
 const MANUAL: Record<string, string> = {
   H02: "Parcours de Majed Ayari : intervenant au SEO CAMP Day de Lille en 2019, co-auteur d'un livre blanc Rocketlinks, certifications Google et Klaviyo.",
-  C00: "Études de cas de Majed Ayari : résultats mesurés dans la Search Console, avec la période, les sources et les limites de chaque cas.",
+  C00: "Études de cas de Majed Ayari : résultats mesurés dans la Search Console et Google Ads, avec la période, les sources et les limites de chaque cas.",
 };
 
 /** Coupe à la dernière phrase entière qui tient dans la limite, sinon au dernier mot, avec des points de suspension. */

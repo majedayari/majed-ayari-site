@@ -39,6 +39,415 @@ export type PageContent = {
 const MARKER = /\[À (COMPLÉTER|CONFIRMER)[^\]]*\]/g;
 
 export const CONTENT: Record<string, PageContent> = {
+  // ───────── C01 · Étude de cas : conversions Google Ads faussées ─────────
+  "C01": {
+    "published": "2026-12-30",
+    "meta": "Conversions Google Ads faussées : 301 affichées en mars 2026, dont 267 visites en magasin estimées et 34 formulaires. Diagnostic, suite et limites.",
+    "answer": "En mars 2026, le compte Google Ads d'un de mes clients affiche 301 conversions à 9,94 $ chacune. Ce total additionne 267 visites en magasin, estimées par Google, et 34 formulaires. Rapporté aux seuls formulaires, le coût monte à 88 $. Les 139 appels du mois sont comptés à part.",
+    "sections": [
+      {
+        "id": "que-contenait-la-colonne-conversions",
+        "h2": "Que contenait la colonne « Conversions » ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Neuf conversions sur dix, en mars, étaient des visites en magasin. Le client est une entreprise de services qui a des succursales. Client anonymisé à sa demande. Ses campagnes suivent les demandes envoyées par formulaire. Google estime en plus combien de personnes se rendent dans une succursale après avoir vu une annonce ou cliqué dessus."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/conversions-faussees/conversions-visites-formulaires-2026.svg",
+            "alt": "Graphique : conversions déclarées par mois, réparties entre visites en magasin et formulaires, de janvier à juillet 2026",
+            "width": 960,
+            "height": 470,
+            "caption": "Données Google Ads du compte, relevé du 30 décembre 2026, en dollars. Client anonymisé à sa demande."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Mois 2026",
+              "Dépense",
+              "Conversions affichées",
+              "Dont visites",
+              "Dont formulaires",
+              "Coût affiché",
+              "Coût par formulaire"
+            ],
+            "rows": [
+              [
+                "Janvier",
+                "3 098 $",
+                "54",
+                "9",
+                "45",
+                "57 $",
+                "69 $"
+              ],
+              [
+                "Février",
+                "2 976 $",
+                "241",
+                "184",
+                "57",
+                "12 $",
+                "52 $"
+              ],
+              [
+                "Mars",
+                "2 993 $",
+                "301",
+                "267",
+                "34",
+                "10 $",
+                "88 $"
+              ],
+              [
+                "Avril",
+                "2 878 $",
+                "108,5",
+                "45",
+                "63,5",
+                "27 $",
+                "45 $"
+              ],
+              [
+                "Mai",
+                "2 960 $",
+                "72",
+                "0",
+                "72",
+                "41 $",
+                "41 $"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "De janvier à mars, le coût affiché passe de 57 à 10 $. Les formulaires, eux, passent de 45 à 57, puis à 34. Avec la seule colonne « Conversions », mars était le meilleur des cinq mois. C'était le pire pour les formulaires."
+          },
+          {
+            "type": "p",
+            "text": "Les demi-conversions viennent de l'attribution : Google peut répartir une même demande entre plusieurs clics."
+          },
+          {
+            "type": "p",
+            "text": "Les appels passés depuis les annonces n'entrent pas dans cette colonne : 139 en mars, 166 en mai. Je les laisse à part, car Google Ads ne dit pas s'ils viennent d'un prospect ou d'un client existant."
+          }
+        ]
+      },
+      {
+        "id": "quel-indice-montre-que-le-chiffre-est-fa",
+        "h2": "Quel indice montre que le chiffre est faux ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "En mars, trois campagnes déclarent ensemble 267 visites pour 257 clics. L'une d'elles en compte 144 pour 66 clics. Ce sont des campagnes Performance Max, un format où Google choisit lui-même où diffuser l'annonce : recherche, Maps, YouTube, Gmail ou Discover. Dans la colonne « Conversions », toutes les visites viennent de ces trois campagnes."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/conversions-faussees/capture-google-ads-mars-2026.webp",
+            "alt": "Capture du rapport Google Ads de mars 2026 : 301 conversions à 9,94 dollars, dont 262 dans la colonne des conversions après affichage",
+            "width": 1568,
+            "height": 462,
+            "caption": "Capture de l'éditeur de rapports Google Ads, du 1er au 31 mars 2026. Client anonymisé à sa demande : noms des campagnes floutés, devise masquée."
+          },
+          {
+            "type": "p",
+            "text": "La colonne « View-through conv. » compte les conversions après affichage : la personne a vu l'annonce sans cliquer. Elle indique 262 en mars. Dans ce compte, ces 262 conversions sont toutes des visites en magasin. Google décrit d'ailleurs ces visites comme des « valeurs modélisées » : une estimation statistique, pas un comptage à l'entrée."
+          },
+          {
+            "type": "link",
+            "text": "Aide Google Ads : les conversions « visites en magasin »",
+            "href": "https://support.google.com/google-ads/answer/6100636?hl=fr"
+          }
+        ]
+      },
+      {
+        "id": "ou-est-parti-le-budget",
+        "h2": "Où est parti le budget ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "En février et en mars, l'essentiel du budget Performance Max est parti sur Google Maps. Une action de conversion dite « principale » entre dans la colonne « Conversions » et sert aux enchères, à condition que la campagne utilise son objectif. Les enchères, c'est le montant que Google mise pour vous à chaque affichage possible. Le système cherche donc à obtenir plus de ces actions, et la visite était la moins chère : 1,60 $ en mars."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Mois 2026",
+              "Dépense Performance Max",
+              "Google Maps",
+              "Recherche Google",
+              "Gmail et Discover",
+              "Formulaires"
+            ],
+            "rows": [
+              [
+                "Janvier",
+                "386 $",
+                "6 %",
+                "57 %",
+                "29 %",
+                "9"
+              ],
+              [
+                "Février",
+                "409 $",
+                "72 %",
+                "23 %",
+                "4 %",
+                "3"
+              ],
+              [
+                "Mars",
+                "428 $",
+                "84 %",
+                "13 %",
+                "3 %",
+                "2"
+              ],
+              [
+                "Avril",
+                "322 $",
+                "22 %",
+                "74 %",
+                "4 %",
+                "6"
+              ],
+              [
+                "Mai",
+                "352 $",
+                "0 %",
+                "79 %",
+                "19 %",
+                "11"
+              ],
+              [
+                "Juin",
+                "664 $",
+                "0 %",
+                "54 %",
+                "44 %",
+                "6"
+              ],
+              [
+                "Juillet",
+                "728 $",
+                "0 %",
+                "38 %",
+                "57 %",
+                "15"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le reste, 7 % au plus, va à YouTube et au Réseau Display, les bannières affichées sur d'autres sites."
+          },
+          {
+            "type": "link",
+            "text": "Aide Google Ads : actions de conversion principales et secondaires",
+            "href": "https://support.google.com/google-ads/answer/11461796?hl=fr"
+          }
+        ]
+      },
+      {
+        "id": "d-ou-venait-l-erreur",
+        "h2": "D'où venait l'erreur ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "L'erreur de 2026 venait d'un réglage manuel du 22 janvier, visible dans l'historique des modifications du compte."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Date",
+              "Origine",
+              "Changement"
+            ],
+            "rows": [
+              [
+                "22 janvier",
+                "Réglage manuel",
+                "Les visites entrent dans les conversions, à 50 $ chacune"
+              ],
+              [
+                "3 mars",
+                "Réglage manuel",
+                "La valeur passe à 10 $. Une visite peut compter 30 jours après un simple affichage, contre 1 jour avant"
+              ],
+              [
+                "7 avril",
+                "Réglage manuel",
+                "Les visites sortent des conversions"
+              ],
+              [
+                "8 avril",
+                "Google, application automatique",
+                "Google remet les visites dans les conversions"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "La dernière ligne est la plus utile à connaître. Google Ads peut appliquer seul certaines de ses recommandations, quand quelqu'un a activé cette option dans le compte. Ici, elle a annulé dès le lendemain soir la correction faite à la main."
+          },
+          {
+            "type": "p",
+            "text": "Les visites ne sont pourtant pas revenues dans le total. Leur objectif est aujourd'hui désactivé dans toutes les campagnes actives. Je n'ai pas retrouvé la date de ce second réglage. Il ne protège pas les futures campagnes : l'objectif reste actif par défaut dans le compte. Google continue de les compter dans « Toutes les conversions ». La dépense sur Google Maps, elle, s'arrête le 7 avril, à quelques dollars près."
+          },
+          {
+            "type": "link",
+            "text": "Aide Google Ads : gérer l'application automatique des recommandations",
+            "href": "https://support.google.com/google-ads/answer/10276359?hl=fr"
+          }
+        ]
+      },
+      {
+        "id": "qu-est-ce-qui-a-change-apres-le-7-avril",
+        "h2": "Qu'est-ce qui a changé après le 7 avril ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La colonne « Conversions » ne contient plus que des formulaires, et Performance Max a quitté Google Maps. Entre mars et mai, à dépense presque égale, les formulaires passent de 34 à 72. Le nouveau réglage peut expliquer au plus 9 de ces 38 formulaires, sans que ce soit prouvé."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/conversions-faussees/capture-google-ads-mai-2026.webp",
+            "alt": "Capture du rapport Google Ads de mai 2026 : 72 conversions à 41,11 dollars, aucune conversion après affichage",
+            "width": 1568,
+            "height": 462,
+            "caption": "Capture de l'éditeur de rapports Google Ads, du 1er au 31 mai 2026. Client anonymisé à sa demande : noms des campagnes floutés, devise masquée."
+          },
+          {
+            "type": "p",
+            "text": "Voici d'où viennent les 38 formulaires supplémentaires :"
+          },
+          {
+            "type": "table",
+            "head": [
+              "Type de campagne",
+              "Mars",
+              "Mai",
+              "Écart"
+            ],
+            "rows": [
+              [
+                "Performance Max",
+                "2",
+                "11",
+                "+9"
+              ],
+              [
+                "Recherche, sur le nom de l'entreprise",
+                "7",
+                "20",
+                "+13"
+              ],
+              [
+                "Recherche, sur les services",
+                "24",
+                "39",
+                "+15"
+              ],
+              [
+                "Recherche, sur les concurrents",
+                "1",
+                "2",
+                "+1"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Seules les campagnes Performance Max comptaient des visites dans leurs conversions. Les 29 autres formulaires viennent de campagnes que ce réglage ne touchait pas. Deux autres causes sont possibles. Au printemps, j'ai restructuré les campagnes Meta Ads de ce client. Le client a aussi mené une promotion à la même période. Une publicité vue sur Facebook peut amener quelqu'un à chercher l'entreprise sur Google, mais ce relevé ne le mesure pas."
+          },
+          {
+            "type": "p",
+            "text": "D'autres limites comptent :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Mars est le point bas du début d'année. Février comptait 57 formulaires.",
+              "En 2025, le mouvement était inverse : 70 formulaires en mars, 43 en mai.",
+              "Passer de 2 à 11 formulaires sur Performance Max reste fragile. Juin retombe à 6.",
+              "Ce relevé ne rapproche pas les formulaires des ventes signées.",
+              "En décembre, mois encore incomplet au relevé, un formulaire coûte 96 $, plus qu'en mars. La dépense est montée à 5 180 $."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "comment-verifier-vos-propres-conversions",
+        "h2": "Comment vérifier vos propres conversions ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La vérification tient en six étapes, sans rien modifier dans le compte."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Affichez le détail",
+                "text": "Dans le tableau des campagnes, ouvrez « Segmenter », puis « Conversions », puis « Action de conversion »."
+              },
+              {
+                "title": "Nommez chaque ligne",
+                "text": "Demande, appel, achat, visite : notez ce que chaque action représente pour votre entreprise."
+              },
+              {
+                "title": "Recalculez le coût",
+                "text": "Divisez la dépense par les seules actions qui sont des demandes ou des ventes, et présentez les appels sur une ligne séparée."
+              },
+              {
+                "title": "Comparez avec les clics",
+                "text": "Une campagne qui déclare presque autant de conversions que de clics, ou davantage, demande une explication."
+              },
+              {
+                "title": "Rapprochez du réel",
+                "text": "Comptez les demandes reçues dans votre boîte mail ou votre logiciel de suivi des clients, sur les mêmes dates."
+              },
+              {
+                "title": "Ouvrez l'historique des modifications",
+                "text": "Filtrez sur « Conversion » : vous verrez quand une action a changé, et si c'est une personne ou Google qui l'a fait."
+              }
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Si une action fausse le total, deux réglages existent. Vous pouvez la passer en « secondaire », ou retirer son objectif de la campagne. Faites les deux, puis regardez aussi les objectifs par défaut du compte. Vérifiez d'abord si la campagne suit un objectif personnalisé : Google s'en sert pour les enchères même quand l'action est secondaire. Contrôlez enfin l'application automatique, depuis la page « Recommandations »."
+          }
+        ]
+      },
+      {
+        "id": "faut-il-toujours-retirer-les-visites-en-",
+        "h2": "Faut-il toujours retirer les visites en magasin ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Non : une visite compte quand elle amène des ventes au comptoir. Un magasin de détail ou un restaurant peut avoir raison de payer pour des visites. Donnez-leur alors une valeur tirée de vos ventes : la part des visiteurs qui achètent, multipliée par le panier moyen."
+          },
+          {
+            "type": "p",
+            "text": "Ici, une valeur existait : 50 $ par visite, puis 10 $, contre 100 $ pour un formulaire. Une valeur que personne ne peut relier à une vente ne devrait pas guider un budget. Gardez alors les visites dans une colonne à part."
+          },
+          {
+            "type": "link",
+            "text": "Consultant Google Ads en Tunisie",
+            "href": "/services/google-ads/"
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "cta": {
+      "title": "Vos conversions sont-elles de vraies demandes ?",
+      "text": "Le diagnostic de 30 minutes est gratuit. Nous regardons ensemble ce que votre compte Google Ads compte comme conversion, et je vous envoie un compte rendu écrit sous 48 heures.",
+      "label": "Réserver un diagnostic"
+    }
+  },
+  // ───────── fin C01 ─────────
   // ───────── R-A01 · Payer Google Ads depuis la Tunisie ─────────
   "R-A01": {
     "published": "2026-12-30",
@@ -4047,11 +4456,11 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "p",
-            "text": "Ce chiffre vient d'un compte Google Ads suivi par appels et formulaires. Il ne prouve pas ce que le server side apporte, et je ne vous promets aucun gain de données."
+            "text": "Cette étude de cas vient d'un compte Google Ads suivi par formulaires. Il ne prouve pas ce que le server side apporte, et je ne vous promets aucun gain de données."
           },
           {
             "type": "link",
-            "text": "Quand 68 % des « conversions » n'étaient pas des clients",
+            "text": "Étude de cas : 301 conversions affichées, 34 formulaires",
             "href": "/etudes-de-cas/conversions-faussees-google-ads/"
           },
           {
