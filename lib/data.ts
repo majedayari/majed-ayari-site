@@ -11,13 +11,13 @@ export const SITE = {
   name: "Majed Ayari",
   role: "Consultant SEO, GEO, Google Ads & Meta Ads",
   email: "majedayari@gmail.com",
-  phone: "418 473-6898",
-  phoneE164: "+14184736898",
+  phone: "+216 50 908 530",
+  phoneE164: "+21650908530",
   url: "https://majed-ayari.com",
   tagline: "Arrêtez de choisir entre visibilité et rentabilité.",
   zones: "Basé en Tunisie · Clients en France et au Canada",
   /** Phrase de positionnement géographique, reprise dans le pied de page et le contact. */
-  workFrom: "Je travaille depuis la Tunisie (Hammamet) et le Canada (Québec), pour des entreprises en France, au Canada et en Tunisie.",
+  workFrom: "Je travaille depuis la Tunisie (Hammamet), pour des entreprises en France, au Canada et en Tunisie.",
   calendly: "/contact/",
 };
 
@@ -36,10 +36,9 @@ export type Office = {
   whatsapp?: boolean;
 };
 
-/** Ordre = ordre d'affichage : la Tunisie d'abord, puis le Canada. */
+/** Une seule adresse : Hammamet. L'adresse au Canada a été retirée le 30/12/2026 (le Canada reste une zone desservie). */
 export const OFFICES: Office[] = [
   { label: "Tunisie", street: "Avenue de la République", postalCode: "8050", locality: "Hammamet", region: "Nabeul", country: "Tunisie", countryCode: "TN", phone: "+216 50 908 530", phoneE164: "+21650908530", whatsapp: true },
-  { label: "Canada", street: "40 rue Jean-Baptiste", postalCode: "G0S 3G0", locality: "Scott", region: "Québec", country: "Canada", countryCode: "CA", phone: "418 473-6898", phoneE164: "+14184736898" },
 ];
 
 export const NAV_LINKS = [
@@ -518,7 +517,7 @@ export const USPS: Usp[] = [
   {
     id: "U5",
     title: "Les deux rives",
-    text: "J'ai piloté [À COMPLÉTER : N] comptes publicitaires au Québec, pour des budgets de [À COMPLÉTER : X] à [À COMPLÉTER : Y] par mois, dans [À COMPLÉTER : secteurs]. Je travaille aujourd'hui depuis la Tunisie et le Québec pour des entreprises tunisiennes, françaises et canadiennes : je connais les contraintes des deux rives.",
+    text: "J'ai piloté [À COMPLÉTER : N] comptes publicitaires au Québec, pour des budgets de [À COMPLÉTER : X] à [À COMPLÉTER : Y] par mois, dans [À COMPLÉTER : secteurs]. Je travaille aujourd'hui depuis la Tunisie pour des entreprises tunisiennes, françaises et canadiennes : je connais les contraintes des deux rives.",
     proof: "Chiffres des comptes au Québec à valider",
     statut: "a-fournir",
     manque: "Nombre de comptes et budgets gérés au Québec depuis 2021, publiables sans nommer l'agence.",

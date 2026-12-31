@@ -43,7 +43,6 @@ const LIST: Entity[] = [
   { name: "Canada", q: "Q16", fr: "Canada" },
   { name: "Québec", q: "Q176", fr: "Québec" },
   { name: "Hammamet", q: "Q339535", fr: "Hammamet" },
-  { name: "Scott", q: "Q3476163", fr: "Scott (Québec)" },
 ];
 
 const key = (s: string) => s.trim().toLowerCase();

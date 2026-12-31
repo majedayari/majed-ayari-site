@@ -1,7 +1,7 @@
 import { OFFICES } from "@/lib/data";
 import { getById } from "@/lib/structure";
 
-/** Ancrage local : les deux adresses de travail (OFFICES), Tunisie en premier, sur l'aplat secondaire. */
+/** Ancrage local : l'adresse de travail (OFFICES), sur l'aplat secondaire. */
 export function LocalAnchor() {
   const home = getById("H01");
   return (
@@ -10,7 +10,7 @@ export function LocalAnchor() {
         <div className="local on-b">
           <div className="local__t">
             <p className="lab">Où je travaille</p>
-            <h2 id="lieux-titre">Hammamet et le Québec, un seul interlocuteur.</h2>
+            <h2 id="lieux-titre">Hammamet, un seul interlocuteur.</h2>
             {home?.tunisie && <p>{home.tunisie.text}</p>}
             <div className="actions">
               <a href="/contact/" className="btn btn--dark">Réserver un diagnostic gratuit →</a>

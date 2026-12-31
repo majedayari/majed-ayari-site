@@ -159,7 +159,7 @@ export const siteJsonLd = {
       worksFor: { "@id": SERVICE_ID },
       email: `mailto:${SITE.email}`,
       telephone: OFFICES.map((o) => o.phoneE164),
-      // Lieux de travail : Tunisie d'abord, puis Canada
+      // Lieu de travail : Hammamet (une seule adresse)
       workLocation: OFFICES.map((o) => ({ "@type": "Place", name: `${o.locality}, ${o.country}`, address: postal(o), ...(sameAsOf(o.locality) && { sameAs: sameAsOf(o.locality) }) })),
       image: `${SITE.url}${SITE.photo}`,
       // Entités reliées à Wikidata et à Wikipédia quand elles sont dans lib/entities.ts, nom seul sinon.

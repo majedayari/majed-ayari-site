@@ -7,7 +7,7 @@ export function QuoteBand() {
       <div className="container">
         <blockquote>
           <p>« {SITE.tagline} »</p>
-          <footer className="mono">{SITE.name} · Hammamet et le Québec</footer>
+          <footer className="mono">{SITE.name} · Hammamet</footer>
         </blockquote>
       </div>
     </section>

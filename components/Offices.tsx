@@ -1,7 +1,7 @@
 import { MapPin } from "lucide-react";
 import { OFFICES } from "@/lib/data";
 
-/** Adresses de travail, Tunisie en premier (source : OFFICES dans lib/data.ts). */
+/** Adresse de travail (source : OFFICES dans lib/data.ts). */
 export function Offices({ dark = false }: { dark?: boolean }) {
   return (
     <ul className="space-y-3">

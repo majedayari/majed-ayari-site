@@ -39,7 +39,7 @@ const MARKER = /\[À (COMPLÉTER|CONFIRMER)[^\]]*\]/g;
 export const CONTENT: Record<string, PageContent> = {
   // ───────────────────────── S00 · Services (hub) (chaîne entités → écart → rédaction → humanizer/boileau, 14/10/2026) ─────────────────────────
   S00: {
-    "answer": "Je m'appelle Majed Ayari. Je m'occupe de votre référencement sur Google (SEO), de votre présence dans les réponses de ChatGPT et des autres IA (GEO), de Google Ads, de Meta Ads, du suivi des conversions et de l'automatisation avec n8n. Je travaille depuis Hammamet (Tunisie) et le Québec, pour des entreprises en France, au Québec et en Tunisie. Les prix vont de 300 à 2 000 DT hors taxes. Le plus simple : un diagnostic de 30 minutes, puis un audit sur le sujet qui vous préoccupe le plus.",
+    "answer": "Je m'appelle Majed Ayari. Je m'occupe de votre référencement sur Google (SEO), de votre présence dans les réponses de ChatGPT et des autres IA (GEO), de Google Ads, de Meta Ads, du suivi des conversions et de l'automatisation avec n8n. Je travaille depuis Hammamet (Tunisie), pour des entreprises en France, au Québec et en Tunisie. Les prix vont de 300 à 2 000 DT hors taxes. Le plus simple : un diagnostic de 30 minutes, puis un audit sur le sujet qui vous préoccupe le plus.",
     "sections": [
       {
         "id": "services",
@@ -261,7 +261,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "p",
-            "text": "SEO, référencement IA, Google Ads, Meta Ads, mesure et automatisation : je réalise chaque mission depuis la Tunisie, pour des entreprises en France comme en Tunisie. Je travaille aussi depuis le Québec."
+            "text": "SEO, référencement IA, Google Ads, Meta Ads, mesure et automatisation : je réalise chaque mission depuis la Tunisie, pour des entreprises en France comme en Tunisie."
           },
           {
             "type": "link",
@@ -290,7 +290,7 @@ export const CONTENT: Record<string, PageContent> = {
       },
       {
         "q": "Je suis en France : comment se passent la facturation et le paiement ?",
-        "a": "Les prix sont fixés en DT, la facture pour la France est en euros et sans taxe. Le paiement se fait par virement bancaire. Je travaille depuis Hammamet et le Québec."
+        "a": "Les prix sont fixés en DT, la facture pour la France est en euros et sans taxe. Le paiement se fait par virement bancaire. Je travaille depuis Hammamet."
       },
       {
         "q": "Proposez-vous des formations ?",
@@ -593,7 +593,7 @@ export const CONTENT: Record<string, PageContent> = {
         "blocks": [
           {
             "type": "p",
-            "text": "Je suis consultant indépendant : je fais moi-même le travail, de l'audit à la mise en œuvre. Je fais du SEO depuis 2013. Je travaille aussi depuis le Québec. Je suis intervenu au SEO CAMP Day de Lille, le 11 janvier 2019. Mes outils : Screaming Frog, Semrush, la Search Console et Google Analytics 4. Je gère aussi Google Ads et Meta Ads, depuis 2022. Je suis co-auteur du livre blanc « Les secrets du netlinking révélés par 9 experts SEO », publié par Rocketlinks."
+            "text": "Je suis consultant indépendant : je fais moi-même le travail, de l'audit à la mise en œuvre. Je fais du SEO depuis 2013. Je suis intervenu au SEO CAMP Day de Lille, le 11 janvier 2019. Mes outils : Screaming Frog, Semrush, la Search Console et Google Analytics 4. Je gère aussi Google Ads et Meta Ads, depuis 2022. Je suis co-auteur du livre blanc « Les secrets du netlinking révélés par 9 experts SEO », publié par Rocketlinks."
           },
           {
             "type": "p",
@@ -904,7 +904,7 @@ export const CONTENT: Record<string, PageContent> = {
   },
   // ───────────────────────── S12 · SEO international (chaîne entités → écart → rédaction → humanizer/boileau, 14/10/2026) ─────────────────────────
   S12: {
-    "answer": "Le SEO international, ou référencement international, rend un site visible dans Google de chaque pays et de chaque langue visés. Il devient utile dès qu'un même site vise plusieurs marchés, par exemple la France, le Canada et la Tunisie. Je suis Majed Ayari, consultant depuis Hammamet (Tunisie) et le Québec. L'audit coûte de 500 à 1 500 DT.",
+    "answer": "Le SEO international, ou référencement international, rend un site visible dans Google de chaque pays et de chaque langue visés. Il devient utile dès qu'un même site vise plusieurs marchés, par exemple la France, le Canada et la Tunisie. Je suis Majed Ayari, consultant depuis Hammamet (Tunisie). L'audit coûte de 500 à 1 500 DT.",
     "sections": [
       {
         "id": "quand",
@@ -1071,11 +1071,11 @@ export const CONTENT: Record<string, PageContent> = {
       },
       {
         "id": "pratique",
-        "h2": "Travailler depuis la Tunisie et le Québec pour la France, le Canada et la Tunisie",
+        "h2": "Travailler depuis la Tunisie pour la France, le Canada et la Tunisie",
         "blocks": [
           {
             "type": "p",
-            "text": "Je travaille depuis Hammamet (Tunisie) et le Québec, pour des entreprises en France, au Canada et en Tunisie. Le hreflang, les versions de pays et la concurrence locale font partie de mon quotidien."
+            "text": "Je travaille depuis Hammamet (Tunisie), pour des entreprises en France, au Canada et en Tunisie. Le hreflang, les versions de pays et la concurrence locale font partie de mon quotidien."
           },
           {
             "type": "p",
@@ -1729,7 +1729,7 @@ export const CONTENT: Record<string, PageContent> = {
         "blocks": [
           {
             "type": "p",
-            "text": "Je travaille depuis Hammamet (Tunisie) et le Québec. Les questions sont posées aux IA dans la langue et le pays de vos clients (France, Québec ou Tunisie) : l'audit reflète ce qu'ils voient, pas ce que je vois."
+            "text": "Je travaille depuis Hammamet (Tunisie). Les questions sont posées aux IA dans la langue et le pays de vos clients (France, Québec ou Tunisie) : l'audit reflète ce qu'ils voient, pas ce que je vois."
           },
           {
             "type": "link",
@@ -3511,7 +3511,7 @@ export const CONTENT: Record<string, PageContent> = {
   },
   // ───────────────────────── S50 · Mesure des conversions (chaîne entités → écart → rédaction → humanizer/boileau, 14/10/2026) ─────────────────────────
   S50: {
-    "answer": "Le suivi des conversions mesure ce que vos visiteurs font sur votre site (appel, formulaire, achat, rendez-vous) et le transmet à GA4, Google Ads et Meta. Le tracking server side envoie ces mesures depuis un serveur au lieu du navigateur. Il change le chemin des données vers chaque outil, et il ajoute un serveur à héberger. Je suis Majed Ayari. Je mets en place le suivi des conversions depuis Hammamet (Tunisie) et le Québec, pour des entreprises en France, au Québec et en Tunisie. Tarif : de 600 à 1 600 DT hors taxes.",
+    "answer": "Le suivi des conversions mesure ce que vos visiteurs font sur votre site (appel, formulaire, achat, rendez-vous) et le transmet à GA4, Google Ads et Meta. Le tracking server side envoie ces mesures depuis un serveur au lieu du navigateur. Il change le chemin des données vers chaque outil, et il ajoute un serveur à héberger. Je suis Majed Ayari. Je mets en place le suivi des conversions depuis Hammamet (Tunisie), pour des entreprises en France, au Québec et en Tunisie. Tarif : de 600 à 1 600 DT hors taxes.",
     "sections": [
       {
         "id": "definition",
@@ -3850,7 +3850,7 @@ export const CONTENT: Record<string, PageContent> = {
       },
       {
         "q": "Travaillez-vous depuis la Tunisie pour des entreprises françaises ?",
-        "a": "Oui. Je travaille depuis Hammamet et le Québec, pour des entreprises en France, au Québec et en Tunisie. La configuration se fait à distance."
+        "a": "Oui. Je travaille depuis Hammamet, pour des entreprises en France, au Québec et en Tunisie. La configuration se fait à distance."
       },
       {
         "q": "Qu'est-ce que le suivi first-party ?",
@@ -4693,7 +4693,7 @@ export const CONTENT: Record<string, PageContent> = {
   // ───────────────────────── H03 · Ma méthode (USP U4) ─────────────────────────
   H03: {
     answer:
-      "Ma méthode tient en trois règles : je mesure avant de dépenser, vos comptes restent à votre nom, et je vous transfère ce que je sais. Elle s'applique au SEO, à Google Ads, à Meta Ads et à la visibilité dans les IA. Je travaille depuis la Tunisie et le Québec, en visio aux heures de bureau de votre pays.",
+      "Ma méthode tient en trois règles : je mesure avant de dépenser, vos comptes restent à votre nom, et je vous transfère ce que je sais. Elle s'applique au SEO, à Google Ads, à Meta Ads et à la visibilité dans les IA. Je travaille depuis la Tunisie, en visio aux heures de bureau de votre pays.",
     sections: [
       {
         id: "mesurer",
@@ -4782,7 +4782,7 @@ export const CONTENT: Record<string, PageContent> = {
         id: "distance",
         h2: "Travailler avec un consultant en Tunisie : ce qui change pour vous",
         blocks: [
-          { type: "p", text: "Rien sur la propriété de vos comptes. Je travaille depuis Hammamet et depuis le Québec. Les points d'étape se font en visio aux heures de bureau de votre pays : la Tunisie a au plus une heure de décalage avec Paris." },
+          { type: "p", text: "Rien sur la propriété de vos comptes. Je travaille depuis Hammamet. Les points d'étape se font en visio aux heures de bureau de votre pays : la Tunisie a au plus une heure de décalage avec Paris." },
         ],
       },
     ],
