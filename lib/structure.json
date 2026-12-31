@@ -1411,6 +1411,42 @@
    }
   },
   {
+   "id": "C03",
+   "label": "Meta Ads : Trafic ou Ventes",
+   "silo": "/etudes-de-cas/",
+   "url": "/etudes-de-cas/meta-ads-trafic-ou-ventes/",
+   "h1": "Étude de cas Meta Ads : de l'objectif Trafic à l'objectif Ventes",
+   "pageType": "Preuve (cas)",
+   "primaryQuery": "étude de cas meta ads",
+   "queries": [
+    "étude de cas facebook ads",
+    "objectif trafic ou ventes meta ads"
+   ],
+   "cluster": "Preuves",
+   "intent": "informationnelle",
+   "personas": [
+    "EXP",
+    "MKT"
+   ],
+   "about": "Meta Ads",
+   "mentions": [
+    "Pixel Meta",
+    "Attribution"
+   ],
+   "schema": "Article + Person (author)",
+   "inbound": "C00, S40",
+   "gap": "Études de cas concurrentes sans capture, sans dates ni limites.",
+   "priority": "P1",
+   "lock": "Anonymisation à valider",
+   "status": "squelette",
+   "tunisie": {
+    "title": "Un compte suivi à distance depuis la Tunisie",
+    "text": "J'ai suivi ce compte depuis la Tunisie, avec un simple accès au Gestionnaire de publicités. La même démarche s'applique à une boutique tunisienne.",
+    "query": "meta ads tunisie",
+    "link": "S40"
+   }
+  },
+  {
    "id": "T01",
    "label": "Diagnostic visibilité IA",
    "silo": "/outils/",

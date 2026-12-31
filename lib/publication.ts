@@ -17,6 +17,7 @@ export const PUBLISHED = new Set<string>([
   "H05", // contact : diagnostic gratuit de 30 minutes, compte rendu écrit sous 48 heures (confirmé par Majed le 24/12/2026)
   "H06", // avis : 2 avis Google relevés le 24/12/2026, avec lien vers la fiche, sans note balisée
   "R-A05", // article : Google Ads sans conversion, client anonymisé, publié le 30/12/2026
+  "C03", // étude de cas Meta Ads : objectif Trafic ou Ventes, client anonymisé, publiée le 30/12/2026
   "C01", // étude de cas Google Ads : conversions faussées, client anonymisé, publiée le 30/12/2026
   "R-A01", // article : payer Google Ads depuis la Tunisie, publié le 30/12/2026
   "L02", // politique de confidentialité, publiée le 30/12/2026 (contrôle 8,4/10)

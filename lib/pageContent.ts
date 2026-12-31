@@ -39,6 +39,343 @@ export type PageContent = {
 const MARKER = /\[À (COMPLÉTER|CONFIRMER)[^\]]*\]/g;
 
 export const CONTENT: Record<string, PageContent> = {
+  // ───────── C03 · Étude de cas : Meta Ads, Trafic ou Ventes ─────────
+  "C03": {
+    "published": "2026-12-30",
+    "meta": "Étude de cas Meta Ads chiffrée : un mois avec les objectifs Trafic et Ventes côte à côte, le coût par achat après un clic, les captures et les limites.",
+    "answer": "En juillet 2026, une boutique en ligne de cosmétiques faisait tourner deux types de campagnes Meta Ads. L'objectif Trafic a reçu 6 achats après un clic pour 4 371 $. L'objectif Ventes en a reçu 17 pour 3 368 $. Un achat y a coûté près de quatre fois moins cher, sur de petits volumes.",
+    "sections": [
+      {
+        "id": "que-montrait-le-compte-au-depart",
+        "h2": "Que montrait le compte au départ ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le compte montrait beaucoup de clics et presque aucun achat. En mai 2026, il a dépensé 6 111 $ et amené 31 024 clics, pour 4 achats attribués par Meta. Plus de 90 % du budget allait à des campagnes à l'objectif Trafic. Le client reste anonyme."
+          },
+          {
+            "type": "p",
+            "text": "J'aurais pu en conclure que l'objectif était mauvais. Il fallait d'abord vérifier si les achats étaient bien comptés."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/meta-ads-boutique/achats-par-jour-mai-juin-2026.svg",
+            "alt": "Graphique : achats attribués par Meta chaque jour du 20 mai au 30 juin 2026, aucun avant le 9 juin puis 38 entre le 9 et le 30 juin",
+            "width": 960,
+            "height": 430,
+            "caption": "Données Meta Ads du compte, relevé du 30 décembre 2026. Client anonymisé."
+          },
+          {
+            "type": "p",
+            "text": "Du 20 mai au 8 juin, Meta n'enregistre aucun achat, malgré plus de 17 000 clics. J'avais coupé les deux campagnes Trafic le 7 juin. Le 9, jour où je les ai relancées, il enregistre 3 achats, puis 3, 3 et 4 les jours suivants."
+          },
+          {
+            "type": "p",
+            "text": "Un saut aussi net fait penser à un problème de mesure. Les pages vues vont dans le même sens : 36 pour 100 clics du 20 mai au 6 juin, 73 du 9 au 30 juin. Je n'en ai pas la preuve. La diffusion a changé elle aussi, avec moitié moins de clics par jour, et le journal du compte n'indique aucune cause."
+          },
+          {
+            "type": "p",
+            "text": "J'écarte donc mai et le début de juin de toute comparaison d'achats. Annoncer « de 4 à 606 achats » entre mai et octobre serait trompeur."
+          }
+        ]
+      },
+      {
+        "id": "pourquoi-quitter-l-objectif-trafic",
+        "h2": "Pourquoi quitter l'objectif Trafic ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "L'objectif dit à Meta quel résultat chercher. Avec Trafic, le système cherche des personnes qui cliquent sur le lien ou qui ouvrent la page. Avec Ventes, il cherche des personnes susceptibles d'acheter, à partir des achats que le Pixel lui transmet. Le Pixel est le code de Meta installé sur le site."
+          },
+          {
+            "type": "p",
+            "text": "La boutique vend en ligne. Je voulais que Meta cherche des achats, et il en enregistrait de nouveau. En accord avec le client, j'ai donc décidé de passer le compte à l'objectif Ventes. Je n'étais pas seul sur ce compte : une autre personne a créé les campagnes Ventes et arrêté les deux principales campagnes Trafic."
+          },
+          {
+            "type": "link",
+            "text": "Aide Meta : choisir un objectif publicitaire (en anglais)",
+            "href": "https://www.facebook.com/business/help/1438417719786914"
+          },
+          {
+            "type": "table",
+            "head": [
+              "Date 2026",
+              "Changement"
+            ],
+            "rows": [
+              [
+                "9 juin",
+                "Meta enregistre de nouveau des achats"
+              ],
+              [
+                "16 juin",
+                "Création de la première campagne Ventes"
+              ],
+              [
+                "10 et 23 juillet",
+                "Création de deux autres campagnes Ventes"
+              ],
+              [
+                "21 juillet",
+                "Arrêt de la principale campagne Trafic"
+              ],
+              [
+                "30 juillet",
+                "Le reciblage passe de Trafic à Ventes"
+              ],
+              [
+                "5 août",
+                "Dernière dépense sur l'objectif Trafic"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le reciblage, ou retargeting, montre des annonces aux personnes qui connaissent déjà la boutique."
+          }
+        ]
+      },
+      {
+        "id": "trafic-ou-ventes-que-donne-le-meme-mois",
+        "h2": "Trafic ou Ventes : que donne le même mois ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "En juillet, pour une dépense plus faible, les campagnes Ventes ont reçu 17 achats après un clic, contre 6 pour Trafic. C'est le seul mois où les deux objectifs ont dépensé des sommes proches."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/meta-ads-boutique/capture-meta-ads-juillet-2026.webp",
+            "alt": "Capture du Gestionnaire de publicités Meta de juillet 2026 : douze campagnes avec leur objectif, leur dépense et leurs achats après une vue ou après un clic",
+            "width": 1568,
+            "height": 524,
+            "caption": "Capture du Gestionnaire de publicités Meta, du 1er au 31 juillet 2026. « Traffic » : Trafic. « Sales » : Ventes. Noms des campagnes floutés."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Juillet 2026",
+              "Objectif Trafic",
+              "Objectif Ventes"
+            ],
+            "rows": [
+              [
+                "Dépense",
+                "4 371 $",
+                "3 368 $"
+              ],
+              [
+                "Clics sur un lien",
+                "18 314",
+                "2 071"
+              ],
+              [
+                "Coût d'un clic",
+                "0,24 $",
+                "1,63 $"
+              ],
+              [
+                "Achats après un clic (7 jours)",
+                "6",
+                "17"
+              ],
+              [
+                "Coût par achat après un clic",
+                "728 $",
+                "198 $"
+              ],
+              [
+                "Total affiché par Meta, à titre indicatif",
+                "16",
+                "89"
+              ],
+              [
+                "Coût par achat sur ce total",
+                "273 $",
+                "38 $"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le clic de l'objectif Ventes coûte presque sept fois plus cher. En regardant le seul coût par clic, j'aurais gardé Trafic."
+          },
+          {
+            "type": "p",
+            "text": "Pourquoi ne pas afficher 89 contre 16 ? Meta s'attribue un achat dans les 7 jours après un clic, mais aussi dans la journée qui suit une simple vue de l'annonce. En juillet, la plupart des achats des campagnes Ventes suivaient une vue, sans clic sur le lien. Une partie de ces personnes aurait peut-être acheté sans l'annonce."
+          },
+          {
+            "type": "p",
+            "text": "Une campagne Ventes utilise aussi un autre mode de calcul, dit « incrémental », où Meta estime les achats causés par l'annonce. Meta prévient que comparer deux modes dans le même tableau mène à des conclusions fausses. Les achats après un clic suivent la même règle pour toutes les campagnes. Ils ne s'additionnent pas avec le total affiché."
+          },
+          {
+            "type": "link",
+            "text": "Aide Meta : modèles et paramètres d'attribution (en anglais)",
+            "href": "https://www.facebook.com/business/help/460276478298895"
+          }
+        ]
+      },
+      {
+        "id": "que-s-est-il-passe-ensuite",
+        "h2": "Que s'est-il passé ensuite ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le coût d'un achat après un clic est passé de 198 $ en juillet à 17 $ en octobre sur les campagnes Ventes."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Mois 2026, campagnes Ventes",
+              "Dépense",
+              "Total affiché par Meta",
+              "Achats après un clic",
+              "Coût par achat après un clic"
+            ],
+            "rows": [
+              [
+                "Juillet",
+                "3 368 $",
+                "89",
+                "17",
+                "198 $"
+              ],
+              [
+                "Août",
+                "5 789 $",
+                "147",
+                "59",
+                "98 $"
+              ],
+              [
+                "Septembre",
+                "6 309 $",
+                "350",
+                "162",
+                "39 $"
+              ],
+              [
+                "Octobre",
+                "6 472 $",
+                "606",
+                "378",
+                "17 $"
+              ],
+              [
+                "Novembre",
+                "8 590 $",
+                "932",
+                "509",
+                "17 $"
+              ]
+            ]
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/meta-ads-boutique/capture-meta-ads-octobre-2026.webp",
+            "alt": "Capture du Gestionnaire de publicités Meta d'octobre 2026 : quatre campagnes à l'objectif Ventes et leurs achats après une vue ou après un clic",
+            "width": 1568,
+            "height": 264,
+            "caption": "Capture du Gestionnaire de publicités Meta, du 1er au 31 octobre 2026. Noms des campagnes floutés."
+          },
+          {
+            "type": "p",
+            "text": "En octobre, Meta attribue 46 535 $ de ventes à 6 472 $ de publicité. Le ROAS, c'est-à-dire les ventes divisées par la dépense, est de 7,2. Avec les seuls achats après un clic, il descend à 4,4. Ce ratio ne tient compte ni du coût des produits ni de la livraison."
+          },
+          {
+            "type": "p",
+            "text": "Le compte touche aussi beaucoup moins de monde. En juin, les annonces avaient atteint 523 731 personnes, en moyenne 2,4 fois chacune. En octobre, elles en atteignent 145 463, près de 6 fois chacune. Une boutique qui cherche d'abord à se faire connaître y verrait une perte."
+          }
+        ]
+      },
+      {
+        "id": "qu-est-ce-que-ce-cas-ne-prouve-pas",
+        "h2": "Qu'est-ce que ce cas ne prouve pas ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ce cas ne prouve pas que l'objectif Ventes explique à lui seul la hausse. Plusieurs choses ont changé en même temps :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Le reciblage est passé à l'objectif Ventes fin juillet. Il vise des personnes déjà proches de l'achat.",
+              "La dépense de la principale campagne Ventes a doublé entre août et octobre.",
+              "Des rabais hebdomadaires ont démarré fin septembre.",
+              "Octobre et novembre précèdent les fêtes, et novembre comprend le Black Friday.",
+              "Juillet n'était pas un test à parts égales. L'équipe du client avait lancé une partie des campagnes Trafic. En ne gardant que les deux plus grosses, un achat après un clic coûte encore 695 $.",
+              "Je n'ai pas rapproché ces achats des commandes de la boutique. Ce sont ceux que Meta s'attribue."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Je retiens une chose de juillet : sur ce compte, le nombre de clics et leur prix ne m'ont presque rien dit des achats."
+          }
+        ]
+      },
+      {
+        "id": "comment-verifier-votre-propre-compte-met",
+        "h2": "Comment vérifier votre propre compte Meta Ads ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La vérification tient en six étapes, sans rien modifier dans le compte."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Contrôlez le comptage",
+                "text": "Affichez les achats jour par jour : une longue suite de zéros, alors que la boutique vend, signale un suivi cassé."
+              },
+              {
+                "title": "Affichez l'objectif",
+                "text": "Ajoutez la colonne « Objectif » et notez la part du budget qui va à Trafic, à Notoriété et à Ventes."
+              },
+              {
+                "title": "Séparez les clics des vues",
+                "text": "Dans le choix des colonnes, comparez les paramètres d'attribution « 7 jours après un clic » et « 1 jour après une vue »."
+              },
+              {
+                "title": "Calculez le coût par achat",
+                "text": "Divisez la dépense par les achats après un clic, objectif par objectif."
+              },
+              {
+                "title": "Rapprochez de la boutique",
+                "text": "Comparez le total de Meta avec vos commandes des mêmes dates."
+              },
+              {
+                "title": "Notez ce qui change",
+                "text": "Écrivez la date de chaque rabais, budget ou nouvelle campagne, pour savoir ensuite ce que vous comparez."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "faut-il-toujours-choisir-l-objectif-vent",
+        "h2": "Faut-il toujours choisir l'objectif Ventes ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Non : l'objectif Ventes s'appuie sur les achats que le Pixel transmet. Si ce suivi ne marche pas, réparez-le d'abord. Si vous vendez par message ou par téléphone, regardez plutôt l'objectif Prospects ou Interactions. L'objectif Trafic garde son utilité quand la visite est le but, par exemple pour faire lire un article."
+          },
+          {
+            "type": "link",
+            "text": "Consultant Meta Ads en Tunisie",
+            "href": "/services/meta-ads/"
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "cta": {
+      "title": "Vos publicités amènent-elles des achats ou des clics ?",
+      "text": "Le diagnostic de 30 minutes est gratuit. Nous regardons ensemble ce que votre compte Meta Ads compte et ce qu'il cherche, et je vous envoie un compte rendu écrit sous 48 heures.",
+      "label": "Réserver un diagnostic"
+    }
+  },
+  // ───────── fin C03 ─────────
   // ───────── R-A05 · Google Ads sans conversion ─────────
   "R-A05": {
     "published": "2026-12-30",

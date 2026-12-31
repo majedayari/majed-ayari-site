@@ -24,6 +24,23 @@ export const SERVICE_ENTITIES: Record<string, { about: LinkedEntity[]; mentions:
       e("Google", "Q95", "https://fr.wikipedia.org/wiki/Google"),
     ],
   },
+  // Identifiants vérifiés dans l'API Wikidata le 30/12/2026. Meta Ads et ROAS n'ont pas de fiche : nom seul.
+  C03: {
+    about: [
+      { name: "Meta Ads", sameAs: [] },
+      e("Commerce en ligne", "Q484847", "https://fr.wikipedia.org/wiki/Commerce_en_ligne"),
+    ],
+    mentions: [
+      e("Meta", "Q380", "https://fr.wikipedia.org/wiki/Meta_(entreprise)"),
+      e("Facebook", "Q355", "https://fr.wikipedia.org/wiki/Facebook"),
+      e("Instagram", "Q209330", "https://fr.wikipedia.org/wiki/Instagram"),
+      e("Publicité en ligne", "Q624902", "https://fr.wikipedia.org/wiki/Publicit%C3%A9_en_ligne"),
+      e("Reciblage publicitaire", "Q166305", "https://fr.wikipedia.org/wiki/Reciblage_publicitaire"),
+      { name: "Pixel Meta", sameAs: [] },
+      { name: "Paramètre d'attribution", sameAs: [] },
+      { name: "Retour sur les dépenses publicitaires (ROAS)", sameAs: [] },
+    ],
+  },
   C01: {
     about: [
       e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),

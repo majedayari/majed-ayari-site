@@ -83,7 +83,7 @@ const SERVICE_OF_CLUSTER: Record<string, string> = {
   "Cluster Automatisation": "S60", "Cluster SEO": "S10", "Cluster Choisir un prestataire": "H03",
 };
 // Outils : rattachés au service qu'ils alimentent
-const SERVICE_OF_ID: Record<string, string> = { T01: "S20", T03: "F00", C02: "S10" };
+const SERVICE_OF_ID: Record<string, string> = { T01: "S20", T03: "F00", C02: "S10", C03: "S40" };
 
 /** Liens contextuels sortants : pilier du cluster + service lié. L'ancre = requête primaire de la cible. */
 export function contextualLinks(page: SitePage) {
