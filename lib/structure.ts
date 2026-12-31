@@ -9,6 +9,7 @@ export type SitePage = {
   silo: string;
   url: string;
   h1: string;
+  seoTitle?: string;
   pageType: string;
   primaryQuery: string;
   queries: string[];
@@ -105,6 +106,7 @@ export function backlinksOf(page: SitePage) {
  *  Le client français ou canadien voit l'argument dès le résultat Google, sans perdre la requête française. */
 export function seoTitle(p: SitePage) {
   const MAX = 70; // au-delà, Google tronque le titre
+  if (p.seoTitle) return p.seoTitle; // titre validé à la main pour cette page
   if (p.cluster === "Légal") return `${p.label} · Majed Ayari`;
   let head = p.h1.split(" : ")[0].trim();
   // Études de cas : le libellé porte le client (« Étude de cas Google Ads · Bisson Expert »)

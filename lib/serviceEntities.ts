@@ -10,6 +10,22 @@ const e = (name: string, q: string, wiki: string): LinkedEntity => ({ name, same
 
 export const SERVICE_ENTITIES: Record<string, { about: LinkedEntity[]; mentions: LinkedEntity[] }> = {
   // Identifiants vérifiés dans l'API Wikidata le 30/12/2026. La carte technologique n'a pas de fiche : nom seul.
+  // Identifiants vérifiés dans l'API Wikipédia/Wikidata le 31/12/2026. GA4 n'a pas de fiche propre : celle de Google Analytics.
+  "R-M01": {
+    about: [
+      e("Google Analytics", "Q220577", "https://fr.wikipedia.org/wiki/Google_Analytics"),
+      e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),
+      { name: "Suivi des conversions", sameAs: [] },
+    ],
+    mentions: [
+      e("Google Tag Manager", "Q11775280", "https://fr.wikipedia.org/wiki/Google_Tag_Manager"),
+      e("Google", "Q95", "https://fr.wikipedia.org/wiki/Google"),
+      e("Cookie", "Q178995", "https://fr.wikipedia.org/wiki/Cookie_(informatique)"),
+      e("Gestion de la relation client", "Q485643", "https://fr.wikipedia.org/wiki/Gestion_de_la_relation_client"),
+      e("Enchère", "Q177923", "https://fr.wikipedia.org/wiki/Ench%C3%A8re"),
+      e("Site web", "Q35127", "https://fr.wikipedia.org/wiki/Site_web"),
+    ],
+  },
   "R-A05": {
     about: [
       e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),

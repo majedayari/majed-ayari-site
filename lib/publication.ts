@@ -16,6 +16,7 @@ export const PUBLISHED = new Set<string>([
   "H04", // tarifs
   "H05", // contact : diagnostic gratuit de 30 minutes, compte rendu écrit sous 48 heures (confirmé par Majed le 24/12/2026)
   "H06", // avis : 2 avis Google relevés le 24/12/2026, avec lien vers la fiche, sans note balisée
+  "R-M01", // article : conversions GA4 et Google Ads, client anonymisé, publié le 31/12/2026
   "R-A05", // article : Google Ads sans conversion, client anonymisé, publié le 30/12/2026
   "C03", // étude de cas Meta Ads : objectif Trafic ou Ventes, client anonymisé, publiée le 30/12/2026
   "C01", // étude de cas Google Ads : conversions faussées, client anonymisé, publiée le 30/12/2026

@@ -39,6 +39,390 @@ export type PageContent = {
 const MARKER = /\[À (COMPLÉTER|CONFIRMER)[^\]]*\]/g;
 
 export const CONTENT: Record<string, PageContent> = {
+  // ───────── R-M01 · Conversions GA4 et Google Ads ─────────
+  "R-M01": {
+    "published": "2026-12-31",
+    "meta": "Conversions GA4 et Google Ads : même formulaire, 199 d'un côté, 143 de l'autre. Cinq causes testées sur un compte réel, et le CRM pour départager.",
+    "answer": "Les conversions GA4 et Google Ads diffèrent parce que les deux outils ne voient pas les mêmes visiteurs et ne partagent pas le crédit de la même façon. Gardez Google Ads pour régler vos enchères, GA4 pour comparer vos sources, et votre liste de demandes reçues pour compter vos clients.",
+    "sections": [
+      {
+        "id": "pourquoi-ga4-et-google-ads-affichent-ils",
+        "h2": "Pourquoi GA4 et Google Ads affichent-ils deux chiffres ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "GA4 et Google Ads mesurent la même action avec des règles différentes. Le compte montré ici appartient à une entreprise de services, que je garde anonyme. Son formulaire de demande est suivi deux fois. La balise Google Ads, un code posé sur le site web, prévient Google Ads à chaque envoi. GA4 enregistre le même envoi, puis le transmet à Google Ads : c'est l'import GA4."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/conversions-ga4-google-ads/google-ads-meme-formulaire-deux-actions.webp",
+            "alt": "Capture Google Ads du 1er au 31 octobre 2026 : l'action generate_lead affiche 198,95 conversions, la même action importée de GA4 en affiche 143,18",
+            "width": 932,
+            "height": 307,
+            "caption": "Google Ads, page des objectifs, du 1er au 31 octobre 2026. « Primary » veut dire principale, « Secondary » secondaire. Nom du client et valeurs floutés."
+          },
+          {
+            "type": "p",
+            "text": "En octobre, la balise Google Ads compte 199 formulaires. L'import GA4 en compte 143. Dans GA4, voici le même mois :"
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/conversions-ga4-google-ads/ga4-generate-lead-par-source.webp",
+            "alt": "Capture GA4 du 1er au 31 octobre 2026 : 208 événements clés generate_lead au total, dont 136 pour google / cpc et 30 pour google / organic",
+            "width": 753,
+            "height": 342,
+            "caption": "GA4, rapport « Acquisition de trafic », événement clé generate_lead, du 1er au 31 octobre 2026."
+          },
+          {
+            "type": "p",
+            "text": "La ligne « google / cpc » regroupe les visites payées venues de Google. Les chiffres de novembre suivent le même ordre :"
+          },
+          {
+            "type": "table",
+            "head": [
+              "Compteur du même formulaire",
+              "Octobre 2026",
+              "Novembre 2026"
+            ],
+            "rows": [
+              [
+                "Balise Google Ads",
+                "199",
+                "152"
+              ],
+              [
+                "Import GA4 dans Google Ads",
+                "143",
+                "106"
+              ],
+              [
+                "GA4, visites google / cpc",
+                "136",
+                "99"
+              ],
+              [
+                "GA4, toutes les sources du site",
+                "208",
+                "142"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Les décimales de Google Ads sont arrondies. Elles viennent du partage d'une conversion entre plusieurs clics."
+          },
+          {
+            "type": "p",
+            "text": "Alors, 199 ou 143 ? Je garde 199 pour régler les enchères, parce que ce compteur enregistre plus de formulaires. Les demandes reçues montrent plus bas qu'il en compte trop, et GA4 pas assez. Pour comparer Google aux autres sources, je lis GA4. Pour compter des clients, je ne prends ni l'un ni l'autre."
+          }
+        ]
+      },
+      {
+        "id": "quel-ecart-est-normal",
+        "h2": "Quel écart est normal ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Google parle d'écarts « souvent jusqu'à 20 % » entre Google Ads et Google Analytics. Ce compte dépasse ce repère : GA4 affiche 32 % de formulaires google / cpc en moins que la balise en octobre, et 35 % en novembre. Avec l'import GA4, l'écart est de 28 %, puis de 30 %."
+          },
+          {
+            "type": "link",
+            "text": "Aide Google Ads : comprendre vos données de suivi des conversions",
+            "href": "https://support.google.com/google-ads/answer/6270625?hl=fr"
+          },
+          {
+            "type": "p",
+            "text": "Je regarde moins la taille de l'écart que sa stabilité. Un écart qui reste proche de 30 % d'un mois à l'autre vient souvent de deux façons de compter, ou d'une perte constante. Un écart qui passe de 10 à 50 % en une semaine signale plutôt une erreur de suivi : une balise retirée, un bandeau de cookies modifié, un formulaire remplacé."
+          }
+        ]
+      },
+      {
+        "id": "quelle-cause-explique-l-ecart",
+        "h2": "Quelle cause explique l'écart ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La cause la plus citée, la date, n'explique presque rien ici. J'ai testé cinq causes sur ce compte. La sixième, les cookies, reste à tester."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Cause",
+              "Ce que j'ai vérifié",
+              "Résultat"
+            ],
+            "rows": [
+              [
+                "La date",
+                "Les formulaires comptés à la date du clic, puis à la date de conversion",
+                "199 et 199 en octobre, 152 et 155 en novembre"
+              ],
+              [
+                "Le déclencheur",
+                "Google Tag Manager, l'outil qui lance les balises, relevé le 31 décembre 2026, donc après coup",
+                "L'envoi du formulaire déclenche les deux balises"
+              ],
+              [
+                "Le comptage",
+                "Le réglage « une » ou « toutes » les conversions par clic",
+                "Une pour la balise, toutes pour GA4 : l'écart devrait être inverse"
+              ],
+              [
+                "Les appareils et l'affichage",
+                "Les conversions multi-appareils et celles sans clic",
+                "En octobre, 9 multi-appareils pour la balise et 10 pour l'import, aucune sans clic"
+              ],
+              [
+                "Le crédit",
+                "Les totaux de novembre, sans le réglage GA4, que je n'ai pas relevé",
+                "Insuffisant pour tout expliquer"
+              ],
+              [
+                "Les cookies",
+                "Rien encore",
+                "À tester"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Google Ads rattache la conversion à la date du clic, GA4 à celle du formulaire. L'effet se voit sur quelques jours. Ici, 94 % des formulaires d'octobre arrivent moins d'un jour après le clic, donc un mois entier ne bouge presque pas."
+          },
+          {
+            "type": "p",
+            "text": "Le crédit, c'est la visite à laquelle l'outil attribue le formulaire. Un internaute peut cliquer sur une annonce, partir, puis revenir par une recherche gratuite. Google Ads peut compter la conversion, et le rapport GA4 la donner à l'autre visite."
+          },
+          {
+            "type": "p",
+            "text": "Novembre montre que le crédit ne suffit pas. À la date de conversion, Google Ads compte 155 formulaires venus de ses annonces. GA4 en compte 142 pour tout le site, toutes sources confondues. Il y a donc 13 formulaires de différence, même en donnant tout à Google Ads."
+          },
+          {
+            "type": "p",
+            "text": "GA4 en manque, Google Ads en compte trop, ou les deux. Seules les demandes reçues peuvent trancher."
+          }
+        ]
+      },
+      {
+        "id": "quel-outil-se-rapproche-des-demandes-rec",
+        "h2": "Quel outil se rapproche des demandes reçues ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Aucun des deux ne tombe juste : GA4 affiche environ un tiers de formulaires en moins que le CRM, et Google Ads s'en attribue de 9 à 21 % de trop. J'ai compté les formulaires dans le CRM, le logiciel où l'équipe suit ses prospects. Chaque demande y arrive avec sa date et sa source."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Formulaires",
+              "Octobre 2026",
+              "Novembre 2026"
+            ],
+            "rows": [
+              [
+                "Reçus dans le CRM, toutes sources",
+                "303",
+                "223"
+              ],
+              [
+                "Vus par GA4, toutes sources",
+                "208",
+                "142"
+              ],
+              [
+                "Reçus dans le CRM, classés « annonces Google »",
+                "183",
+                "128"
+              ],
+              [
+                "Comptés par la balise Google Ads, à la date de conversion",
+                "199",
+                "155"
+              ],
+              [
+                "Vus par GA4, google / cpc",
+                "136",
+                "99"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Il manque 95 formulaires dans GA4 en octobre, et 81 en novembre. Je compare le nombre de formulaires de chaque outil, pas les demandes une par une. Le refus des cookies et les bloqueurs de publicité sont les premières pistes, mais je ne les ai pas encore testés sur ce site."
+          },
+          {
+            "type": "p",
+            "text": "Google Ads affiche 16 formulaires de plus que le CRM en octobre, et 27 de plus en novembre. Le CRM note une seule source par demande. Google Ads, lui, peut garder le crédit d'un clic même si la personne est revenue par un autre chemin. Il estime aussi une partie des liens entre un clic et une conversion quand il ne peut pas les observer. Je n'ai pas mesuré la part de chaque cause."
+          },
+          {
+            "type": "p",
+            "text": "Le CRM n'est pas parfait non plus. Il contient quelques doublons, et quatre fiches vides en novembre. Cela ne change pas l'ordre de grandeur."
+          },
+          {
+            "type": "link",
+            "text": "Aide Google Ads : les conversions modélisées",
+            "href": "https://support.google.com/google-ads/answer/10081327?hl=fr"
+          }
+        ]
+      },
+      {
+        "id": "faut-il-garder-la-balise-google-ads-ou-l",
+        "h2": "Faut-il garder la balise Google Ads ou l'import GA4 ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Gardez une seule des deux en action principale. Je choisis la balise Google Ads pour un formulaire, et je laisse l'import GA4 en secondaire, comme témoin. Tant que l'écart entre les deux reste stable, une panne d'un seul des deux suivis est peu probable."
+          },
+          {
+            "type": "p",
+            "text": "Une action principale sert à régler les enchères, c'est-à-dire ce que Google mise pour chaque clic, et remplit la colonne « Conversions ». Une action secondaire reste visible dans « Toutes les conversions », sans guider les enchères, sauf si vous la placez dans un objectif personnalisé. Si les deux sont principales, le même formulaire compte deux fois et le coût par conversion paraît plus bas qu'il ne l'est."
+          },
+          {
+            "type": "link",
+            "text": "Aide Google Ads : causes des écarts et actions principales",
+            "href": "https://support.google.com/google-ads/answer/7457111?hl=fr"
+          },
+          {
+            "type": "p",
+            "text": "Mon choix a une raison simple : la balise compte plus de formulaires ici, donc les enchères apprennent sur plus d'exemples, même si une partie lui est attribuée en trop. L'import GA4 convient si vous n'avez pas de balise Google Ads, ou le temps d'en poser une."
+          }
+        ]
+      },
+      {
+        "id": "que-compte-vraiment-chaque-action",
+        "h2": "Que compte vraiment chaque action ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le nom d'une action ne dit pas ce qu'elle compte. Sur ce compte, une action s'appelle « qualify_lead », soit « prospect qualifié »."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/conversions-ga4-google-ads/google-ads-clic-bouton-qualify-lead.webp",
+            "alt": "Capture Google Ads du 1er au 31 octobre 2026 : l'action qualify_lead affiche 158,50 conversions, classée secondaire",
+            "width": 932,
+            "height": 100,
+            "caption": "Google Ads, page des objectifs, du 1er au 31 octobre 2026. Fin du nom et valeur floutées."
+          },
+          {
+            "type": "p",
+            "text": "Elle affiche 158,50 conversions en octobre. Ce qui la déclenche, dans Google Tag Manager, est un simple clic sur le bouton qui mène au formulaire. Personne n'a encore laissé son nom. L'action est classée secondaire, et elle doit le rester : en principale, elle pousserait Google à chercher des gens qui cliquent sur un bouton."
+          },
+          {
+            "type": "p",
+            "text": "La colonne « Toutes les conversions » mélange tout cela. En octobre, elle affiche 1 702 quand la colonne « Conversions » en affiche 380. L'écart contient surtout des conversions de clic sur le téléphone ou l'e-mail (366), des interactions avec la fiche Google (315), ces clics sur le bouton (159) et l'import GA4 du formulaire déjà compté (143)."
+          },
+          {
+            "type": "p",
+            "text": "La colonne « Conversions » peut aussi baisser sans que les demandes baissent autant. Entre octobre et novembre, elle perd 31 %. Les trois mêmes actions, formulaires, premiers appels et appels depuis l'annonce, ne perdent que 18 % sur l'ensemble des campagnes. Entre-temps, certaines campagnes ont cessé de compter ces actions pour ne suivre que les rendez-vous. Avant de comparer deux mois, vérifiez que l'objectif des campagnes n'a pas changé."
+          },
+          {
+            "type": "link",
+            "text": "Étude de cas : 301 conversions affichées, 34 formulaires",
+            "href": "/etudes-de-cas/conversions-faussees-google-ads/"
+          }
+        ]
+      },
+      {
+        "id": "combien-de-conversions-deviennent-des-cl",
+        "h2": "Combien de conversions deviennent des clients ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ni GA4 ni Google Ads ne le savent seuls. Il faut leur renvoyer ce qui se passe après le formulaire. Ce compte le fait : le CRM renvoie les rendez-vous pris à Google Ads."
+          },
+          {
+            "type": "p",
+            "text": "Sur les 303 formulaires reçus en octobre, 77 ont une date de rendez-vous dans le CRM, soit un sur quatre. La proportion est proche en novembre : 59 sur 223, au 22 décembre. Parmi les autres, certains viennent de trop loin, d'autres demandent un service que l'entreprise ne fait pas, d'autres encore attendent un appel."
+          },
+          {
+            "type": "p",
+            "text": "Côté Google Ads, la colonne « Conversions » affiche 380 en octobre, et le CRM y a renvoyé 40 rendez-vous. Les deux nombres ne se divisent pas exactement. Les rendez-vous sont comptés à leur propre date, un même appel peut figurer dans deux actions, et seuls les rendez-vous rattachés à un clic sont renvoyés. L'ordre de grandeur reste utile : 380 conversions ne sont pas 380 clients."
+          },
+          {
+            "type": "p",
+            "text": "Faut-il alors régler les enchères sur les rendez-vous ? Avec 40 par mois répartis sur plus de vingt campagnes, je les garde d'abord comme mesure de contrôle. Chaque campagne en recevrait trop peu pour apprendre."
+          },
+          {
+            "type": "p",
+            "text": "Si vous n'avez pas de CRM, un tableau suffit. Notez la date, la source annoncée par la personne et la suite donnée. Ces trois colonnes répondent à une question que les deux outils laissent ouverte : qui a acheté ?"
+          }
+        ]
+      },
+      {
+        "id": "comment-verifier-vos-conversions-en-six-",
+        "h2": "Comment vérifier vos conversions en six étapes ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La vérification se fait sans changer un seul réglage. Prenez un mois terminé depuis au moins une semaine : Google complète ses estimations pendant plusieurs jours."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Choisissez une seule action",
+                "text": "Comparez un formulaire avec le même formulaire, jamais un total avec un autre total."
+              },
+              {
+                "title": "Ajoutez la bonne colonne",
+                "text": "Dans Google Ads, affichez « Toutes les conv. (par date de conv.) » pour compter à la même date que GA4. Segmentez par action de conversion pour isoler le formulaire."
+              },
+              {
+                "title": "Filtrez GA4",
+                "text": "Dans « Acquisition de trafic », choisissez « Source/Support de la session », puis lisez la ligne google / cpc et l'événement clé concerné (dans GA4, une action importante)."
+              },
+              {
+                "title": "Lisez le déclencheur",
+                "text": "C'est, dans Google Tag Manager, le geste qui lance la balise : vérifiez qu'elle part après l'envoi du formulaire, pas au clic sur un bouton."
+              },
+              {
+                "title": "Testez les deux choix de cookies",
+                "text": "Envoyez un formulaire en acceptant, puis un autre en refusant, et regardez lequel arrive dans GA4. Prévenez la personne qui reçoit les demandes, notez l'heure et retirez ces deux envois de vos comptes du mois."
+              },
+              {
+                "title": "Comptez les demandes reçues",
+                "text": "Ouvrez la boîte de réception ou le CRM sur le même mois et comparez avec les deux outils."
+              }
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Notez ensuite l'écart du mois. C'est lui que vous surveillerez le mois suivant. Si Google Ads affiche zéro alors que GA4 voit des formulaires, le problème est ailleurs."
+          },
+          {
+            "type": "link",
+            "text": "Google Ads sans conversion : les contrôles dans l'ordre",
+            "href": "/ressources/google-ads/zero-conversion/"
+          },
+          {
+            "type": "link",
+            "text": "Consultant Google Ads : audit de compte et gestion des campagnes",
+            "href": "/services/google-ads/"
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quelle différence entre un événement clé et une conversion ?",
+        "a": "Un événement clé est une action importante enregistrée dans GA4, quelle que soit la source de la visite. Une conversion est une action utilisée pour mesurer et régler vos campagnes publicitaires. Un événement clé devient une conversion quand vous le partagez avec Google Ads."
+      },
+      {
+        "q": "Pourquoi mon import GA4 est-il classé secondaire ?",
+        "a": "Google classe en secondaire les conversions créées à partir des événements clés de GA4, pour éviter de compter deux fois la même action dans les enchères. Le réglage se change seulement dans Google Ads."
+      },
+      {
+        "q": "Faut-il chercher à obtenir le même chiffre partout ?",
+        "a": "Un chiffre identique dans GA4 et Google Ads n'est pas l'objectif. Les deux outils comptent différemment, et forcer l'égalité cacherait les pannes de suivi. Cherchez un écart expliqué et stable, puis comparez les deux chiffres aux demandes réellement reçues."
+      }
+    ],
+    "cta": {
+      "title": "Vos deux outils ne disent pas la même chose ?",
+      "text": "Le diagnostic de 30 minutes est gratuit. Je compare avec vous une de vos actions dans GA4 et dans Google Ads, puis je vous envoie un compte rendu écrit sous 48 heures.",
+      "label": "Réserver un diagnostic"
+    }
+  },
+  // ───────── fin R-M01 ─────────
   // ───────── C03 · Étude de cas : Meta Ads, Trafic ou Ventes ─────────
   "C03": {
     "published": "2026-12-30",

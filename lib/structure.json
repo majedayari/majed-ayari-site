@@ -1924,7 +1924,8 @@
    "label": "Vérifier ses conversions",
    "silo": "/ressources/mesure/",
    "url": "/ressources/mesure/conversions-ga4-google-ads/",
-   "h1": "Vérifier que vos conversions sont de vrais clients",
+   "h1": "Conversions GA4 et Google Ads : vérifier que ce sont de vrais clients",
+   "seoTitle": "Conversions GA4 et Google Ads : 199 ou 143, qui croire ?",
    "pageType": "Article",
    "primaryQuery": "vérifier conversions google ads",
    "queries": [
@@ -1953,9 +1954,9 @@
    "status": "squelette",
    "tunisie": {
     "title": "Vérifier ses conversions avec un consultant en Tunisie",
-    "text": "Guide rédigé depuis la Tunisie à partir de comptes réels, français et tunisiens.",
+    "text": "Je fais ce contrôle à distance depuis la Tunisie, avec un accès en lecture à GA4 et à Google Ads.",
     "query": "conversions ga4 tunisie",
-    "link": "S50"
+    "link": "S30"
    }
   },
   {
