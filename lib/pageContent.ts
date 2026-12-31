@@ -4697,9 +4697,8 @@ export const CONTENT: Record<string, PageContent> = {
   // TVA de 19 % : taux déjà affiché sur le site (H04), à revoir si la forme juridique de Majed n'y est pas soumise.
   // Numéro de rue (29) fourni par Majed le 30/12/2026 : même valeur dans ce tableau, dans la FAQ et dans OFFICES (lib/data.ts).
   // Date de mise à jour dans « answer » : la remettre au jour de la publication.
-  // Lien vers /confidentialite/ à remettre dans la section « donnees » quand L02 sera rédigée.
-  // Cookies : relevés dans un navigateur vierge le 30/12/2026. À réécrire dès qu'un bandeau d'accord est posé ou qu'une balise change.
-  // INPDP (déclaration, autorisation de transfert) : non affichée, dates et numéro fournis incohérents. À ajouter une fois le récépissé vérifié par Majed.
+  // Lien vers /confidentialite/ à remettre dans la section « donnees » le jour où L02 est publiée.
+  // Cookies : relevés dans un navigateur vierge le 30/12/2026 (avant choix, refus, accord, accord retiré). À refaire si une balise change.
   L01: {
     meta: "Mentions légales de majed-ayari.com : éditeur, adresse à Hammamet, matricule fiscal, hébergeur, propriété des contenus et droit tunisien applicable.",
     answer:
@@ -4789,11 +4788,11 @@ export const CONTENT: Record<string, PageContent> = {
               ["Formulaire de contact", "Le formulaire ouvre votre logiciel de messagerie avec un courriel prérempli. Vous l'envoyez vous-même. Sont transmis à Google Tag Manager : la page, la devise affichée, le premier champ rempli, le type de projet, le budget, la présence ou non d'un téléphone et la longueur du message. Ni nom, ni courriel, ni numéro, ni texte.", "Le courriel reçu, dans la boîte de Majed Ayari, pendant 12 mois après le dernier échange."],
               ["Affichage des prix dans votre devise", "Le serveur lit le pays associé à votre adresse IP et renvoie un code de pays à deux lettres.", "Le code du pays, dans votre navigateur, jusqu'à la fermeture de l'onglet. L'adresse IP n'est ni stockée ni journalisée par ce script."],
               ["Appel, courriel direct ou WhatsApp", "Vous contactez Majed Ayari par le moyen de votre choix. WhatsApp est un service de Meta.", "Votre numéro ou votre adresse, et les messages échangés."],
-              ["Mesure d'audience", "Le site charge Google Tag Manager, qui lance Google Analytics 4 (Google) et Microsoft Clarity (Microsoft). Le premier compte les visites. Le second enregistre les clics, le défilement et le parcours dans la page. Ces outils démarrent dès l'ouverture de la page : le site n'a pas encore de bandeau d'accord. Vous pouvez bloquer leurs cookies dans votre navigateur.", "Des cookies dans votre navigateur : _ga et _ga_CGH75EF556 (Google Analytics, 400 jours au plus), _clck (Clarity, un an) et _clsk (Clarity, un jour). Microsoft en dépose aussi sur ses propres domaines, clarity.ms et bing.com, pour 13 mois au plus."],
+              ["Mesure d'audience", "Le site charge Google Tag Manager, qui lance Google Analytics 4 (Google) et Microsoft Clarity (Microsoft). Le premier compte les visites. Le second enregistre les clics, le défilement et le parcours dans la page. Un bandeau vous demande votre accord. Google Analytics ne dépose ses cookies, et Clarity ne démarre, que si vous acceptez. Sans accord, Google Analytics reçoit seulement un signal sans cookie.", "Le cookie cookieyes-consent retient votre choix pendant un an. Si vous acceptez, s'ajoutent _ga et _ga_CGH75EF556 (Google Analytics, 400 jours au plus), _clck (Clarity, un an) et _clsk (Clarity, un jour). Microsoft en dépose aussi sur ses propres domaines, clarity.ms et bing.com, pour 13 mois au plus."],
             ],
           },
-          { type: "p", text: "Majed Ayari est le responsable de ces traitements. La loi organique n° 2004-63 du 27 juillet 2004 protège les données personnelles en Tunisie. Elle vous permet de consulter vos données, de les faire corriger, de les faire effacer si elles sont inexactes ou traitées sans droit, et de vous opposer à leur traitement pour un motif légitime. Écrivez à majedayari@gmail.com pour exercer ces droits. En cas de refus, vous pouvez saisir l'Instance nationale de protection des données à caractère personnel (INPDP) dans le mois qui suit." },
-          { type: "p", text: "Une partie de ces données sort de Tunisie : le site est hébergé en France par o2switch, et Google, Microsoft et Meta (pour WhatsApp) traitent les leurs à l'étranger." },
+          { type: "p", text: "Majed Ayari est le responsable de ces traitements. La loi organique n° 2004-63 du 27 juillet 2004 protège les données personnelles en Tunisie. Elle vous permet de consulter vos données, de les faire corriger, de les faire effacer si elles sont inexactes ou traitées sans droit, et de vous opposer à leur traitement pour un motif légitime. Écrivez à majedayari@gmail.com pour exercer ces droits. En cas de refus, vous pouvez saisir l'Instance nationale de protection des données à caractère personnel (INPDP) dans le mois qui suit. Sans réponse au bout d'un mois, vous avez un mois de plus pour la saisir." },
+          { type: "p", text: "Une partie de ces données sort de Tunisie : le site est hébergé en France par o2switch, et Google, Microsoft, Meta (pour WhatsApp) et CookieYes (pour votre choix sur les cookies) traitent les leurs à l'étranger." },
         ],
       },
       {
@@ -4820,6 +4819,137 @@ export const CONTENT: Record<string, PageContent> = {
       { q: "Comment faire corriger ou supprimer mes données ?", a: "Écrivez à majedayari@gmail.com. La loi organique n° 2004-63 du 27 juillet 2004 vous permet de consulter vos données, de les faire corriger, de les faire effacer si elles sont inexactes ou traitées sans droit, et de vous opposer à leur traitement pour un motif légitime." },
     ],
     cta: { title: "Une question sur ces mentions ?", text: "Écrivez ou appelez : Majed Ayari répond lui-même.", label: "Contacter Majed Ayari" },
+  },
+
+  // ───────────── L02 · Politique de confidentialité (droit tunisien, rédigée le 30/12/2026) ─────────────
+  // Sources : loi organique n° 2004-63 du 27 juillet 2004 (art. 27, 28, 30, 31, 32, 38, 40, 42, 43, 51, 52) ; learn.microsoft.com/clarity (data-retention,
+  // consent-mode) ; developers.google.com (consent mode avancé) ; components/QuoteForm.tsx, components/CurrencySwitch.tsx, public/geo.php ;
+  // cookies relevés dans un navigateur vierge le 30/12/2026, avant choix, après refus et après accord.
+  // Publier L02 en ajoutant le lien dans la section « donnees » de L01.
+  L02: {
+    meta: "Politique de confidentialité de majed-ayari.com : données reçues, cookies, durées de conservation, transferts hors de Tunisie et façon d'exercer vos droits.",
+    answer:
+      "Majed Ayari reçoit les données que vous lui envoyez par courriel, téléphone ou WhatsApp, et s'en sert pour vous répondre. Le site mesure aussi son audience, avec des cookies déposés seulement si vous acceptez. Vous pouvez changer d'avis à tout moment. Dernière mise à jour : 30 décembre 2026.",
+    sections: [
+      {
+        id: "responsable",
+        h2: "Qui est responsable de vos données",
+        blocks: [
+          { type: "p", text: "Majed Ayari, personne physique, est le responsable du traitement. Il est joignable au 29, avenue de la République, 8050 Hammamet, Tunisie, par courriel à majedayari@gmail.com et par téléphone au +216 50 908 530." },
+          { type: "p", text: "Cette page applique la loi organique tunisienne n° 2004-63 du 27 juillet 2004, relative à la protection des données à caractère personnel." },
+          { type: "link", text: "Voir les mentions légales", href: "/mentions-legales/" },
+        ],
+      },
+      {
+        id: "donnees",
+        h2: "Quelles données sont traitées, et pourquoi",
+        blocks: [
+          { type: "p", text: "Tout dépend de ce que vous faites sur le site. Lire une page ne demande ni nom ni adresse." },
+          {
+            type: "table",
+            head: ["Situation", "Données", "But", "Durée"],
+            rows: [
+              ["Vous écrivez avec le formulaire ou par courriel", "Nom, courriel, message, et le téléphone si vous le donnez. Le formulaire ajoute le type de projet et le budget choisis dans ses listes", "Vous répondre et préparer un devis", "12 mois après le dernier échange"],
+              ["Vous appelez ou écrivez sur WhatsApp", "Numéro de téléphone, messages échangés", "Vous répondre", "[À CONFIRMER : 12 mois aussi pour WhatsApp et le journal d'appels]"],
+              ["Vous acceptez la mesure d'audience", "Pages vues, clics, défilement, type d'appareil, zone géographique approximative, identifiant de cookie", "Savoir quelles pages servent et corriger celles qui gênent", "Voir la section sur les cookies, qui dit aussi ce qui part sans votre accord"],
+              ["Vous arrivez sur le site", "Pays lié à votre adresse IP, sous forme d'un code à deux lettres", "Afficher les prix dans votre devise", "Jusqu'à la fermeture de l'onglet"],
+              ["Vous ouvrez une page, quelle qu'elle soit", "Adresse IP, date, page demandée", "Faire fonctionner et protéger le serveur", "Durée fixée par l'hébergeur, o2switch"],
+            ],
+          },
+          { type: "p", text: "Le formulaire n'enregistre rien sur le site : il ouvre votre logiciel de messagerie avec un courriel prérempli, que vous envoyez vous-même. Le nom, le courriel et le message y sont obligatoires, car sans eux il est impossible de vous répondre. Le téléphone est facultatif." },
+          { type: "p", text: "Le site n'est pas destiné aux enfants. N'envoyez pas de donnée sensible, par exemple sur votre santé ou vos opinions : elle ne sert à rien pour un devis." },
+        ],
+      },
+      {
+        id: "cookies",
+        h2: "Quels cookies le site dépose",
+        blocks: [
+          { type: "p", text: "Un bandeau vous demande votre accord dès la première visite. Tant que vous n'avez pas accepté, seul le cookie qui retient votre choix est déposé. Google Analytics ne dépose rien et Microsoft Clarity ne démarre pas." },
+          {
+            type: "table",
+            head: ["Cookie", "Outil", "Rôle", "Durée au plus", "Accord demandé"],
+            rows: [
+              ["cookieyes-consent", "CookieYes", "Retenir votre choix", "1 an", "Non"],
+              ["_ga et _ga_CGH75EF556", "Google Analytics 4", "Compter les visites", "400 jours", "Oui"],
+              ["_clck", "Microsoft Clarity", "Reconnaître votre navigateur d'une visite à l'autre", "1 an", "Oui"],
+              ["_clsk", "Microsoft Clarity", "Relier les pages d'une même visite", "1 jour", "Oui"],
+              ["CLID, MUID, MR, SM, SRM_B, ANONCHK", "Microsoft, sur clarity.ms et bing.com", "Reconnaître un navigateur sur les sites de Microsoft et sur ceux qui utilisent Clarity", "13 mois", "Oui"],
+            ],
+          },
+          {
+            type: "list",
+            items: [
+              "Google Analytics compte les visites. Durée de conservation des données : [À CONFIRMER : 2 ou 14 mois, réglage « Conservation des données » de Google Analytics].",
+              "Microsoft Clarity enregistre les clics, le défilement et le parcours dans la page, ce qui permet de revoir la visite. Ce que vous tapez dans le formulaire est masqué. Microsoft garde les enregistrements 30 jours, et 9 mois les données de clics ainsi que les sessions marquées.",
+              "Le site ne charge aucune balise publicitaire de Google Ads ou de Meta. Microsoft, de son côté, peut utiliser le cookie MUID pour la publicité.",
+            ],
+          },
+          { type: "p", text: "Avant votre choix, et si vous refusez, Google Analytics reçoit quand même un signal sans cookie : page vue, heure, type de navigateur et page d'où vous venez. Votre adresse IP est visible lors de cet envoi, comme pour toute connexion à un serveur." },
+          { type: "p", text: "Pour changer d'avis, cliquez sur le bouton des cookies, en bas de l'écran : il reste affiché après votre choix. Vous pouvez aussi effacer les cookies dans votre navigateur." },
+        ],
+      },
+      {
+        id: "destinataires",
+        h2: "Qui reçoit ces données, et dans quel pays",
+        blocks: [
+          { type: "p", text: "Majed Ayari lit vos messages lui-même. Les outils du site font intervenir cinq prestataires, tous établis hors de Tunisie." },
+          {
+            type: "table",
+            head: ["Prestataire", "Ce qu'il traite", "Pays du prestataire"],
+            rows: [
+              ["o2switch", "Hébergement du site et journaux de connexion", "France"],
+              ["Google", "Boîte de messagerie Gmail, Google Tag Manager, Google Analytics", "États-Unis"],
+              ["Microsoft", "Mesure des clics et du défilement avec Clarity", "États-Unis"],
+              ["Meta", "Messages, si vous choisissez WhatsApp", "États-Unis"],
+              ["CookieYes", "Votre choix sur les cookies, avec un identifiant tiré au hasard", "Royaume-Uni"],
+            ],
+          },
+          { type: "p", text: "La loi tunisienne n'autorise l'envoi de données vers un autre pays que s'il les protège suffisamment, et avec l'autorisation de l'INPDP (articles 51 et 52 de la loi n° 2004-63). [À CONFIRMER : phrase sur l'INPDP] Pour limiter ces envois, refusez la mesure d'audience et appelez au lieu d'écrire." },
+          { type: "p", text: "Google Tag Manager reçoit aussi le contexte du formulaire, quel que soit votre choix sur les cookies. Dès la première saisie : page, devise affichée et premier champ rempli. À la validation : type de projet, budget, présence ou non d'un téléphone et longueur du message. Il ne reçoit ni votre nom, ni votre courriel, ni votre numéro, ni votre texte." },
+        ],
+      },
+      {
+        id: "droits",
+        h2: "Quels sont vos droits",
+        blocks: [
+          { type: "p", text: "Écrivez à majedayari@gmail.com en précisant votre demande. C'est gratuit. Vous pouvez :" },
+          {
+            type: "list",
+            items: [
+              "consulter vos données et en obtenir une copie, dans un délai d'un mois au plus ;",
+              "les faire corriger, compléter ou mettre à jour ;",
+              "les faire effacer si elles sont inexactes ou traitées sans droit ;",
+              "vous opposer à tout moment à leur traitement pour un motif légitime, ou à leur transmission à des tiers pour de la publicité : le traitement est suspendu aussitôt ;",
+              "retirer votre accord à tout moment, sans avoir à vous justifier.",
+            ],
+          },
+          { type: "p", text: "En cas de refus, vous avez un mois pour saisir l'Instance nationale de protection des données à caractère personnel (INPDP), à Tunis. Sans réponse au bout d'un mois, vous avez un mois de plus pour la saisir." },
+        ],
+      },
+      {
+        id: "securite",
+        h2: "Comment vos données sont protégées",
+        blocks: [
+          { type: "p", text: "Le site collecte peu, ce qui réduit le risque. Il n'a ni compte client, ni base de données, ni paiement en ligne. Les pages sont servies en connexion chiffrée (HTTPS). Le script qui lit votre pays n'enregistre pas votre adresse IP." },
+          { type: "p", text: "Vos messages sont dans la boîte Gmail et le compte WhatsApp de Majed Ayari. [À CONFIRMER : phrase sur la messagerie]" },
+          { type: "p", text: "N'envoyez jamais de mot de passe ni de numéro de carte par courriel." },
+        ],
+      },
+      {
+        id: "changements",
+        h2: "Quand cette page change",
+        blocks: [
+          { type: "p", text: "La date en haut de page indique la dernière mise à jour. Si un nouvel outil dépose des cookies, il est ajouté au tableau ci-dessus." },
+        ],
+      },
+    ],
+    faq: [
+      { q: "Comment refuser les cookies sur majed-ayari.com ?", a: "Cliquez sur le bouton de refus du bandeau. Si vous aviez accepté, rouvrez vos choix avec le bouton des cookies, en bas de l'écran." },
+      { q: "Mes données sont-elles envoyées hors de Tunisie ?", a: "Oui. Le site est hébergé en France. Les courriels passent par Google, la mesure d'audience par Google et Microsoft, et WhatsApp par Meta, trois entreprises des États-Unis. Votre choix sur les cookies passe par CookieYes, au Royaume-Uni." },
+      { q: "Combien de temps mes messages sont-ils conservés ?", a: "Les courriels sont conservés 12 mois après le dernier échange. Pour WhatsApp et les appels, la durée figure dans le tableau des données." },
+      { q: "Comment faire supprimer mes données ?", a: "Écrivez à majedayari@gmail.com en indiquant l'adresse ou le numéro que vous avez utilisé. En cas de refus, vous pouvez saisir l'INPDP." },
+    ],
+    cta: { title: "Une question sur vos données ?", text: "Écrivez ou appelez : Majed Ayari répond lui-même.", label: "Contacter Majed Ayari" },
   },
 
   // ───────────────────────── H03 · Ma méthode (USP U4) ─────────────────────────
