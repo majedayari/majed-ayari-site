@@ -38,7 +38,7 @@ export type Office = {
 
 /** Une seule adresse : Hammamet. L'adresse au Canada a été retirée le 30/12/2026 (le Canada reste une zone desservie). */
 export const OFFICES: Office[] = [
-  { label: "Tunisie", street: "Avenue de la République", postalCode: "8050", locality: "Hammamet", region: "Nabeul", country: "Tunisie", countryCode: "TN", phone: "+216 50 908 530", phoneE164: "+21650908530", whatsapp: true },
+  { label: "Tunisie", street: "29, avenue de la République", postalCode: "8050", locality: "Hammamet", region: "Nabeul", country: "Tunisie", countryCode: "TN", phone: "+216 50 908 530", phoneE164: "+21650908530", whatsapp: true },
 ];
 
 export const NAV_LINKS = [

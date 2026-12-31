@@ -4690,6 +4690,138 @@ export const CONTENT: Record<string, PageContent> = {
       label: "Demander les dates",
     },
   },
+  // ───────────── L01 · Mentions légales (modèle Tunisie, rédigé le 30/12/2026) ─────────────
+  // Sources : loi n° 2000-83 du 9 août 2000 (art. 25), loi organique n° 2004-63 du 27 juillet 2004 (art. 32, 40, 42, 52, 75), loi n° 94-36 du 24 février 1994
+  // modifiée par la loi n° 2009-33 du 23 juin 2009, loi n° 2018-52 du 29 octobre 2018 (art. 14, RNE), o2switch.fr (pied de page et CGV, lus le 30/12/2026),
+  // lib/data.ts (adresse, téléphone), lib/currency.ts, public/geo.php, components/QuoteForm.tsx, components/CurrencySwitch.tsx, app/layout.tsx (Google Tag Manager).
+  // TVA de 19 % : taux déjà affiché sur le site (H04), à revoir si la forme juridique de Majed n'y est pas soumise.
+  // Numéro de rue (29) fourni par Majed le 30/12/2026 : même valeur dans ce tableau, dans la FAQ et dans OFFICES (lib/data.ts).
+  // Date de mise à jour dans « answer » : la remettre au jour de la publication.
+  // Lien vers /confidentialite/ à remettre dans la section « donnees » quand L02 sera rédigée.
+  // Cookies : relevés dans un navigateur vierge le 30/12/2026. À réécrire dès qu'un bandeau d'accord est posé ou qu'une balise change.
+  // INPDP (déclaration, autorisation de transfert) : non affichée, dates et numéro fournis incohérents. À ajouter une fois le récépissé vérifié par Majed.
+  L01: {
+    meta: "Mentions légales de majed-ayari.com : éditeur, adresse à Hammamet, matricule fiscal, hébergeur, propriété des contenus et droit tunisien applicable.",
+    answer:
+      "Le site majed-ayari.com est édité par Majed Ayari, depuis Hammamet, en Tunisie. Cette page dit qui répond du site, qui l'héberge et quelles règles s'appliquent à son contenu. Elle suit le droit tunisien. Dernière mise à jour : 30 décembre 2026.",
+    sections: [
+      {
+        id: "editeur",
+        h2: "Qui édite ce site",
+        blocks: [
+          { type: "p", text: "Majed Ayari édite ce site et dirige sa publication. Il exerce une activité de conseil en référencement naturel (SEO), en visibilité dans les IA (GEO), en publicité Google Ads et Meta Ads, en suivi des conversions, en automatisation et en formation." },
+          {
+            type: "table",
+            head: ["Mention", "Valeur"],
+            rows: [
+              ["Éditeur et directeur de la publication", "Majed Ayari"],
+              ["Forme juridique", "Personne physique"],
+              ["Identifiant unique (matricule fiscal)", "2336984/X/A/P/000"],
+              ["Adresse", "29, avenue de la République, 8050 Hammamet, gouvernorat de Nabeul, Tunisie"],
+              ["Téléphone", "+216 50 908 530"],
+              ["Courriel", "majedayari@gmail.com"],
+            ],
+          },
+          { type: "p", text: "Majed Ayari est inscrit au Registre national des entreprises sous le numéro 2336984X. Ce numéro se vérifie sur registre-entreprises.tn." },
+        ],
+      },
+      {
+        id: "hebergeur",
+        h2: "Qui héberge ce site",
+        blocks: [
+          { type: "p", text: "Le site est hébergé en France par o2switch." },
+          {
+            type: "table",
+            head: ["Mention", "Valeur"],
+            rows: [
+              ["Hébergeur", "o2switch, SAS au capital de 100 000 €"],
+              ["Adresse", "Chemin des Pardiaux, 63000 Clermont-Ferrand, France"],
+              ["Immatriculation", "SIRET 510 909 807 00032, RCS Clermont-Ferrand"],
+              ["Téléphone", "+33 4 44 44 60 40"],
+              ["Site", "o2switch.fr"],
+            ],
+          },
+        ],
+      },
+      {
+        id: "activite",
+        h2: "Ce site ne vend rien en ligne",
+        blocks: [
+          { type: "p", text: "Aucun contrat ne se conclut sur ce site. Il ne prend ni commande ni paiement en ligne. Il présente des services et des formations, avec leurs prix." },
+          {
+            type: "list",
+            items: [
+              "Les prix sont hors taxes.",
+              "Le dinar tunisien est la monnaie de référence des prix. Dans l'Union européenne, au Royaume-Uni, en Suisse, en Norvège, au Canada et aux États-Unis, le site les montre en euros ou en dollars canadiens, à taux fixe. Ailleurs, ils restent en dinars.",
+              "Une entreprise établie en Tunisie est facturée avec la TVA de 19 %, formations comprises.",
+              "Un devis écrit précise le périmètre avant tout engagement.",
+              "Le paiement se fait par virement bancaire.",
+            ],
+          },
+          { type: "p", text: "La loi n° 2000-83 du 9 août 2000 (article 25) oblige celui qui vend en ligne à donner son identité, son adresse et son téléphone avant le contrat. Ce site ne vend rien en ligne. Ces trois informations figurent quand même dans le premier tableau de cette page." },
+          { type: "link", text: "Voir les tarifs", href: "/tarifs/" },
+        ],
+      },
+      {
+        id: "propriete",
+        h2: "À qui appartiennent les contenus",
+        blocks: [
+          { type: "p", text: "Les textes, les graphiques, les études de cas et le code écrit pour ce site appartiennent à Majed Ayari. Les polices, les bibliothèques logicielles, les badges de certification et les avis Google reproduits restent à leurs auteurs. La loi n° 94-36 du 24 février 1994, relative à la propriété littéraire et artistique, modifiée par la loi n° 2009-33 du 23 juin 2009, protège l'ensemble de ces contenus." },
+          {
+            type: "list",
+            items: [
+              "Citer un court extrait est permis, avec le nom de l'auteur et un lien vers la page d'origine.",
+              "Copier une page entière, ou la republier, demande un accord écrit.",
+              "Les marques et les logos cités, par exemple Google, Meta, Semrush ou n8n, appartiennent à leurs propriétaires.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "donnees",
+        h2: "Ce que le site fait de vos données",
+        blocks: [
+          { type: "p", text: "Le site ne crée aucun compte. Quatre traitements existent, décrits ci-dessous. L'hébergeur, lui, conserve des journaux de connexion pour ses obligations légales." },
+          {
+            type: "table",
+            head: ["Traitement", "Ce qui se passe", "Ce qui est conservé"],
+            rows: [
+              ["Formulaire de contact", "Le formulaire ouvre votre logiciel de messagerie avec un courriel prérempli. Vous l'envoyez vous-même. Sont transmis à Google Tag Manager : la page, la devise affichée, le premier champ rempli, le type de projet, le budget, la présence ou non d'un téléphone et la longueur du message. Ni nom, ni courriel, ni numéro, ni texte.", "Le courriel reçu, dans la boîte de Majed Ayari, pendant 12 mois après le dernier échange."],
+              ["Affichage des prix dans votre devise", "Le serveur lit le pays associé à votre adresse IP et renvoie un code de pays à deux lettres.", "Le code du pays, dans votre navigateur, jusqu'à la fermeture de l'onglet. L'adresse IP n'est ni stockée ni journalisée par ce script."],
+              ["Appel, courriel direct ou WhatsApp", "Vous contactez Majed Ayari par le moyen de votre choix. WhatsApp est un service de Meta.", "Votre numéro ou votre adresse, et les messages échangés."],
+              ["Mesure d'audience", "Le site charge Google Tag Manager, qui lance Google Analytics 4 (Google) et Microsoft Clarity (Microsoft). Le premier compte les visites. Le second enregistre les clics, le défilement et le parcours dans la page. Ces outils démarrent dès l'ouverture de la page : le site n'a pas encore de bandeau d'accord. Vous pouvez bloquer leurs cookies dans votre navigateur.", "Des cookies dans votre navigateur : _ga et _ga_CGH75EF556 (Google Analytics, 400 jours au plus), _clck (Clarity, un an) et _clsk (Clarity, un jour). Microsoft en dépose aussi sur ses propres domaines, clarity.ms et bing.com, pour 13 mois au plus."],
+            ],
+          },
+          { type: "p", text: "Majed Ayari est le responsable de ces traitements. La loi organique n° 2004-63 du 27 juillet 2004 protège les données personnelles en Tunisie. Elle vous permet de consulter vos données, de les faire corriger, de les faire effacer si elles sont inexactes ou traitées sans droit, et de vous opposer à leur traitement pour un motif légitime. Écrivez à majedayari@gmail.com pour exercer ces droits. En cas de refus, vous pouvez saisir l'Instance nationale de protection des données à caractère personnel (INPDP) dans le mois qui suit." },
+          { type: "p", text: "Une partie de ces données sort de Tunisie : le site est hébergé en France par o2switch, et Google, Microsoft et Meta (pour WhatsApp) traitent les leurs à l'étranger." },
+        ],
+      },
+      {
+        id: "responsabilite",
+        h2: "Ce dont l'éditeur répond",
+        blocks: [
+          { type: "p", text: "Les informations publiées ici sont vérifiées au moment de leur rédaction. Les règles de Google, de Meta et des IA changent : une page peut donc dater. Elle ne remplace pas un audit de votre propre site ou de votre propre compte." },
+          { type: "p", text: "Le site renvoie vers des sites tiers. Majed Ayari ne contrôle pas leur contenu et n'en répond pas." },
+          { type: "p", text: "Une erreur sur une page ? Signalez-la par courriel : elle sera corrigée." },
+        ],
+      },
+      {
+        id: "droit",
+        h2: "Droit applicable",
+        blocks: [
+          { type: "p", text: "Le droit tunisien régit ce site et son contenu. Tout litige relève du tribunal de première instance de Grombalia." },
+        ],
+      },
+    ],
+    faq: [
+      { q: "Qui est responsable du site majed-ayari.com ?", a: "Majed Ayari, éditeur et directeur de la publication. Son adresse est 29, avenue de la République, 8050 Hammamet, Tunisie, et son téléphone le +216 50 908 530." },
+      { q: "Peut-on payer une prestation sur le site ?", a: "Non. Le site ne prend ni commande ni paiement. Un devis écrit précise le périmètre avant tout engagement, et la mission se règle par virement bancaire." },
+      { q: "Où le site est-il hébergé ?", a: "En France, chez o2switch, Chemin des Pardiaux, 63000 Clermont-Ferrand." },
+      { q: "Comment faire corriger ou supprimer mes données ?", a: "Écrivez à majedayari@gmail.com. La loi organique n° 2004-63 du 27 juillet 2004 vous permet de consulter vos données, de les faire corriger, de les faire effacer si elles sont inexactes ou traitées sans droit, et de vous opposer à leur traitement pour un motif légitime." },
+    ],
+    cta: { title: "Une question sur ces mentions ?", text: "Écrivez ou appelez : Majed Ayari répond lui-même.", label: "Contacter Majed Ayari" },
+  },
+
   // ───────────────────────── H03 · Ma méthode (USP U4) ─────────────────────────
   H03: {
     answer:

@@ -16,4 +16,5 @@ export const PUBLISHED = new Set<string>([
   "H04", // tarifs
   "H05", // contact : diagnostic gratuit de 30 minutes, compte rendu écrit sous 48 heures (confirmé par Majed le 24/12/2026)
   "H06", // avis : 2 avis Google relevés le 24/12/2026, avec lien vers la fiche, sans note balisée
+  "L01", // mentions légales (modèle Tunisie), publiées le 30/12/2026 à la demande de Majed
 ]);

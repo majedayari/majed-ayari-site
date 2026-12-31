@@ -2,7 +2,7 @@ import { GBP, OFFICES, SITE, SOCIALS } from "@/lib/data";
 import { NAV, childrenOf, PAGES } from "@/lib/structure";
 
 // LinkGroup « Pied de page » : navigation, services, formations, liens utiles et légal.
-const UTILES = ["/contact/", "/tarifs/", "/avis/", "/outils/modeles/", "/formations/calendrier/"];
+const UTILES = ["/contact/", "/tarifs/", "/avis/", "/outils/modeles/", "/formations/calendrier/", "/mentions-legales/"];
 
 /** Pied de page : le nom en géant sur deux lignes, puis les colonnes de liens. */
 export function Footer() {
