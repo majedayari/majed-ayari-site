@@ -10,6 +10,20 @@ const e = (name: string, q: string, wiki: string): LinkedEntity => ({ name, same
 
 export const SERVICE_ENTITIES: Record<string, { about: LinkedEntity[]; mentions: LinkedEntity[] }> = {
   // Identifiants vérifiés dans l'API Wikidata le 30/12/2026. La carte technologique n'a pas de fiche : nom seul.
+  "R-A05": {
+    about: [
+      e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),
+      e("Taux de conversion", "Q2604926", "https://fr.wikipedia.org/wiki/Taux_de_conversion"),
+    ],
+    mentions: [
+      { name: "Suivi des conversions", sameAs: [] },
+      { name: "Google Tag Assistant", sameAs: [] },
+      { name: "Rapport sur les termes de recherche", sameAs: [] },
+      e("Mot clé", "Q1128340", "https://fr.wikipedia.org/wiki/Mot_cl%C3%A9"),
+      e("Coût par clic", "Q29778", "https://fr.wikipedia.org/wiki/Co%C3%BBt_par_clic"),
+      e("Google", "Q95", "https://fr.wikipedia.org/wiki/Google"),
+    ],
+  },
   C01: {
     about: [
       e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),

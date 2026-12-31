@@ -49,7 +49,7 @@ function articleDates(p: SitePage) {
 }
 
 /** Titre du HowTo des pages qui contiennent des étapes. */
-const HOWTO: Record<string, string> = { H03: "Un projet SEO ou Google Ads en cinq étapes", "R-A01": "Ajouter une carte dans Google Ads depuis la Tunisie", C01: "Vérifier ce que Google Ads compte comme conversion" };
+const HOWTO: Record<string, string> = { H03: "Un projet SEO ou Google Ads en cinq étapes", "R-A01": "Ajouter une carte dans Google Ads depuis la Tunisie", C01: "Vérifier ce que Google Ads compte comme conversion", "R-A05": "Vérifier un compte Google Ads sans conversion" };
 
 /** Type principal = 1er type du StructuredDataProfile seovoc (colonne « schema »). */
 function mainEntity(p: SitePage) {

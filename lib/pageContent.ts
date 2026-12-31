@@ -39,6 +39,401 @@ export type PageContent = {
 const MARKER = /\[À (COMPLÉTER|CONFIRMER)[^\]]*\]/g;
 
 export const CONTENT: Record<string, PageContent> = {
+  // ───────── R-A05 · Google Ads sans conversion ─────────
+  "R-A05": {
+    "published": "2026-12-30",
+    "meta": "Google Ads sans conversion : 183 clics et 0 demande en décembre sur un compte réel. Calcul du hasard, action muette, page, recherches : l'ordre des contrôles.",
+    "answer": "Quand Google Ads dépense sans convertir, vérifiez quatre causes dans cet ordre : trop peu de clics pour juger, une action mal comptée, une page où le visiteur ne peut rien demander, des recherches éloignées de votre offre. Sur le compte montré ici, décembre affiche 183 clics et 0 conversion.",
+    "sections": [
+      {
+        "id": "zero-conversion-en-un-mois-est-ce-normal",
+        "h2": "Zéro conversion en un mois, est-ce normal ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un mois à zéro est normal quand le compte reçoit peu de clics. Celui-ci appartient à un fabricant de mobilier pour magasins, que je garde anonyme. Quatre actions y comptent comme conversions : un formulaire envoyé, un clic sur le numéro de téléphone, un appel depuis l'annonce et un clic sur l'adresse e-mail."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/zero-conversion/capture-google-ads-decembre-2026.webp",
+            "alt": "Capture Google Ads du 1er au 29 décembre 2026 : 183 clics, 470,51 dollars dépensés, 0 conversion",
+            "width": 1293,
+            "height": 271,
+            "caption": "Tableau des campagnes Google Ads, du 1er au 29 décembre 2026. Montants en dollars. Noms des campagnes floutés pour préserver l'anonymat du client."
+          },
+          {
+            "type": "p",
+            "text": "Un mois plus tôt, avec une dépense un peu plus élevée, le même compte en affichait cinq :"
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/zero-conversion/capture-google-ads-novembre-2026.webp",
+            "alt": "Capture Google Ads du 1er au 30 novembre 2026 : 219 clics, 560,76 dollars dépensés, 5 conversions",
+            "width": 1293,
+            "height": 271,
+            "caption": "Tableau des campagnes Google Ads, du 1er au 30 novembre 2026. Montants en dollars. Noms des campagnes floutés pour préserver l'anonymat du client."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Mois 2026",
+              "Clics",
+              "Dépense",
+              "Conversions"
+            ],
+            "rows": [
+              [
+                "Mai",
+                "210",
+                "569 $",
+                "2"
+              ],
+              [
+                "Juin",
+                "150",
+                "616 $",
+                "3"
+              ],
+              [
+                "Juillet",
+                "125",
+                "508 $",
+                "2"
+              ],
+              [
+                "Août",
+                "305",
+                "603 $",
+                "3"
+              ],
+              [
+                "Septembre",
+                "301",
+                "581 $",
+                "2"
+              ],
+              [
+                "Octobre (12 jours de diffusion)",
+                "82",
+                "217 $",
+                "0"
+              ],
+              [
+                "Novembre",
+                "219",
+                "561 $",
+                "5"
+              ],
+              [
+                "Décembre (jusqu'au 29)",
+                "183",
+                "471 $",
+                "0"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "De mai à novembre, ce compte obtient 17 conversions pour 1 392 clics, soit une pour 82 clics. À ce rythme, 183 clics donnent zéro conversion environ une fois sur dix, par simple hasard. Décembre seul ne suffit donc pas à conclure. La fin d'année peut aussi jouer, mais le compte ne diffusait pas en décembre 2025 : je ne peux pas comparer."
+          }
+        ]
+      },
+      {
+        "id": "combien-de-clics-faut-il-pour-s-inquiete",
+        "h2": "Combien de clics faut-il pour s'inquiéter ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le seuil dépend de votre taux de conversion habituel, c'est-à-dire la part des clics qui deviennent une demande. Le tableau donne le nombre de clics à partir duquel le hasard seul donnerait zéro moins d'une fois sur vingt, si votre taux n'a pas changé."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Taux de conversion habituel",
+              "Clics sans conversion avant de s'inquiéter"
+            ],
+            "rows": [
+              [
+                "0,5 %",
+                "598"
+              ],
+              [
+                "1 %",
+                "299"
+              ],
+              [
+                "1,2 % (ce compte)",
+                "245"
+              ],
+              [
+                "2 %",
+                "149"
+              ],
+              [
+                "3 %",
+                "99"
+              ],
+              [
+                "5 %",
+                "59"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pour un taux absent du tableau, divisez 300 par votre taux en pourcentage : à 2 %, cela donne 150 clics. Comptez les clics depuis la dernière conversion, pas depuis le début du mois. Ici, 219 clics ont suivi celle du 24 novembre. Au rythme de décembre, 245 clics demandent environ 39 jours et 630 $ depuis la dernière conversion."
+          },
+          {
+            "type": "p",
+            "text": "Ce seuil déclenche une vérification, pas l'arrêt des campagnes. Sur plusieurs mois, il se déclenchera parfois à tort. Du 8 septembre au 3 novembre, le même compte a reçu 328 clics sans une seule conversion, avec une pause de diffusion en octobre. Le seuil était dépassé. Novembre a pourtant donné cinq formulaires."
+          },
+          {
+            "type": "p",
+            "text": "Attendez aussi quelques jours avant de juger une période récente. Google rattache la conversion à la date du clic : une demande envoyée demain peut encore s'ajouter à la semaine dernière."
+          },
+          {
+            "type": "link",
+            "text": "Aide Google Ads : résoudre les problèmes de suivi des conversions",
+            "href": "https://support.google.com/google-ads/answer/12674892?hl=fr"
+          }
+        ]
+      },
+      {
+        "id": "quelle-action-a-cesse-de-compter",
+        "h2": "Quelle action a cessé de compter ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le détail par action montre une panne possible que le total cache. J'ai séparé les conversions de ce compte autour du 27 août, date de la dernière conversion par téléphone."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/zero-conversion/conversions-par-action-2026.svg",
+            "alt": "Graphique : conversions par type d'action avant et après le 27 août 2026. Téléphone : 7 puis 0. Formulaires : 1 puis 7. Clics e-mail : 2 puis 0",
+            "width": 960,
+            "height": 400,
+            "caption": "Données Google Ads du compte, du 1er mai au 29 décembre 2026, relevé du 30 décembre."
+          },
+          {
+            "type": "p",
+            "text": "Les actions liées au téléphone passent de 7 pour 745 clics à 0 pour 830 clics. Six étaient des clics sur le numéro du site, une était un appel depuis l'annonce. Si le rythme n'avait pas changé, le hasard placerait les sept dans la première période moins d'une fois sur cent. Ce calcul vient après coup, sur une date choisie parce qu'elle est la dernière : il désigne une piste, il ne prouve pas la panne. Dans le même temps, les formulaires passent de 1 à 7 : les visiteurs ont pu changer de moyen de contact."
+          },
+          {
+            "type": "p",
+            "text": "Le 30 décembre, les deux actions sont actives, le numéro est cliquable sur le site et sa balise vise la bonne action. Je n'ai donc pas encore la cause. Il reste à cliquer sur le numéro en mode test, puis à demander au client si le téléphone sonne toujours. Pour les appels depuis l'annonce, contrôlez aussi la durée minimale : un appel plus court que ce réglage n'est pas compté."
+          },
+          {
+            "type": "p",
+            "text": "Un total à zéro peut aussi venir d'un réglage. Google Ads distingue deux colonnes. « Conversions » compte les actions principales, celles que Google utilise pour fixer vos enchères. « Toutes les conversions » ajoute les autres. Si la seconde n'est pas vide, regardez quelle action est classée « secondaire » : vos demandes peuvent s'y trouver. Ici, les deux colonnes sont identiques."
+          },
+          {
+            "type": "link",
+            "text": "Aide Google Ads : la colonne « Toutes les conversions »",
+            "href": "https://support.google.com/google-ads/answer/3419678?hl=fr"
+          },
+          {
+            "type": "p",
+            "text": "Le problème inverse existe aussi : une colonne pleine de fausses conversions."
+          },
+          {
+            "type": "link",
+            "text": "Étude de cas : 301 conversions affichées, 34 formulaires",
+            "href": "/etudes-de-cas/conversions-faussees-google-ads/"
+          }
+        ]
+      },
+      {
+        "id": "la-page-permet-elle-de-vous-contacter",
+        "h2": "La page permet-elle de vous contacter ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une page sans formulaire demande un effort de plus au visiteur : il doit en chercher un ailleurs. Sur ce compte, la première page de destination, c'est-à-dire la page ouverte après le clic, est un catalogue : elle affiche un numéro de téléphone, mais aucun formulaire de demande."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Page ouverte après le clic",
+              "Formulaire de demande",
+              "Clics",
+              "Dépense",
+              "Conversions"
+            ],
+            "rows": [
+              [
+                "Catalogue A",
+                "Non",
+                "579",
+                "1 443 $",
+                "3"
+              ],
+              [
+                "Contact",
+                "Oui",
+                "302",
+                "975 $",
+                "6"
+              ],
+              [
+                "Tous les produits",
+                "Non",
+                "276",
+                "760 $",
+                "2"
+              ],
+              [
+                "Catalogue B",
+                "Non",
+                "196",
+                "472 $",
+                "2"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ces quatre pages reçoivent le plus de clics. Les autres totalisent 3 conversions, et l'appel passé depuis l'annonce n'est rattaché à aucune page. La page Contact obtient deux fois plus de conversions que le catalogue A, avec presque deux fois moins de clics."
+          },
+          {
+            "type": "p",
+            "text": "L'écart est fragile. Il repose sur neuf conversions, et trois des six de la page Contact viennent du téléphone, pas du formulaire. Cinq des huit formulaires du compte ont même été envoyés par des visiteurs arrivés sur une page qui n'en a pas. Les pages ne reçoivent pas non plus les mêmes recherches."
+          },
+          {
+            "type": "p",
+            "text": "Un formulaire court sur la page qui présente l'offre est donc un test à faire, pas une solution prouvée. Je le préfère à l'envoi de tout le trafic vers la page Contact, où le visiteur ne voit pas l'offre avant de demander."
+          }
+        ]
+      },
+      {
+        "id": "vos-mots-cles-attirent-ils-les-bonnes-pe",
+        "h2": "Vos mots-clés attirent-ils les bonnes personnes ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le rapport sur les termes de recherche montre ce que les gens ont tapé avant de cliquer. En décembre, un clic de ce compte venait d'une recherche de mobilier d'occasion. Le client, lui, fabrique du neuf. Ce type de recherche se bloque avec un mot-clé à exclure."
+          },
+          {
+            "type": "p",
+            "text": "Ce rapport est incomplet : Google retire les recherches trop rares, pour des raisons de confidentialité. Ne concluez pas sur les seuls termes visibles. Et demandez avant d'exclure : une recherche qui semble venir d'un particulier peut être une vente pour l'entreprise."
+          },
+          {
+            "type": "link",
+            "text": "Aide Google Ads : le rapport sur les termes de recherche",
+            "href": "https://support.google.com/google-ads/answer/2472708?hl=fr"
+          }
+        ]
+      },
+      {
+        "id": "faut-il-payer-ses-clics-moins-cher",
+        "h2": "Faut-il payer ses clics moins cher ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un clic moins cher ne donne pas forcément une demande moins chère. Début août, le prix du clic a été plafonné sur ce compte. Voici les deux périodes :"
+          },
+          {
+            "type": "table",
+            "head": [
+              "Période 2026",
+              "Prix moyen du clic",
+              "Taux de conversion",
+              "Coût par conversion"
+            ],
+            "rows": [
+              [
+                "Mai à juillet",
+                "3,49 $",
+                "1,4 %",
+                "242 $"
+              ],
+              [
+                "Août au 29 décembre",
+                "2,23 $",
+                "0,9 %",
+                "243 $"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le clic coûte 36 % de moins, et le coût par conversion affiché est presque identique. Il repose toutefois sur 7 et 10 conversions. Si le téléphone n'est plus compté depuis fin août, le vrai coût de la seconde période est plus bas. Je ne tranche donc pas."
+          },
+          {
+            "type": "p",
+            "text": "Laisser Google fixer les enchères selon les conversions est l'autre option. Avec environ deux conversions par mois, je ne le fais pas ici : le système aurait trop peu d'exemples pour apprendre. La limite de mon choix est connue : la stratégie « Maximiser les clics » cherche des clics, pas des demandes."
+          }
+        ]
+      },
+      {
+        "id": "dans-quel-ordre-verifier-votre-compte",
+        "h2": "Dans quel ordre vérifier votre compte ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La vérification tient en six étapes, sans rien modifier dans le compte."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Comptez les clics",
+                "text": "Partez de la dernière conversion et comparez avec le tableau des seuils."
+              },
+              {
+                "title": "Comparez les deux colonnes",
+                "text": "Affichez « Conversions » et « Toutes les conversions » côte à côte."
+              },
+              {
+                "title": "Séparez les actions",
+                "text": "Ouvrez « Segmenter », puis « Conversions », puis « Action de conversion », et cherchez celle qui s'est arrêtée."
+              },
+              {
+                "title": "Testez chaque action",
+                "text": "Envoyez un formulaire et cliquez sur le numéro avec Google Tag Assistant, l'outil de contrôle des balises. Prévenez la personne qui reçoit les demandes."
+              },
+              {
+                "title": "Ouvrez vos pages",
+                "text": "Sur un téléphone, vérifiez que chaque page de destination permet d'envoyer une demande."
+              },
+              {
+                "title": "Lisez les recherches",
+                "text": "Notez celles qui sortent de votre offre, puis validez la liste avec la personne qui vend."
+              }
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Si les six contrôles sont bons et que le seuil est dépassé, regardez l'offre elle-même : le prix, le délai, la zone livrée. Google Ads ne corrige pas ces points."
+          },
+          {
+            "type": "link",
+            "text": "Consultant Google Ads en Tunisie",
+            "href": "/services/google-ads/"
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quel est un bon taux de conversion sur Google Ads ?",
+        "a": "Un bon taux de conversion est celui qui rend vos ventes rentables. Un compte à 1 % peut gagner de l'argent si chaque vente rapporte beaucoup, et un compte à 5 % peut en perdre. Comparez-vous d'abord à vos propres mois précédents."
+      },
+      {
+        "q": "Combien de temps attendre avant d'arrêter une campagne ?",
+        "a": "Raisonnez en clics, pas en jours. Avec un taux habituel de 1 %, il faut environ 300 clics sans conversion avant de soupçonner un problème. Vérifiez alors le suivi avant d'arrêter quoi que ce soit."
+      },
+      {
+        "q": "Google Ads est-il rentable avec un petit budget ?",
+        "a": "La réponse dépend de votre marge. Sur ce compte, une conversion coûte 243 $ en moyenne depuis mai. C'est rentable seulement si le bénéfice d'une vente couvre le coût de toutes les demandes nécessaires pour la signer."
+      }
+    ],
+    "cta": {
+      "title": "Votre compte Google Ads affiche zéro ?",
+      "text": "Le diagnostic de 30 minutes est gratuit. Nous cherchons ensemble si votre zéro vient du hasard, du suivi, de la page ou des recherches, et je vous envoie un compte rendu écrit sous 48 heures.",
+      "label": "Réserver un diagnostic"
+    }
+  },
+  // ───────── fin R-A05 ─────────
   // ───────── C01 · Étude de cas : conversions Google Ads faussées ─────────
   "C01": {
     "published": "2026-12-30",

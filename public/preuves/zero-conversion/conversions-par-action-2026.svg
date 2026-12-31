@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" font-family="Inter, system-ui, sans-serif"><title>Conversions par type d’action, avant et après le 27 août 2026</title>
+<rect width="960" height="400" fill="#232323"/>
+<text x="40" y="46" fill="#efefef" font-size="19" font-weight="700">Conversions par type d’action, avant et après le 27 août 2026</text>
+<rect x="40" y="66" width="14" height="14" fill="#8a8a8a"/><text x="62" y="78" fill="#b4b4b4" font-size="14">1er mai au 27 août (745 clics)</text>
+<rect x="330" y="66" width="14" height="14" fill="#ffc83d"/><text x="352" y="78" fill="#b4b4b4" font-size="14">28 août au 29 décembre (830 clics)</text>
+<text x="40" y="150" fill="#efefef" font-size="17">Téléphone</text>
+<rect x="190" y="112" width="665" height="26" fill="#8a8a8a"/><text x="867" y="131" fill="#efefef" font-size="17" font-weight="700">7</text>
+<rect x="190" y="144" width="3" height="26" fill="#ffc83d"/><text x="205" y="163" fill="#efefef" font-size="17" font-weight="700">0</text>
+<text x="40" y="238" fill="#efefef" font-size="17">Formulaires</text>
+<rect x="190" y="200" width="95" height="26" fill="#8a8a8a"/><text x="297" y="219" fill="#efefef" font-size="17" font-weight="700">1</text>
+<rect x="190" y="232" width="665" height="26" fill="#ffc83d"/><text x="867" y="251" fill="#efefef" font-size="17" font-weight="700">7</text>
+<text x="40" y="326" fill="#efefef" font-size="17">Clics e-mail</text>
+<rect x="190" y="288" width="190" height="26" fill="#8a8a8a"/><text x="392" y="307" fill="#efefef" font-size="17" font-weight="700">2</text>
+<rect x="190" y="320" width="3" height="26" fill="#ffc83d"/><text x="205" y="339" fill="#efefef" font-size="17" font-weight="700">0</text>
+<text x="40" y="384" fill="#b4b4b4" font-size="13">Les actions « téléphone » regroupent les clics sur le numéro du site et les appels depuis l’annonce.</text></svg>
