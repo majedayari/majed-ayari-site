@@ -36,6 +36,21 @@ function aboutOf(about: string) {
 
 const imageOf = (p: SitePage) => ({ "@type": "ImageObject", url: abs(ogImage(p.url)), width: 1200, height: 630 });
 
+/** Article rédigé : about et mentions vérifiés (lib/serviceEntities.ts), sinon l'entité de la structure. */
+function articleEntities(p: SitePage, about: ReturnType<typeof aboutOf>) {
+  const linked = isPublished(p) ? SERVICE_ENTITIES[p.id] : undefined;
+  const node = (x: LinkedEntity) => ({ "@type": "Thing", name: x.name, ...(x.sameAs.length && { sameAs: x.sameAs }) });
+  return linked ? { about: linked.about.map(node), mentions: linked.mentions.map(node) } : about && { about };
+}
+
+function articleDates(p: SitePage) {
+  const content = getContent(p.id);
+  return content?.published && isPublished(p) ? { datePublished: content.published, dateModified: content.published, description: content.meta } : {};
+}
+
+/** Titre du HowTo des pages qui contiennent des étapes. */
+const HOWTO: Record<string, string> = { H03: "Un projet SEO ou Google Ads en cinq étapes", "R-A01": "Ajouter une carte dans Google Ads depuis la Tunisie" };
+
 /** Type principal = 1er type du StructuredDataProfile seovoc (colonne « schema »). */
 function mainEntity(p: SitePage) {
   const type = p.schema.split(/[\s+;(]/)[0];
@@ -65,7 +80,7 @@ function mainEntity(p: SitePage) {
               description: cs.summary,
               about: [{ "@type": "Organization", name: cs.client, url: cs.clientUrl }, ...(about ? [about] : [])],
             }
-          : about && { about }),
+          : { ...articleEntities(p, about), ...articleDates(p) }),
       };
     }
     case "ProfilePage":
@@ -93,7 +108,7 @@ export function pageJsonLd(p: SitePage) {
   const isPageType = ["WebPage", "ProfilePage", "CollectionPage", "ContactPage"].includes(main["@type"]);
   const about = aboutOf(p.about);
   const linked = isPublished(p) ? SERVICE_ENTITIES[p.id] : undefined;
-  const toThing = (x: LinkedEntity) => ({ "@type": "Thing", name: x.name, sameAs: x.sameAs });
+  const toThing = (x: LinkedEntity) => ({ "@type": "Thing", name: x.name, ...(x.sameAs.length && { sameAs: x.sameAs }) });
   const pageProps = {
     url: abs(p.url),
     inLanguage: "fr",
@@ -110,12 +125,12 @@ export function pageJsonLd(p: SitePage) {
     "@graph": [
       ...(isPageType ? [{ ...pageProps, ...main, ...(p.id === "H04" && isPublished(p) && { mainEntity: { "@id": `${abs(p.url)}#catalogue` } }) }] : [{ "@type": "WebPage", "@id": `${abs(p.url)}#webpage`, name: p.h1, mainEntity: { "@id": `${abs(p.url)}#main` }, ...pageProps }, main]),
       ...(p.id === "H04" && isPublished(p) ? [offerCatalog()] : []),
-      ...(content && isPublished(p) && p.id === "H03"
+      ...(content && isPublished(p) && HOWTO[p.id]
         ? [
             {
               "@type": "HowTo",
               "@id": `${abs(p.url)}#howto`,
-              name: "Un projet SEO ou Google Ads en cinq étapes",
+              name: HOWTO[p.id],
               step: content.sections
                 .flatMap((sec) => sec.blocks)
                 .flatMap((b) => (b.type === "steps" ? b.items : []))

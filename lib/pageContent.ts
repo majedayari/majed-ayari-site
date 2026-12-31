@@ -27,6 +27,8 @@ export type Section = {
 export type PageContent = {
   /** Méta description de la page (160 caractères au plus). Absente : la réponse directe est utilisée. */
   meta?: string;
+  /** Date de publication (AAAA-MM-JJ) d'un article : affichée avec l'auteur et reprise dans le JSON-LD. */
+  published?: string;
   /** Réponse directe sous le H1 (snippet / citation IA). */
   answer: string;
   sections: Section[];
@@ -37,6 +39,388 @@ export type PageContent = {
 const MARKER = /\[À (COMPLÉTER|CONFIRMER)[^\]]*\]/g;
 
 export const CONTENT: Record<string, PageContent> = {
+  // ───────── R-A01 · Payer Google Ads depuis la Tunisie ─────────
+  "R-A01": {
+    "published": "2026-12-30",
+    "meta": "Payer Google Ads depuis la Tunisie : plafonds de la Banque Centrale, carte technologique, cartes prépayées refusées par Google, points à vérifier.",
+    "answer": "Payer Google Ads depuis la Tunisie demande une carte internationale que Google accepte. La Banque Centrale de Tunisie plafonne la carte technologique à 1 000 DT par an pour un particulier et à 10 000 DT pour une société. Google refuse les cartes prépayées : demandez à votre banque si la sienne en est une. Les règles citées ici viennent des circulaires de la Banque Centrale (BCT) et de l'aide Google Ads réglée sur le pays « Tunisie », consultées le 30 décembre 2026. Votre banque peut poser ses propres conditions. Faites-les confirmer avant de lancer une campagne.",
+    "sections": [
+      {
+        "id": "quel-est-le-plafond-de-la-carte-technolo",
+        "h2": "Quel est le plafond de la carte technologique ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le plafond de la carte technologique va de 1 000 à 100 000 DT par an, selon votre statut. La Banque Centrale de Tunisie fixe cette allocation annuelle, et votre banque délivre la carte."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Titulaire",
+              "Allocation annuelle maximale",
+              "Moyenne par mois",
+              "Condition principale"
+            ],
+            "rows": [
+              [
+                "Particulier",
+                "1 000 DT",
+                "83 DT",
+                "Nationalité tunisienne, résidence en Tunisie, diplôme au moins équivalent au bac"
+              ],
+              [
+                "Société résidente",
+                "10 000 DT",
+                "833 DT",
+                "Demande auprès de la banque"
+              ],
+              [
+                "Startup labellisée",
+                "100 000 DT",
+                "8 333 DT",
+                "Décision de label en cours de validité"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "L'allocation vaut pour une année civile. Elle couvre toutes vos dépenses autorisées, pas seulement Google. Un hébergement ou une licence de logiciel payés avec la même carte réduisent ce qui reste pour la publicité en ligne."
+          },
+          {
+            "type": "p",
+            "text": "Avant 2019, la carte des sociétés était réservée à quelques secteurs, comme l'informatique ou le conseil. Cette condition a disparu le 30 janvier 2019 : la circulaire 2019-02 parle de « toute société résidente »."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/payer-google-ads/circulaire-bct-2019-02-article-14.png",
+            "alt": "Extrait de la circulaire BCT 2019-02 : la société résidente obtient 10 000 DT par an, 100 000 DT avec le label Startup",
+            "width": 1182,
+            "height": 933,
+            "caption": "Article 14 (nouveau), circulaire BCT 2019-02 du 30 janvier 2019."
+          },
+          {
+            "type": "link",
+            "text": "Lire la circulaire BCT 2019-02",
+            "href": "https://www.bct.gov.tn/bct/siteprod/documents/Cir_2019_02_fr.pdf"
+          },
+          {
+            "type": "p",
+            "text": "Vous travaillez en entreprise individuelle ? Le texte parle de « société ». Demandez à votre banque quel plafond elle applique à votre cas."
+          }
+        ]
+      },
+      {
+        "id": "la-publicite-fait-elle-partie-des-depens",
+        "h2": "La publicité fait-elle partie des dépenses autorisées ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La publicité figure dans la liste des dépenses autorisées par la circulaire BCT 2016-09, à côté de l'hébergement, des abonnements et des licences de logiciel. Le texte vise les entreprises comme les particuliers."
+          },
+          {
+            "type": "p",
+            "text": "Trois obligations accompagnent la carte :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Fournir à la banque une facture pour chaque paiement.",
+              "Signer un engagement sur l'honneur : une seule allocation, dans une seule banque.",
+              "Renouveler l'allocation chaque année, par écrit, avec la déclaration fiscale visée par l'administration."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le renouvellement mérite une date dans votre agenda. La banque peut accepter en début d'année la déclaration de l'année d'avant, mais la nouvelle doit arriver au plus tard le 15 juillet. Passé ce délai, elle suspend l'allocation, et vos annonces perdent leur moyen de paiement. Pensez aussi au 1er janvier : Google débite la carte le premier du mois, et ce débit peut échouer si l'allocation n'est pas encore renouvelée."
+          },
+          {
+            "type": "link",
+            "text": "Lire la circulaire BCT 2016-09",
+            "href": "https://www.bct.gov.tn/bct/siteprod/documents/Cir_2016_09_fr.pdf"
+          }
+        ]
+      },
+      {
+        "id": "google-ads-accepte-t-il-la-carte-technol",
+        "h2": "Google Ads accepte-t-il la carte technologique ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Google Ads accepte les cartes de débit et de crédit Visa ou Mastercard, mais pas les cartes prépayées en post-paiement. Une carte technologique prépayée se heurte donc à cette règle."
+          },
+          {
+            "type": "p",
+            "text": "Google Ads propose seulement deux réglages aux comptes tunisiens. Le premier est le post-paiement : vos annonces passent, puis Google débite la carte. Le second est la facturation mensuelle, réservée aux gros budgets."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/payer-google-ads/google-ads-parametres-paiement-tunisie.png",
+            "alt": "Aide Google Ads réglée sur la Tunisie : deux paramètres de paiement, le post-paiement et la facturation mensuelle",
+            "width": 1600,
+            "height": 1004,
+            "caption": "Aide Google Ads, pays « Tunisie », relevé du 30 décembre 2026."
+          },
+          {
+            "type": "link",
+            "text": "Voir les paramètres de paiement dans l'aide Google Ads",
+            "href": "https://support.google.com/google-ads/answer/2375432?hl=fr"
+          },
+          {
+            "type": "p",
+            "text": "Le prépaiement, qui consiste à charger le compte avant la diffusion, n'est pas ouvert. La Tunisie figure dans la liste des pays où il est indisponible. Une carte prépayée n'a donc pas d'autre entrée dans un compte Google Ads tunisien."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/payer-google-ads/google-ads-prepaiement-indisponible-tunisie.png",
+            "alt": "Liste de Google des pays sans prépaiement, avec la Tunisie encadrée",
+            "width": 1600,
+            "height": 810,
+            "caption": "Pays où le prépaiement n'est pas disponible, aide Google Ads. Liste abrégée pour l'affichage."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/payer-google-ads/google-ads-carte-prepayee-refusee-tunisie.png",
+            "alt": "Remarque de Google : les cartes prépayées ne sont pas acceptées pour le post-paiement",
+            "width": 1600,
+            "height": 350,
+            "caption": "Règle de Google sur les cartes prépayées, aide Google Ads."
+          },
+          {
+            "type": "link",
+            "text": "Voir les modes de paiement dans l'aide Google Ads",
+            "href": "https://support.google.com/google-ads/answer/2375433?hl=fr"
+          },
+          {
+            "type": "p",
+            "text": "Certaines cartes technologiques sont bien prépayées. BTK Bank présente la sienne comme « une carte internationale prépayée et rechargeable »."
+          },
+          {
+            "type": "link",
+            "text": "Voir la carte technologique de BTK Bank",
+            "href": "https://www.btkbank.com/site/fr/article.php?id_article=190"
+          },
+          {
+            "type": "p",
+            "text": "Un annonceur tunisien décrivait déjà ce refus en décembre 2019 sur le forum d'aide de Google. Quatre-vingts personnes ont signalé la même question, et la discussion a été fermée sans réponse."
+          },
+          {
+            "type": "link",
+            "text": "Lire la discussion sur le forum Google Ads",
+            "href": "https://support.google.com/google-ads/thread/22570206?hl=fr"
+          },
+          {
+            "type": "p",
+            "text": "Cet article ne dit pas quelles cartes passent aujourd'hui : aucune n'a été testée pour l'écrire. Posez la question à votre banque."
+          }
+        ]
+      },
+      {
+        "id": "que-demander-a-la-banque-avant-de-comman",
+        "h2": "Que demander à la banque avant de commander la carte ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Demandez d'abord à la banque si la carte est prépayée. La réponse décide du reste."
+          },
+          {
+            "type": "list",
+            "items": [
+              "La carte est-elle enregistrée comme carte prépayée, de débit ou de crédit ?",
+              "Le paiement à Google Ads est-il autorisé, y compris les débits automatiques ?",
+              "Quel est le montant maximal par opération ?",
+              "Quels frais s'ajoutent : cotisation, recharge, conversion en devises ?",
+              "Quels documents faut-il fournir, et à quelle date renouveler ?"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Demandez une réponse écrite. Si la carte est prépayée, voyez avec la banque si votre situation donne droit à une autre carte internationale, de débit ou de crédit, utilisable légalement pour la publicité. Une carte liée à un compte en devises est une piste à lui soumettre. Le virement sur facture, décrit plus bas, ne convient qu'aux entreprises qui dépensent déjà beaucoup sur Google Ads."
+          }
+        ]
+      },
+      {
+        "id": "comment-ajouter-la-carte-dans-google-ads",
+        "h2": "Comment ajouter la carte dans Google Ads ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La carte s'ajoute à la création du compte Google Ads, sur la page des informations de facturation. Vérifiez trois choix avant de valider : le pays, la devise et le fuseau horaire."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Choisissez la Tunisie comme pays de facturation si votre entreprise y est établie",
+                "text": "Ce pays détermine les options de paiement."
+              },
+              {
+                "title": "Choisissez la devise parmi celles que Google propose",
+                "text": "Elle ne se modifie plus ensuite, comme le fuseau horaire : en changer oblige à ouvrir un autre compte."
+              },
+              {
+                "title": "Vérifiez le profil de paiement créé par Google : type « Organisation » ou « Particulier », nom légal et adresse",
+                "text": ""
+              },
+              {
+                "title": "Ajoutez la carte, puis envoyez",
+                "text": ""
+              },
+              {
+                "title": "Prévoyez une retenue temporaire sur la carte",
+                "text": "Google indique qu'elle disparaît en général au bout d'une semaine."
+              }
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Google débite ensuite la carte le premier jour du mois, ou plus tôt si vos dépenses atteignent le seuil de paiement du compte. Ce seuil augmente chaque fois que vous l'atteignez avant la fin du mois, sans courriel ni notification. Consultez-le dans Facturation, puis Récapitulatif, et gardez une provision supérieure."
+          },
+          {
+            "type": "p",
+            "text": "Fixez aussi le budget de vos campagnes à partir du plafond. Une société qui réserve toute son allocation à Google Ads dispose de 833 DT par mois en moyenne."
+          },
+          {
+            "type": "link",
+            "text": "Voir comment je calcule un budget Google Ads",
+            "href": "/services/google-ads/"
+          }
+        ]
+      },
+      {
+        "id": "que-faire-si-google-ads-affiche-un-paiem",
+        "h2": "Que faire si Google Ads affiche un paiement refusé ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un paiement refusé se règle avec votre banque, sauf si la carte est prépayée. Dans ce cas, la règle vient de Google et il faut une autre carte. Pour les autres refus, Google précise que la décision vient de la banque et que son assistance ne peut pas intervenir. Le motif, s'il est connu, s'affiche dans Facturation, puis Récapitulatif."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Motif affiché",
+              "Ce que vous vérifiez"
+            ],
+            "rows": [
+              [
+                "Fonds insuffisants",
+                "Le solde de la carte et le reste de votre allocation annuelle"
+              ],
+              [
+                "Limite dépassée",
+                "Le montant maximal par opération"
+              ],
+              [
+                "Paiement en ligne ou à l'étranger non permis",
+                "L'autorisation donnée par la banque"
+              ],
+              [
+                "Carte expirée",
+                "La date de validité et le renouvellement annuel"
+              ],
+              [
+                "Numéro ou cryptogramme incorrect",
+                "La saisie dans Google Ads"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Une fois la cause traitée, ouvrez Facturation, Paramètres, puis Modes de paiement. Cliquez sur « Corriger » à côté de la carte, sur « Réessayer », puis sur « Payer maintenant »."
+          },
+          {
+            "type": "link",
+            "text": "Voir l'aide Google Ads sur les paiements refusés",
+            "href": "https://support.google.com/google-ads/answer/15678710?hl=fr"
+          },
+          {
+            "type": "p",
+            "text": "N'utilisez pas la carte technologique d'un proche. Elle est nominative, et son titulaire s'est engagé par écrit à la réserver aux dépenses prévues par la circulaire."
+          }
+        ]
+      },
+      {
+        "id": "comment-payer-plus-que-le-plafond",
+        "h2": "Comment payer plus que le plafond ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Dépasser le plafond de la carte demande une autorisation de la Banque Centrale de Tunisie. Les particuliers comme les sociétés peuvent la demander, s'ils justifient leur besoin et obtiennent l'avis favorable du ministère chargé des technologies de la communication."
+          },
+          {
+            "type": "p",
+            "text": "Depuis le 1er janvier 2026, la demande se dépose uniquement en ligne, sur la plateforme exop.bct.gov.tn. Une autorisation de transfert non utilisée dans les deux mois devient nulle."
+          },
+          {
+            "type": "link",
+            "text": "Lire la circulaire BCT 2025-12 sur les demandes en ligne",
+            "href": "https://www.bct.gov.tn/bct/siteprod/documents/Cir_2025_12_fr.pdf"
+          },
+          {
+            "type": "p",
+            "text": "Le label Startup relève aussi le plafond : la startup labellisée obtient 100 000 DT par an au lieu de 10 000 DT."
+          }
+        ]
+      },
+      {
+        "id": "peut-on-payer-google-ads-par-virement-sa",
+        "h2": "Peut-on payer Google Ads par virement, sans la carte ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La réglementation tunisienne prévoit le virement pour la publicité, et les plafonds ci-dessus ne concernent que la carte. La circulaire 2016-09 demande un contrat, une facture ou une pièce équivalente. Demandez à votre banque si elle l'accepte pour Google et quels documents elle attend."
+          },
+          {
+            "type": "p",
+            "text": "Côté Google, le virement passe par la facturation mensuelle. Google vous ouvre une ligne de crédit, envoie une facture chaque mois, et les moyens de règlement dépendent du pays. Google examine l'historique de crédit de l'entreprise et demande notamment :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Être immatriculé depuis au moins un an.",
+              "Avoir un compte Google Ads actif et en règle depuis six mois.",
+              "Avoir dépensé au moins 5 000 $ par mois pendant trois des douze derniers mois, un montant qui peut varier selon le pays."
+            ]
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/payer-google-ads/google-ads-facturation-mensuelle-tunisie.png",
+            "alt": "Conditions de la facturation mensuelle Google Ads : 5 000 dollars par mois pendant trois mois",
+            "width": 1600,
+            "height": 812,
+            "caption": "Conditions de la facturation mensuelle, aide Google Ads, pays « Tunisie »."
+          },
+          {
+            "type": "p",
+            "text": "Trois mois à 5 000 $ font 15 000 $, soit environ 47 000 DT à 3,15 DT le dollar (cours interbancaire de la BCT du 29 décembre 2026, arrondi). Une société limitée à 10 000 DT par an n'atteint pas ce niveau avec sa seule carte technologique. Une startup labellisée le peut, avec ses 100 000 DT, si Google accepte sa carte."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Une entreprise française a-t-elle besoin de la carte technologique ?",
+        "a": "Une entreprise établie en France n'a pas besoin de la carte technologique. Les plafonds de la BCT visent les résidents tunisiens. L'entreprise française paie Google directement, avec sa propre carte et dans la devise de son compte, même si son consultant travaille en Tunisie."
+      },
+      {
+        "q": "Peut-on avoir deux cartes technologiques dans deux banques ?",
+        "a": "Une seule allocation est permise par titulaire. L'engagement sur l'honneur certifie que vous n'en avez obtenu aucune autre dans une autre banque."
+      },
+      {
+        "q": "Les plafonds de la carte technologique ont-ils changé en 2026 ?",
+        "a": "Aucun texte modifiant ces plafonds n'a été trouvé au 30 décembre 2026. Les montants cités viennent des circulaires BCT de 2016 et de 2019. Vérifiez auprès de votre banque avant de bâtir un budget annuel."
+      },
+      {
+        "q": "Les honoraires du consultant passent-ils par la même carte ?",
+        "a": "Les honoraires et le budget publicitaire se paient séparément. Vous réglez Google directement, et vous gardez votre moyen de paiement. Mes honoraires se règlent à part, par virement bancaire."
+      }
+    ],
+    "cta": {
+      "title": "Vérifier votre budget avant de lancer",
+      "text": "Je suis Majed Ayari, consultant Google Ads en Tunisie. Pendant l'appel, je peux vous dire si votre plafond laisse un budget suffisant pour votre objectif, ou s'il vaut mieux commencer par le référencement naturel.",
+      "label": "Réserver un diagnostic gratuit de 30 minutes"
+    }
+  },
+  // ───────── fin R-A01 ─────────
   // ───────────────────────── S00 · Services (hub) (chaîne entités → écart → rédaction → humanizer/boileau, 14/10/2026) ─────────────────────────
   S00: {
     "answer": "Je m'appelle Majed Ayari. Je m'occupe de votre référencement sur Google (SEO), de votre présence dans les réponses de ChatGPT et des autres IA (GEO), de Google Ads, de Meta Ads, du suivi des conversions et de l'automatisation avec n8n. Je travaille depuis Hammamet (Tunisie), pour des entreprises en France, au Québec et en Tunisie. Les prix vont de 300 à 2 000 DT hors taxes. Le plus simple : un diagnostic de 30 minutes, puis un audit sur le sujet qui vous préoccupe le plus.",

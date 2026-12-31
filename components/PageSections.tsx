@@ -117,6 +117,14 @@ export function PageSections({ content }: { content: PageContent }) {
   return (
     <div className="max-w-4xl">
       <p className="answer"><Txt text={content.answer} /></p>
+      {content.published && (
+        <p className="mono mt-4 text-xs text-muted">
+          Par <a href="/a-propos/" rel="author" className="text-accent">Majed Ayari</a>, publié le{" "}
+          <time dateTime={content.published}>
+            {new Date(`${content.published}T12:00:00Z`).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}
+          </time>
+        </p>
+      )}
 
       {content.sections.map((s) => (
         <section key={s.id} aria-labelledby={s.id} className="mt-14">

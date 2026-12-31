@@ -1726,7 +1726,7 @@
    "status": "squelette",
    "tunisie": {
     "title": "Le cas propre à la Tunisie",
-    "text": "Ce problème de paiement ne concerne que les annonceurs établis en Tunisie ; une entreprise française qui me confie son compte paie directement Google en euros.",
+    "text": "Ce problème de paiement ne concerne que les annonceurs établis en Tunisie ; une entreprise française qui me confie son compte paie directement Google, dans la devise de son compte.",
     "query": "payer google ads tunisie",
     "link": "S30"
    }

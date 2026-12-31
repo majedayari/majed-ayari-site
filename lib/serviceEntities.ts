@@ -9,6 +9,22 @@ export type LinkedEntity = { name: string; sameAs: string[] };
 const e = (name: string, q: string, wiki: string): LinkedEntity => ({ name, sameAs: [`https://www.wikidata.org/wiki/${q}`, wiki] });
 
 export const SERVICE_ENTITIES: Record<string, { about: LinkedEntity[]; mentions: LinkedEntity[] }> = {
+  // Identifiants vérifiés dans l'API Wikidata le 30/12/2026. La carte technologique n'a pas de fiche : nom seul.
+  "R-A01": {
+    about: [
+      e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),
+      { name: "Carte technologique internationale", sameAs: [] },
+    ],
+    mentions: [
+      e("Banque centrale de Tunisie", "Q600137", "https://fr.wikipedia.org/wiki/Banque_centrale_de_Tunisie"),
+      e("Contrôle des changes", "Q634339", "https://fr.wikipedia.org/wiki/Contr%C3%B4le_des_changes"),
+      e("Carte de paiement", "Q1436963", "https://fr.wikipedia.org/wiki/Carte_de_paiement"),
+      e("Virement bancaire", "Q334501", "https://fr.wikipedia.org/wiki/Virement_bancaire"),
+      e("Publicité en ligne", "Q624902", "https://fr.wikipedia.org/wiki/Publicit%C3%A9_en_ligne"),
+      e("Google", "Q95", "https://fr.wikipedia.org/wiki/Google"),
+      e("Tunisie", "Q948", "https://fr.wikipedia.org/wiki/Tunisie"),
+    ],
+  },
   S10: {
     about: [
       e("Référencement", "Q1958286", "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rencement"),
