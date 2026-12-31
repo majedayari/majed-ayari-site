@@ -10,6 +10,7 @@ export const PUBLISHED = new Set<string>([
   "S20", // consultant GEO en Tunisie (rédigée le 24/12/2026, chaîne entités + HCU)
   "S30", // service Google Ads
   "S40", // service Meta Ads
+  "S50", // service Mesure des conversions (500 à 1 200 DT, prix confirmé par Majed le 31/12/2026)
   "S60", // service Automatisation IA
   "F02", // formation SEO (10 h en ligne, 800 DT)
   "H03", // méthode

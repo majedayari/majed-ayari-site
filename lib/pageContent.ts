@@ -1999,7 +1999,7 @@ export const CONTENT: Record<string, PageContent> = {
               [
                 "Suivi des conversions",
                 "Mise en place de la mesure : ce qui compte comme une vraie demande",
-                "600 à 1 600"
+                "500 à 1 200"
               ],
               [
                 "Automatisation n8n",
@@ -4884,7 +4884,7 @@ export const CONTENT: Record<string, PageContent> = {
               [
                 "Mise en place du suivi des conversions",
                 "Mesure des formulaires, appels et messages",
-                "600 à 1 600 DT",
+                "500 à 1 200 DT",
                 "Ponctuel"
               ],
               [
@@ -5418,357 +5418,339 @@ export const CONTENT: Record<string, PageContent> = {
       "label": "Réserver un diagnostic"
     }
   },
-  // ───────────────────────── S50 · Mesure des conversions (chaîne entités → écart → rédaction → humanizer/boileau, 14/10/2026) ─────────────────────────
+  // ───────── S50 · Suivi des conversions (seo-contentX, 31/12/2026 ; remplace le brouillon du 14/10/2026) ─────────
   S50: {
-    "answer": "Le suivi des conversions mesure ce que vos visiteurs font sur votre site (appel, formulaire, achat, rendez-vous) et le transmet à GA4, Google Ads et Meta. Le tracking server side envoie ces mesures depuis un serveur au lieu du navigateur. Il change le chemin des données vers chaque outil, et il ajoute un serveur à héberger. Je suis Majed Ayari. Je mets en place le suivi des conversions depuis Hammamet (Tunisie), pour des entreprises en France, au Québec et en Tunisie. Tarif : de 600 à 1 600 DT hors taxes.",
+    "meta": "Suivi des conversions en Tunisie : GA4, Google Tag Manager, Google Ads, Meta et CRM réglés pour compter vos vraies demandes. De 500 à 1 200 DT, devis écrit.",
+    "answer": "Je suis Majed Ayari, consultant en marketing digital à Hammamet. Je mets en place le suivi des conversions : je règle GA4, Google Ads et Meta Ads pour compter vos formulaires, appels et achats, puis je compare leurs chiffres à vos demandes reçues. La mise en place coûte 500 à 1 200 DT hors taxes.",
     "sections": [
       {
-        "id": "definition",
-        "h2": "Le tracking server side en clair",
+        "id": "que-comprend-la-mise-en-place-du-suivi",
+        "h2": "Que comprend la mise en place du suivi ?",
         "blocks": [
           {
             "type": "p",
-            "text": "Avec un suivi classique (client side), le navigateur du visiteur envoie lui-même les données à Google, à Meta et aux autres outils. Avec le server side, le navigateur envoie les données à un serveur, et c'est ce serveur qui les transmet aux outils. Ce serveur est en général un conteneur Google Tag Manager serveur, souvent placé sur un sous-domaine de votre site, ce qui en fait un suivi first-party (les données passent par votre propre domaine)."
+            "text": "La mise en place va de l'audit de votre suivi actuel jusqu'au lien avec votre CRM, le logiciel où vous suivez vos clients. Le devis retient les éléments utiles à votre site."
           },
           {
             "type": "table",
             "head": [
-              "",
-              "Suivi classique (client side)",
-              "Server side"
+              "Élément",
+              "Ce que je fais"
             ],
             "rows": [
               [
-                "Qui envoie les données aux outils",
-                "Le navigateur du visiteur",
-                "Votre serveur de suivi"
+                "Audit du suivi",
+                "Je relève ce que chaque outil compte aujourd'hui, les doublons et les actions oubliées"
               ],
               [
-                "Bloqueurs de publicité, cookies tiers, limites de Safari (ITP)",
-                "Les envois partent du navigateur, donc ils y sont exposés",
-                "Les envois partent de votre domaine ; l'exposition change, elle ne disparaît pas"
+                "Google Tag Manager",
+                "J'installe ou je nettoie le conteneur, l'outil qui déclenche les balises de mesure sur votre site"
               ],
               [
-                "Contrôle de ce qui part vers chaque outil",
-                "Limité",
-                "Possible : vous filtrez avant l'envoi"
+                "GA4",
+                "Je règle les événements clés, c'est-à-dire les actions importantes à compter"
               ],
               [
-                "Coût",
-                "Aucun serveur à héberger",
-                "Un serveur à héberger, en plus de la mise en place"
+                "Google Ads",
+                "Je pose les balises de conversion et je choisis celles qui servent à régler les enchères"
               ],
               [
-                "Complexité",
-                "Plus simple",
-                "Plus de pièces à configurer et à vérifier"
+                "Meta Ads",
+                "Pour vos publicités sur Facebook et Instagram, je règle le pixel, la balise de Meta, et l'API Conversions, qui envoie les mêmes actions à Meta depuis un serveur"
+              ],
+              [
+                "Consentement",
+                "Je relie les balises Google au choix fait dans votre bandeau de cookies, avec Consent Mode"
+              ],
+              [
+                "CRM",
+                "Je renvoie à Google Ads ce que deviennent vos demandes, si votre CRM le permet"
+              ],
+              [
+                "Suivi côté serveur",
+                "J'installe un conteneur Google Tag Manager sur un serveur, si votre cas le justifie"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "Le server side ne remplace pas le consentement : le choix du visiteur compte dans les deux cas. Il ne règle pas non plus une conversion mal définie, et il ne garantit aucun gain de données."
+            "text": "Les appels et WhatsApp en font partie : j'ai déjà mis en place leur suivi chez des clients. Un clic sur un numéro ou sur un bouton WhatsApp reste un clic. Je le compte à part, pour ne pas le confondre avec une demande reçue."
           }
         ]
       },
       {
-        "id": "faut-il",
-        "h2": "Faut-il passer au server side ? Quand oui, quand non",
+        "id": "combien-coute-le-suivi-des-conversions",
+        "h2": "Combien coûte le suivi des conversions ?",
         "blocks": [
           {
             "type": "p",
-            "text": "Non, pas toujours. Dans les titres des pages d'agences que j'ai relues pour préparer celle-ci, je n'ai pas vu traité le cas où l'on peut s'en passer."
+            "text": "Le prix va de 500 à 1 200 DT hors taxes, payé une fois. Il dépend du nombre d'actions à suivre, du nombre d'outils à relier et de la présence d'un serveur."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Poste",
+              "Prix hors taxes",
+              "À qui le payer"
+            ],
+            "rows": [
+              [
+                "Mise en place du suivi",
+                "500 à 1 200 DT, une fois",
+                "À moi, sur devis écrit"
+              ],
+              [
+                "Hébergement du suivi côté serveur, si vous en avez besoin",
+                "30 à 50 dollars américains par serveur et par mois, selon l'estimation de Google pour son propre cloud",
+                "À votre hébergeur"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "En Tunisie, la TVA de 19 % s'ajoute. Une entreprise en France ou au Québec est facturée sans taxe. Les formules mensuelles Demandes et Pilotage complet comprennent déjà le suivi des conversions, y compris côté serveur. L'hébergement du serveur reste à payer à l'hébergeur."
+          },
+          {
+            "type": "link",
+            "text": "Tous les tarifs",
+            "href": "/tarifs/"
+          }
+        ]
+      },
+      {
+        "id": "comment-savoir-si-votre-suivi-est-faux",
+        "h2": "Comment savoir si votre suivi est faux ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Votre suivi est probablement faux si l'écart entre vos conversions et vos demandes reçues ne s'explique pas, ou s'il change d'un coup. Pour le savoir, comptez vos demandes sur un mois, puis comparez avec Google Ads et GA4."
+          },
+          {
+            "type": "p",
+            "text": "J'ai fait cette comparaison sur le compte d'une entreprise de services, client anonymisé. En octobre 2026, son CRM a reçu 303 formulaires. GA4 en affichait 208, soit 95 de moins. Pour les seules annonces Google, le CRM en comptait 183 et Google Ads 199. Le mois suivant, il en manquait encore 81 sur 223 dans GA4 : l'écart reste du même ordre. Un écart stable et expliqué se surveille. Un écart qui change d'un coup se corrige."
+          },
+          {
+            "type": "link",
+            "text": "Conversions GA4 et Google Ads : le détail de cette comparaison",
+            "href": "/ressources/mesure/conversions-ga4-google-ads/"
+          },
+          {
+            "type": "p",
+            "text": "Trois signes doivent vous alerter :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Google Ads affiche beaucoup plus de conversions que vous ne recevez de demandes.",
+              "Le même formulaire est compté par deux actions principales, celles qui servent à régler les enchères.",
+              "Un clic sur un bouton ou une visite de page est compté comme une demande."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le troisième cas coûte de l'argent. Les enchères automatiques cherchent ce que vous leur donnez à compter. Si un clic sur un bouton est réglé en action principale, elles cherchent des clics, pas des clients."
+          },
+          {
+            "type": "link",
+            "text": "Autre exemple, avec des visites en magasin estimées : 301 conversions affichées, 34 formulaires",
+            "href": "/etudes-de-cas/conversions-faussees-google-ads/"
+          }
+        ]
+      },
+      {
+        "id": "avez-vous-besoin-du-suivi-cote-serveur",
+        "h2": "Avez-vous besoin du suivi côté serveur ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le suivi côté serveur n'est pas toujours utile, et il ajoute un coût mensuel. Aussi appelé tracking server side, il place un serveur entre votre site et les outils publicitaires. Le navigateur du visiteur envoie ses données à ce serveur, qui les transmet ensuite à GA4, Google Ads ou Meta."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/suivi-conversions-classique-cote-serveur.svg",
+            "alt": "Schéma : avec le suivi classique, le navigateur envoie les données à GA4, Google Ads et Meta ; avec le suivi côté serveur, il les envoie à votre serveur, qui les transmet",
+            "width": 960,
+            "height": 470,
+            "caption": "Schéma de principe des deux suivis. Le choix de consentement du visiteur s'applique dans les deux cas."
           },
           {
             "type": "table",
             "head": [
               "Votre situation",
-              "Ma lecture"
+              "Mon conseil"
             ],
             "rows": [
               [
-                "Vous dépensez peu en publicité et vos conversions sont déjà correctes",
-                "Un suivi classique bien réglé suffit. Le server side peut attendre."
+                "Vos conversions sont mal définies ou comptées deux fois",
+                "Corrigez d'abord les réglages : un serveur transmettrait les mêmes erreurs"
               ],
               [
-                "Vos conversions comptées par Google Ads ne correspondent pas à vos demandes réelles",
-                "Le problème est la définition de la conversion, pas le serveur. Je corrige cela d'abord."
+                "Vous recevez peu de demandes et votre suivi est juste",
+                "Gardez le suivi classique"
               ],
               [
-                "Vous voyez un écart marqué entre vos ventes réelles et ce que Meta ou Google Ads déclarent",
-                "Le server side, avec l'API Conversions pour Meta, peut aider. Je le vérifie avant de le proposer."
+                "Il vous manque des ventes ou des formulaires dans Meta et Google Ads, réglages vérifiés",
+                "Le suivi côté serveur mérite un essai, à mesurer sur un mois"
               ],
               [
-                "Vous voulez décider vous-même des données qui partent vers chaque outil",
-                "Le server side est adapté à ce besoin."
-              ]
-            ]
-          }
-        ]
-      },
-      {
-        "id": "mise-en-place",
-        "h2": "Ce que je mets en place",
-        "blocks": [
-          {
-            "type": "table",
-            "head": [
-              "Élément",
-              "À quoi il sert",
-              "Ce que vous recevez"
-            ],
-            "rows": [
-              [
-                "GA4",
-                "Mesurer les visites et les actions importantes",
-                "Les événements clés, définis avec vous"
-              ],
-              [
-                "Google Tag Manager (web, et serveur si utile)",
-                "Déclencher les mesures sans retoucher le code à chaque changement",
-                "Le conteneur configuré"
-              ],
-              [
-                "Conversions Google Ads (dont conversions améliorées)",
-                "Dire à Google Ads quelles actions comptent",
-                "Des conversions définies à partir de vos demandes réelles"
-              ],
-              [
-                "API Conversions Meta",
-                "Envoyer à Meta, depuis le serveur, des actions réalisées sur votre site",
-                "Un envoi à coordonner avec le Pixel pour éviter les doublons"
-              ],
-              [
-                "Consent Mode (V2)",
-                "Adapter les balises Google au choix du visiteur",
-                "Un réglage à relier à votre bandeau de consentement"
-              ],
-              [
-                "Suivi des appels et de WhatsApp",
-                "Compter les contacts qui ne passent pas par un formulaire",
-                "Appels et clics WhatsApp comptés avec le reste"
+                "Vous voulez choisir les données transmises à chaque outil",
+                "Le suivi côté serveur convient à ce besoin"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "Outils que j'utilise : GA4, Google Tag Manager, Shopify, Klaviyo. [À COMPLÉTER : expérience réelle de Majed sur GTM serveur, API Conversions Meta et Consent Mode V2 (nombre de mises en place, exemple publiable), et solution d'hébergement du conteneur serveur utilisée (Stape, Cloud Run, autre).]"
+            "text": "Regardez aussi le coût dans la durée. Pour un test à faible trafic, un seul serveur est gratuit dans la plupart des cas, selon Google. En service réel, Google recommande au moins trois serveurs pour éviter une perte de données en cas de panne. À ce tarif, trois serveurs coûtent de 90 à 150 dollars américains par mois. Sur un petit budget publicitaire, je préfère mettre cette somme dans les annonces."
           },
           {
             "type": "link",
-            "text": "Consultant Meta Ads en Tunisie",
-            "href": "/services/meta-ads/"
+            "text": "Google : présentation et coût du suivi côté serveur (en anglais)",
+            "href": "https://developers.google.com/tag-platform/tag-manager/server-side/overview"
+          },
+          {
+            "type": "p",
+            "text": "J'ai déjà mis en place l'envoi de conversions depuis un serveur pour un client. Je ne promets pas pour autant un pourcentage de données récupérées. Je compare vos chiffres avant et après, et vous décidez si le serveur vaut son prix."
           }
         ]
       },
       {
-        "id": "vrais-clients",
-        "usp": "U1",
-        "h2": "Je vérifie d'abord que vos conversions sont de vrais clients",
+        "id": "pixel-meta-et-api-conversions-comment-ev",
+        "h2": "Pixel Meta et API Conversions : comment éviter les doublons ?",
         "blocks": [
           {
             "type": "p",
-            "text": "Un suivi précis d'une mauvaise conversion donne un mauvais pilotage. Les pages d'agences que j'ai relues parlent surtout de collecter plus de données. Je commence par vérifier lesquelles comptent."
+            "text": "Le pixel et l'API Conversions doivent envoyer le même nom d'événement et le même identifiant pour une même action. Meta reconnaît alors qu'il s'agit d'un seul achat et ne le compte qu'une fois, si les deux envois arrivent à moins de 48 heures d'écart."
           },
           {
             "type": "p",
-            "text": "Cette étude de cas vient d'un compte Google Ads suivi par formulaires. Il ne prouve pas ce que le server side apporte, et je ne vous promets aucun gain de données."
+            "text": "Le pixel envoie l'action depuis le navigateur, l'API depuis un serveur. Sans identifiant commun, un achat peut apparaître deux fois et vos résultats paraissent meilleurs qu'ils ne le sont. Je vérifie ce point dans l'outil de test de Meta avant la remise."
           },
           {
             "type": "link",
-            "text": "Étude de cas : 301 conversions affichées, 34 formulaires",
-            "href": "/etudes-de-cas/conversions-faussees-google-ads/"
-          },
-          {
-            "type": "link",
-            "text": "Guide : vérifier que vos conversions sont de vrais clients",
-            "href": "/ressources/mesure/conversions-ga4-google-ads/"
+            "text": "Aide Meta : la déduplication du pixel et de l'API Conversions (en anglais)",
+            "href": "https://www.facebook.com/business/help/823677331451951"
           }
         ]
       },
       {
-        "id": "consentement",
-        "h2": "Consent Mode et RGPD : ce que votre site doit faire",
+        "id": "que-devient-le-suivi-quand-un-visiteur-r",
+        "h2": "Que devient le suivi quand un visiteur refuse les cookies ?",
         "blocks": [
           {
             "type": "p",
-            "text": "Consent Mode est un mécanisme de Google. Il adapte le comportement des balises Google selon le choix de consentement du visiteur. Il demande un bandeau de consentement qui lui transmet ce choix. Le bandeau reste votre choix."
+            "text": "Consent Mode transmet le refus aux balises Google, qui adaptent alors ce qu'elles envoient. Il existe deux versions, et le choix vous revient :"
           },
           {
             "type": "list",
             "items": [
-              "Le bandeau doit transmettre le choix du visiteur aux balises.",
-              "Votre politique de confidentialité mentionne en général les outils de mesure utilisés.",
-              "Ce sont des informations générales, pas un avis juridique : pour vos obligations exactes, rapprochez-vous de votre conseil juridique ou de la CNIL."
+              "La version de base bloque les balises Google jusqu'à l'accord du visiteur. En cas de refus, aucune donnée ne part vers Google.",
+              "La version avancée charge les balises dès l'ouverture de la page. Tant que le visiteur n'a pas accepté, elles envoient des signaux sans cookie. Google peut s'en servir pour estimer des conversions, si le volume de données suffit."
             ]
           },
           {
-            "type": "link",
-            "text": "Voir ma politique de confidentialité",
-            "href": "/confidentialite/"
+            "type": "p",
+            "text": "Consent Mode ne remplace pas le bandeau de cookies, qui recueille le choix. Il ne règle pas non plus le pixel Meta : le refus doit aussi bloquer le pixel et l'API Conversions, par un réglage séparé que je teste avec le reste. Pour savoir quelle version convient à vos obligations, en Tunisie, en France ou au Canada, demandez à votre juriste."
           }
         ]
       },
       {
-        "id": "deroulement",
-        "h2": "Comment se déroule une mise en place",
+        "id": "pourquoi-relier-le-suivi-a-votre-crm",
+        "h2": "Pourquoi relier le suivi à votre CRM ?",
         "blocks": [
           {
-            "type": "steps",
+            "type": "p",
+            "text": "Le CRM indique quelles demandes sont devenues des rendez-vous ou des clients. GA4 et Google Ads ne voient que le formulaire. En renvoyant la suite à Google Ads, vous comparez vos campagnes sur les clients, et pas seulement sur le nombre de formulaires."
+          },
+          {
+            "type": "p",
+            "text": "Sans CRM, un tableau suffit pour commencer : la date, la source et la suite donnée à chaque demande. Si vous voulez aussi trier les demandes automatiquement, c'est un autre service."
+          },
+          {
+            "type": "link",
+            "text": "Automatisation : vos leads publicitaires triés et envoyés dans votre CRM",
+            "href": "/services/automatisation-ia/"
+          }
+        ]
+      },
+      {
+        "id": "comment-se-deroule-la-mise-en-place",
+        "h2": "Comment se déroule la mise en place ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Nous partons de vos demandes réelles, puis je règle les outils. Vous recevez un devis écrit avant tout engagement. La mise en place prend 3 jours ouvrés, une fois les accès reçus."
+          },
+          {
+            "type": "list",
             "items": [
-              {
-                "title": "État des lieux",
-                "text": "Je regarde ce que votre site mesure aujourd'hui et ce que Google Ads, Meta et GA4 comptent comme conversion."
-              },
-              {
-                "title": "Plan de mesure",
-                "text": "Nous définissons ensemble les actions qui comptent : appel, formulaire, achat, rendez-vous."
-              },
-              {
-                "title": "Hébergement et domaine",
-                "text": "Si un conteneur serveur est utile, nous choisissons où l'héberger et sur quel sous-domaine le placer."
-              },
-              {
-                "title": "Installation",
-                "text": "J'installe et je configure les balises."
-              },
-              {
-                "title": "Tests et validation",
-                "text": "Je teste chaque événement et je compare les chiffres avec vos demandes réelles."
-              },
-              {
-                "title": "Remise",
-                "text": "Je vous explique ce qui est en place. [À COMPLÉTER : format de remise (documentation écrite, vidéo) à confirmer par Majed.] Les comptes restent à votre nom."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "tarifs",
-        "usp": "U7",
-        "h2": "Combien coûte la mise en place du suivi",
-        "blocks": [
-          {
-            "type": "table",
-            "head": [
-              "Prestation",
-              "Prix (hors taxes)"
-            ],
-            "rows": [
-              [
-                "Mise en place du suivi des conversions",
-                "600 à 1 600 DT"
-              ],
-              [
-                "Audit du compte Google Ads",
-                "400 à 500 DT"
-              ],
-              [
-                "Taux journalier, pour un besoin précis",
-                "500 DT par jour"
-              ]
+              "Relevé : je note ce que GA4, Google Ads et Meta comptent aujourd'hui.",
+              "Choix : nous décidons ensemble quelles actions méritent d'être comptées.",
+              "Réglage : j'installe les balises et les événements.",
+              "Test : j'envoie des demandes d'essai, en acceptant puis en refusant les cookies.",
+              "Contrôle : je compare les chiffres aux demandes que vous avez reçues."
             ]
           },
           {
             "type": "p",
-            "text": "Prix en dinars ; la France est facturée en euros. Facture sans taxe pour la France et le Québec, TVA à 19 % en Tunisie. Paiement par virement. [À COMPLÉTER : ce qui fait varier le prix dans la fourchette 600 à 1 600 DT (nombre d'événements, conteneur serveur, boutique ou CRM), à confirmer par Majed.]"
-          },
-          {
-            "type": "p",
-            "text": "Un serveur de suivi s'héberge chez un hébergeur. [À COMPLÉTER : ordre de grandeur mensuel du coût d'hébergement d'un conteneur server side, à confirmer par Majed.]"
+            "text": "Il me faut un accès à votre site, à Google Tag Manager, à GA4 et à vos comptes publicitaires. Pour les outils Google, vous ajoutez mon compte Google comme utilisateur. Pour Meta et votre site, vous me créez un accès séparé. Vos comptes restent à votre nom, et vous pouvez retirer mes accès à tout moment."
           },
           {
             "type": "link",
-            "text": "Voir tous les tarifs",
-            "href": "/tarifs/"
-          },
-          {
-            "type": "link",
-            "text": "Faire auditer d'abord votre compte Google Ads",
-            "href": "/services/google-ads/audit-compte/"
+            "text": "Ma méthode de travail",
+            "href": "/methode/"
           }
         ]
       },
       {
-        "id": "tunisie",
-        "h2": "Configurer le suivi des conversions à distance, depuis la Tunisie",
+        "id": "pourquoi-me-confier-votre-suivi",
+        "h2": "Pourquoi me confier votre suivi ?",
         "blocks": [
           {
             "type": "p",
-            "text": "GA4, Google Tag Manager, Consent Mode et API Conversions se configurent à distance : je les installe depuis la Tunisie, dans le respect du RGPD pour vos visiteurs français."
+            "text": "Je gère aussi des campagnes Google Ads et Meta Ads. Je règle donc le suivi en pensant à son usage : quelle conversion doit guider les enchères, et laquelle doit seulement rester visible."
           },
           {
             "type": "p",
-            "text": "Il me faut des accès à votre site, à votre conteneur Google Tag Manager et à vos comptes publicitaires."
+            "text": "Je travaille seul, à distance, pour des entreprises en Tunisie, en France et au Canada. Si votre site demande un développement sur mesure, par exemple un paiement codé pour vous, un développeur devra intervenir. Je vous le dis avant le devis."
           },
           {
             "type": "link",
-            "text": "Consultant Google Ads en Tunisie",
+            "text": "Consultant Google Ads en Tunisie : le service",
             "href": "/services/google-ads/"
           },
           {
             "type": "link",
-            "text": "Comment je travaille",
-            "href": "/methode/"
-          },
-          {
-            "type": "link",
-            "text": "Me contacter",
-            "href": "/contact/"
+            "text": "Consultant Meta Ads en Tunisie : le service",
+            "href": "/services/meta-ads/"
           }
         ]
       }
     ],
     "faq": [
       {
-        "q": "Qu'est-ce que le tracking server side ?",
-        "a": "C'est une façon de mesurer votre site où un serveur, et non le navigateur du visiteur, envoie les données à GA4, Google Ads ou Meta. Ce serveur est en général un conteneur Google Tag Manager serveur."
+        "q": "Quelle différence entre GA4 et Google Tag Manager ?",
+        "a": "GA4 est l'outil de mesure d'audience de Google : il enregistre les visites et les actions, puis les affiche dans des rapports. Google Tag Manager déclenche les balises qui envoient ces actions."
       },
       {
-        "q": "Le tracking server side est-il obligatoire ?",
-        "a": "Non. Pour beaucoup de sites, un suivi classique bien réglé suffit. Je vous dis franchement si le server side est utile dans votre cas."
+        "q": "Le suivi des conversions est-il compris dans la gestion Google Ads ?",
+        "a": "Le suivi des conversions est compris dans deux formules mensuelles : Demandes, qui réunit Google Ads et Meta Ads, et Pilotage complet. Avec une prestation à l'unité, il figure sur une ligne séparée du devis."
       },
       {
-        "q": "Quelle différence entre GTM web et GTM server side ?",
-        "a": "GTM web tourne dans le navigateur du visiteur. GTM server side tourne sur un serveur : il reçoit les mesures, puis les transmet aux outils. Les deux peuvent coexister."
+        "q": "Peut-on suivre les demandes WhatsApp ?",
+        "a": "Oui, pour le clic sur le bouton WhatsApp de votre site. Le clic ne dit pas si la personne a envoyé un message. Pour le savoir, il faut rapprocher ces clics des conversations reçues."
       },
       {
-        "q": "Qu'est-ce que Consent Mode ?",
-        "a": "Un mécanisme de Google qui adapte les balises Google au choix de consentement du visiteur. Il demande un bandeau de consentement qui lui transmet ce choix."
+        "q": "Faut-il refaire mon site pour installer le suivi ?",
+        "a": "Non, dans la plupart des cas. Google Tag Manager demande un code à placer une fois sur le site. Les réglages se font ensuite dans l'outil."
       },
       {
-        "q": "À quoi sert l'API Conversions de Meta ?",
-        "a": "Elle envoie à Meta, depuis le serveur, des actions réalisées sur votre site. Elle s'utilise avec le Pixel Meta, en évitant de compter deux fois la même action."
-      },
-      {
-        "q": "Combien coûte la mise en place du suivi des conversions ?",
-        "a": "De 600 à 1 600 DT hors taxes. Un serveur de suivi s'héberge en plus chez un hébergeur."
-      },
-      {
-        "q": "Pouvez-vous suivre les appels et WhatsApp ?",
-        "a": "Oui. J'ai mis en place le suivi des appels et de WhatsApp chez des clients."
-      },
-      {
-        "q": "Promettez-vous plus de conversions ou de données récupérées ?",
-        "a": "Non. Le suivi décrit ce qui se passe sur votre site. Il ne garantit aucun résultat, et je ne chiffre pas d'avance les données que vous récupérerez."
-      },
-      {
-        "q": "Qui est propriétaire des comptes et des conteneurs ?",
-        "a": "Vous. Je travaille avec les accès que vous me donnez."
-      },
-      {
-        "q": "Travaillez-vous depuis la Tunisie pour des entreprises françaises ?",
-        "a": "Oui. Je travaille depuis Hammamet, pour des entreprises en France, au Québec et en Tunisie. La configuration se fait à distance."
-      },
-      {
-        "q": "Qu'est-ce que le suivi first-party ?",
-        "a": "Les données de mesure passent par votre propre domaine (par exemple un sous-domaine de votre site) avant d'aller vers les outils. Un conteneur server side le permet."
+        "q": "Combien de temps prend la mise en place ?",
+        "a": "La mise en place prend 3 jours ouvrés, une fois que j'ai les accès à votre site et à vos outils."
       }
     ],
     "cta": {
-      "title": "Vérifions ce que votre site mesure vraiment",
-      "text": "Décrivez-moi votre site et vos campagnes. Je vous dis si votre suivi est fiable et si le server side vous apporterait quelque chose.",
+      "title": "Vos chiffres correspondent-ils à vos demandes ?",
+      "text": "Le diagnostic de 30 minutes est gratuit. Nous comparons une de vos conversions aux demandes que vous avez reçues, et je vous envoie un compte rendu écrit sous 48 heures.",
       "label": "Réserver un diagnostic"
     }
   },
@@ -6622,7 +6604,7 @@ export const CONTENT: Record<string, PageContent> = {
               ["Accompagnement SEO mensuel", "600 à 2 000 DT par mois"],
               ["Gestion Google Ads mensuelle", "400 à 1 500 DT par mois"],
               ["Gestion Meta Ads mensuelle", "400 à 1 500 DT par mois"],
-              ["Suivi des conversions (mise en place)", "600 à 1 600 DT"],
+              ["Suivi des conversions (mise en place)", "500 à 1 200 DT"],
               ["Automatisation IA (par workflow)", "300 à 1 500 DT"],
               ["Mission ponctuelle (taux journalier)", "500 DT par jour"],
             ],

@@ -150,6 +150,26 @@ export const SERVICE_ENTITIES: Record<string, { about: LinkedEntity[]; mentions:
     ],
   },
   // Page recentrée sur les leads publicitaires le 30/12/2026 : identifiants vérifiés dans l'API Wikidata.
+  // Mêmes identifiants que ceux déjà vérifiés pour les autres pages. Consent Mode et l'API Conversions n'ont pas de fiche Wikidata : page officielle de l'éditeur.
+  S50: {
+    about: [
+      e("Suivi des conversions", "Q1129450", "https://en.wikipedia.org/wiki/Conversion_tracking"),
+      e("Google Tag Manager", "Q11775280", "https://fr.wikipedia.org/wiki/Google_Tag_Manager"),
+    ],
+    mentions: [
+      e("Google", "Q95", "https://fr.wikipedia.org/wiki/Google"),
+      e("Enchère", "Q177923", "https://fr.wikipedia.org/wiki/Ench%C3%A8re"),
+      e("Navigateur web", "Q6368", "https://fr.wikipedia.org/wiki/Navigateur_web"),
+      e("Google Analytics", "Q220577", "https://fr.wikipedia.org/wiki/Google_Analytics"),
+      e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),
+      { name: "API Conversions de Meta", sameAs: ["https://developers.facebook.com/documentation/ads-commerce/conversions-api/"] },
+      { name: "Consent Mode", sameAs: ["https://developers.google.com/tag-platform/security/concepts/consent-mode"] },
+      e("Gestion de la relation client", "Q485643", "https://fr.wikipedia.org/wiki/Gestion_de_la_relation_client"),
+      e("Cookie", "Q178995", "https://fr.wikipedia.org/wiki/Cookie_(informatique)"),
+      e("WhatsApp", "Q1049511", "https://fr.wikipedia.org/wiki/WhatsApp"),
+      e("Tunisie", "Q948", "https://fr.wikipedia.org/wiki/Tunisie"),
+    ],
+  },
   S60: {
     about: [
       e("Automatisation", "Q12076007", "https://fr.wikipedia.org/wiki/Automatisme"),

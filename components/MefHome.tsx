@@ -13,7 +13,7 @@ const SERVICE_LINE: Record<string, string> = {
   S20: "Faire citer votre entreprise par ChatGPT, Gemini et Perplexity.",
   S30: "Des campagnes pilotées sur vos rendez-vous, pas sur des clics.",
   S40: "Des leads qualifiés, pas du « boost ».",
-  S50: "Tracking server side, GA4 et Consent Mode.",
+  S50: "GA4, Google Ads et Meta réglés sur vos vraies demandes.",
   S60: "Reporting, leads et contenus automatisés.",
 };
 

@@ -609,11 +609,12 @@
    "label": "Mesure des conversions",
    "silo": "/services/",
    "url": "/services/mesure-conversions/",
-   "h1": "Suivi des conversions : tracking server side, GA4 et Consent Mode",
+   "h1": "Suivi des conversions en Tunisie : GA4, Google Ads et Meta Ads réglés pour compter vos vraies demandes",
+   "seoTitle": "Suivi des conversions en Tunisie : GA4, GTM, Meta · Majed Ayari",
    "pageType": "Service (USP)",
-   "primaryQuery": "tracking server side",
+   "primaryQuery": "suivi des conversions",
    "queries": [
-    "gtm server side",
+    "tracking server side",
     "suivi des conversions google ads",
     "consent mode",
     "api conversions meta",
@@ -641,7 +642,7 @@
    "status": "squelette",
    "tunisie": {
     "title": "Configurer le suivi des conversions à distance, depuis la Tunisie",
-    "text": "GA4, Google Tag Manager, Consent Mode et API Conversions se configurent à distance : je les installe depuis la Tunisie, dans le respect du RGPD pour vos visiteurs français.",
+    "text": "GA4, Google Tag Manager, Google Ads et Meta Ads se règlent à distance, depuis Hammamet. Il me faut un accès à votre site et à vos comptes, qui restent à votre nom.",
     "query": "tracking conversions tunisie",
     "link": "S30"
    }
