@@ -5390,205 +5390,210 @@ export const CONTENT: Record<string, PageContent> = {
   },
   // ───────── S60 · Consultant en automatisation IA en Tunisie (seo-contentX, entités + HCU, 24/12/2026 ; remplace l.ancienne page automatisation n8n) ─────────
   S60: {
-    "meta": "Consultant en automatisation IA en Tunisie : workflows n8n, agents IA, CRM et reporting. De 300 à 1 500 DT par workflow, devis écrit, réponse sous 48 heures.",
-    "answer": "Je suis Majed Ayari, consultant en automatisation IA en Tunisie. Je travaille depuis Hammamet. Un consultant en automatisation IA construit des workflows : des enchaînements automatiques entre les outils de votre entreprise, avec un modèle d'IA là où il faut lire ou trier. Un workflow coûte 300 à 1 500 DT hors taxes. Vous recevez un devis écrit avant tout engagement. Réponse sous 48 heures.",
+    "meta": "Consultant en automatisation IA en Tunisie : vos leads Google Ads et Meta Ads arrivent triés dans votre CRM. De 300 à 1 500 DT par workflow, devis écrit.",
+    "answer": "Je suis Majed Ayari, consultant en automatisation IA en Tunisie. Je relie vos publicités Google Ads et Meta Ads à votre CRM, le logiciel où vous suivez vos clients. Vos leads, c'est-à-dire vos demandes de contact, y arrivent triés selon vos critères, sans ressaisie. Un workflow coûte 300 à 1 500 DT hors taxes.",
     "sections": [
       {
-        "id": "ce-que-fait-un-consultant-en-automatisat",
-        "h2": "Ce que fait un consultant en automatisation IA",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Un consultant en automatisation IA repère les tâches répétitives de votre entreprise, choisit celles qui méritent un workflow, puis le construit et le remet à votre équipe."
-          },
-          {
-            "type": "table",
-            "head": [
-              "Activité",
-              "Ce qui se décide",
-              "Pourquoi"
-            ],
-            "rows": [
-              [
-                "Cadrage",
-                "La tâche, sa fréquence, les outils concernés (CRM, formulaire, régie publicitaire)",
-                "Une tâche rare ne rembourse pas son workflow"
-              ],
-              [
-                "Données de départ",
-                "Formulaires, CRM, comptes publicitaires",
-                "Un workflow qui reçoit de mauvaises données les envoie plus vite"
-              ],
-              [
-                "Construction",
-                "Déclencheur, étapes, cas d'erreur",
-                "Savoir ce qui se passe quand un outil ne répond pas"
-              ],
-              [
-                "Étape IA",
-                "Consigne donnée au modèle, exemples, limites",
-                "Une consigne floue donne un tri flou"
-              ],
-              [
-                "Remise",
-                "Accès, documentation, alerte en cas d'échec",
-                "Votre équipe garde la main"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "L'automatisation remplace la saisie manuelle entre deux outils : recopier un lead dans le CRM, coller des chiffres dans un tableau, renvoyer le même e-mail."
-          }
-        ]
-      },
-      {
-        "id": "automatisation-workflow-et-agent-ia-les-",
-        "h2": "Automatisation, workflow et agent IA : les différences",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Un workflow suit des étapes fixes. Un agent IA laisse un modèle d'IA décider de la suite. Les distinguer évite de payer un agent IA quand une règle suffit."
-          },
-          {
-            "type": "table",
-            "head": [
-              "Terme",
-              "Ce que c'est",
-              "Exemple"
-            ],
-            "rows": [
-              [
-                "Automatisation",
-                "Le terme général : une tâche exécutée par un outil, sans intervention",
-                "Envoyer un e-mail de confirmation après un formulaire"
-              ],
-              [
-                "Workflow",
-                "Un déclencheur suivi d'étapes fixes",
-                "Formulaire reçu, fiche créée dans le CRM, alerte au commercial"
-              ],
-              [
-                "Étape IA",
-                "Une étape du workflow confiée à un modèle d'IA",
-                "Lire une demande et la classer"
-              ],
-              [
-                "Agent IA",
-                "Un système où un modèle d'IA décide de la suite",
-                "Lire une demande, puis décider de la transmettre, de la compléter ou de l'écarter"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Un workflow enchaîne des actions dans un ordre écrit à l'avance. Dans un agent IA, le modèle d'IA décide de l'étape suivante d'après ce qu'il lit."
-          },
-          {
-            "type": "p",
-            "text": "L'étape IA repose sur un modèle de langage, comme ceux de ChatGPT ou de Gemini. Ces modèles relèvent du machine learning : ils ont appris à partir d'exemples et traitent surtout du texte. Le prompt engineering est l'écriture de la consigne qu'on leur donne : rôle, critères, format de la réponse."
-          },
-          {
-            "type": "p",
-            "text": "Une étape IA sert quand il faut lire ou rédiger du texte. Ailleurs, une règle fixe suffit : elle n'appelle aucun modèle d'IA."
-          }
-        ]
-      },
-      {
-        "id": "ce-qu-une-entreprise-peut-automatiser-av",
-        "h2": "Ce qu'une entreprise peut automatiser avec l'IA",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Les tâches qui se prêtent le mieux à l'automatisation reviennent chaque semaine, suivent les mêmes étapes et passent par des outils connectés."
-          },
-          {
-            "type": "table",
-            "head": [
-              "Tâche",
-              "Déclencheur",
-              "Ce que fait le workflow",
-              "Étape IA"
-            ],
-            "rows": [
-              [
-                "Qualification des leads",
-                "Un formulaire est envoyé",
-                "Crée la fiche dans le CRM et prévient le commercial",
-                "Lit la demande et la classe"
-              ],
-              [
-                "Reporting publicitaire",
-                "Chaque lundi",
-                "Récupère les chiffres de Google Ads et de Meta Ads, les met en tableau",
-                "Aucune, ou un résumé en trois lignes"
-              ],
-              [
-                "Suivi des demandes",
-                "Un formulaire reste sans réponse deux jours",
-                "Envoie un e-mail de relance",
-                "Aucune"
-              ],
-              [
-                "Chatbot WhatsApp",
-                "Un client écrit sur WhatsApp",
-                "Répond aux questions courantes et transmet la demande à l'équipe",
-                "Comprend la question et rédige la réponse"
-              ],
-              [
-                "Tri des e-mails entrants",
-                "Un e-mail arrive",
-                "L'oriente vers la bonne personne",
-                "Reconnaît le sujet de l'e-mail"
-              ],
-              [
-                "Publication sur les réseaux sociaux",
-                "Un contenu est validé",
-                "Le programme sur chaque réseau social",
-                "Adapte le texte au format"
-              ],
-              [
-                "Veille",
-                "Chaque matin",
-                "Rassemble l'information publiée par vos sources (sites de concurrents, presse du secteur) en un message",
-                "Résume chaque article"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Je construis des automatisations depuis 2025, dont beaucoup de workflows de reporting. La section suivante présente un workflow de qualification des leads."
-          },
-          {
-            "type": "link",
-            "text": "Automatiser son reporting Google Ads avec n8n",
-            "href": "/ressources/automatisation/n8n-reporting-google-ads/"
-          }
-        ]
-      },
-      {
         "id": "exemple-un-agent-ia-qualifie-les-leads-g",
-        "h2": "Exemple : un agent IA qualifie les leads Google Ads dans un workflow relié à HubSpot",
+        "h2": "Exemple : un agent IA qualifie les leads Google Ads et les envoie dans HubSpot",
         "blocks": [
           {
             "type": "p",
-            "text": "Pour une entreprise de réparation de fondations, j'ai construit un workflow qui relie Google Ads, un agent IA et le CRM HubSpot. Il tourne sur n8n. L'agent IA qualifie les leads. La demande passe par l'agent IA avant d'arriver dans HubSpot."
+            "text": "Une entreprise de réparation de fondations reçoit des demandes par ses annonces Google Ads. J'ai construit le workflow qui les traite, c'est-à-dire l'enchaînement automatique entre ses outils. Il tourne sur n8n, un outil qui relie des logiciels entre eux."
+          },
+          {
+            "type": "p",
+            "text": "Un agent IA lit chaque demande et la qualifie. Le lead arrive ensuite dans HubSpot, le CRM de l'entreprise. Le workflow renvoie aussi la qualification à Google Ads."
           },
           {
             "type": "figure",
-            "src": "/preuves/automatisation-ia-qualification-leads.svg",
-            "alt": "Schéma : une demande issue de Google Ads passe par un agent IA qui qualifie le lead, puis arrive dans le CRM HubSpot",
+            "src": "/preuves/automatisation-ia-leads-google-ads-hubspot.svg",
+            "alt": "Schéma : une demande Google Ads passe par un agent IA, arrive qualifiée dans le CRM HubSpot, puis la qualification repart vers Google Ads",
             "width": 960,
             "height": 440,
-            "caption": "Schéma de principe du workflow. Le nom du client n'est pas cité."
+            "caption": "Schéma de principe du workflow. Client anonymisé. Je ne publie pas de chiffre de résultat sur ce projet."
+          }
+        ]
+      },
+      {
+        "id": "pourquoi-renvoyer-la-qualification-a-goo",
+        "h2": "Pourquoi renvoyer la qualification à Google Ads ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ce renvoi permet au compte de distinguer les demandes utiles des autres. Sans lui, Google Ads voit un formulaire envoyé, bon ou mauvais. Avec lui, vous pouvez comparer vos campagnes sur les leads qualifiés, et pas seulement sur le nombre de formulaires."
           },
           {
             "type": "p",
-            "text": "Je ne publie pas de chiffre sur ce projet. Une qualification automatique se juge sur plusieurs mois de demandes, comparée au jugement de l'équipe commerciale."
+            "text": "Google a changé la façon d'envoyer ces données. Depuis le 15 juin 2026, un nouveau lien automatique doit passer par l'API Data Manager. Certains liens plus anciens fonctionnent encore par l'API Google Ads, le temps de migrer. Si le vôtre date d'avant, faites-le vérifier."
+          },
+          {
+            "type": "link",
+            "text": "Google : changement de l'import des conversions hors connexion (en anglais)",
+            "href": "https://developers.google.com/ads/blog/posts/2026/05/changes-to-offline-click-conversion"
+          }
+        ]
+      },
+      {
+        "id": "que-puis-je-automatiser-autour-de-vos-pu",
+        "h2": "Que puis-je automatiser autour de vos publicités ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Je propose deux automatisations : l'envoi des leads dans votre CRM et le reporting publicitaire. Chacune est un workflow séparé, avec son devis."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Offre",
+              "Ce qu'elle comprend",
+              "Prix hors taxes"
+            ],
+            "rows": [
+              [
+                "Leads publicitaires vers votre CRM",
+                "Formulaire relié au CRM, tri par règle fixe ou par IA, alerte au commercial, alerte en cas de panne, documentation",
+                "300 à 1 500 DT"
+              ],
+              [
+                "Reporting publicitaire automatique",
+                "Chiffres Google Ads et Meta Ads réunis chaque semaine dans un tableau, alerte en cas de panne, documentation",
+                "300 à 1 500 DT"
+              ]
+            ]
           },
           {
             "type": "p",
-            "text": "Un workflow de leads repose sur des demandes bien transmises d'un outil à l'autre. Je vérifie les données de départ avant de construire."
+            "text": "Le prix dépend du nombre d'outils reliés, du volume de données et des cas particuliers. Les abonnements aux outils (n8n, modèle d'IA, serveur) sont à votre charge. En Tunisie, la TVA de 19 % s'ajoute. Le renvoi de la qualification décrit plus haut concerne Google Ads."
+          },
+          {
+            "type": "p",
+            "text": "Deux options s'ajoutent à la première offre et se chiffrent au devis :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Relance : un e-mail part quand une demande reste sans réponse, après le délai que vous fixez.",
+              "WhatsApp : un chatbot répond aux questions courantes et transmet la demande à votre équipe."
+            ]
+          },
+          {
+            "type": "link",
+            "text": "Tous les tarifs",
+            "href": "/tarifs/"
+          }
+        ]
+      },
+      {
+        "id": "a-qui-s-adresse-ce-service",
+        "h2": "À qui s'adresse ce service ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ce service s'adresse aux PME qui font déjà de la publicité et reçoivent des demandes par formulaire, ou par WhatsApp avec l'option. Un workflow vous serait utile si vous vous reconnaissez ici :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Quelqu'un recopie chaque demande dans un tableau ou dans le CRM.",
+              "Vos commerciaux rappellent des demandes hors sujet avant les bonnes.",
+              "Vous ne savez pas quelle campagne amène les demandes qui deviennent des clients."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Si vous recevez deux demandes par semaine, gardez votre méthode actuelle. Pour le vérifier, multipliez le nombre de demandes par an par le temps passé sur chacune. Par exemple, dix demandes par jour ouvré à trois minutes chacune prennent 110 heures par an, sur 220 jours. Comparez le coût de ces heures au prix du workflow et des abonnements."
+          }
+        ]
+      },
+      {
+        "id": "quand-faut-il-un-agent-ia-pour-trier-les",
+        "h2": "Quand faut-il un agent IA pour trier les leads ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un agent IA sert quand il faut lire un message écrit librement. Une règle fixe suffit quand la réponse tient dans un champ du formulaire, comme la ville ou le budget. Elle est plus simple à contrôler."
+          },
+          {
+            "type": "p",
+            "text": "Voici un exemple fictif, pour un installateur de climatisation :"
+          },
+          {
+            "type": "table",
+            "head": [
+              "Demande reçue",
+              "Règle fixe ou IA",
+              "Décision"
+            ],
+            "rows": [
+              [
+                "Ville hors de la zone desservie",
+                "Règle fixe",
+                "Écarter, avec une réponse polie"
+              ],
+              [
+                "« Je veux équiper trois bureaux avant l'été »",
+                "IA",
+                "Prévenir le commercial"
+              ],
+              [
+                "« Vous recrutez des techniciens ? »",
+                "IA",
+                "Envoyer aux ressources humaines"
+              ],
+              [
+                "« Bonjour, prix ? »",
+                "IA",
+                "Demander des précisions"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "J'écris ces critères avec vous avant de construire. Si votre équipe ne s'accorde pas sur ce qu'est un bon lead, l'IA ne tranchera pas à sa place."
+          }
+        ]
+      },
+      {
+        "id": "qu-est-ce-qui-peut-mal-se-passer",
+        "h2": "Qu'est-ce qui peut mal se passer ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une erreur de tri, une panne et un envoi de données inutiles sont à prévoir avant la mise en service."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Incident",
+              "Conséquence",
+              "Ce que je prévois"
+            ],
+            "rows": [
+              [
+                "L'IA classe mal une demande",
+                "Un bon lead est écarté",
+                "Je recommande qu'une personne de votre équipe relise les cas incertains et un échantillon des autres"
+              ],
+              [
+                "Un outil change ou un accès expire",
+                "Les demandes n'arrivent plus",
+                "Une alerte prévient votre équipe"
+              ],
+              [
+                "Trop de données circulent",
+                "Un nom ou un téléphone part chez un fournisseur sans raison",
+                "On choisit au cadrage ce qui est transmis au modèle d'IA"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Les données de départ comptent autant. Un workflow qui reçoit de mauvaises données les envoie plus vite. Je vérifie donc d'abord le formulaire et le suivi des conversions."
+          },
+          {
+            "type": "p",
+            "text": "Avec n8n installé sur votre serveur, le workflow et son historique restent chez vous. Ce qui part vers le modèle d'IA ou le CRM va chez ces fournisseurs. Je ne donne pas d'avis juridique sur la protection des données : voyez ce point avec votre juriste."
           },
           {
             "type": "link",
@@ -5598,188 +5603,35 @@ export const CONTENT: Record<string, PageContent> = {
         ]
       },
       {
-        "id": "le-cadrage-choisir-la-bonne-tache-avant-",
-        "h2": "Le cadrage : choisir la bonne tâche avant d'investir",
+        "id": "n8n-zapier-ou-make-lequel-choisir",
+        "h2": "n8n, Zapier ou Make : lequel choisir ?",
         "blocks": [
           {
             "type": "p",
-            "text": "Le cadrage répond à une question : cet investissement se rembourse-t-il ?"
+            "text": "Je choisis l'outil après avoir vu votre besoin. Zapier ou Make suffisent pour relier un formulaire à un tableau, sans serveur à surveiller. n8n convient quand le workflow doit rester sur votre serveur, ou quand la logique se complique. Si vos automatisations Zapier marchent et que personne ne peut surveiller un serveur, gardez-les."
           },
           {
-            "type": "list",
-            "items": [
-              "Fréquence : combien de fois par semaine la tâche revient-elle ?",
-              "Durée : combien de minutes prend-elle à chaque fois ?",
-              "Règle : peut-on écrire ses étapes sur une page ?",
-              "Erreur : que coûte une erreur de l'outil ?"
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Nombre de fois par an, multiplié par la durée en heures, multiplié par le coût horaire de la personne. Comparez ce total annuel au prix du workflow, 300 à 1 500 DT, et au coût mensuel des abonnements."
-          },
-          {
-            "type": "p",
-            "text": "Une tâche qui revient une fois par mois et prend dix minutes ne justifie pas un workflow. Une tâche quotidienne, répétée par trois personnes, le justifie."
-          },
-          {
-            "type": "p",
-            "text": "Ma recommandation de stratégie : commencez par un seul workflow, sur une tâche simple. Faites-le tourner quelques semaines à côté de l'ancienne méthode. Cette expérimentation montre s'il faut le garder."
-          },
-          {
-            "type": "p",
-            "text": "Je préfère un workflow modeste qui tourne chaque jour à un projet d'IA sans tâche précise."
+            "type": "link",
+            "text": "Automatiser son reporting Google Ads avec n8n",
+            "href": "/ressources/automatisation/n8n-reporting-google-ads/"
           }
         ]
       },
       {
-        "id": "la-qualite-des-donnees-passe-avant-l-ia",
-        "h2": "La qualité des données passe avant l'IA",
+        "id": "comment-se-deroule-le-projet",
+        "h2": "Comment se déroule le projet ?",
         "blocks": [
           {
             "type": "p",
-            "text": "La qualité des données décide du résultat. Un modèle d'IA travaille avec ce qu'il reçoit, y compris une fiche client à moitié vide."
-          },
-          {
-            "type": "p",
-            "text": "Avant de construire, je vérifie que les données de départ sont justes :"
+            "text": "Le projet part d'une demande réelle, que nous suivons ensemble de l'annonce au premier appel. Vous recevez un devis écrit avant tout engagement."
           },
           {
             "type": "list",
             "items": [
-              "Source : d'où vient chaque donnée, et qui la saisit ?",
-              "Format : les champs sont-ils remplis de la même façon d'une fiche à l'autre ?",
-              "Doublons : la même personne existe-t-elle deux fois dans le CRM ?"
-            ]
-          },
-          {
-            "type": "p",
-            "text": "J'ai mis en place du suivi des appels et de WhatsApp chez des clients. Ce suivi est la base d'un reporting de leads fiable, quel que soit l'outil qui l'alimente."
-          }
-        ]
-      },
-      {
-        "id": "les-outils-n8n-zapier-ou-make",
-        "h2": "Les outils : n8n, Zapier ou Make",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "n8n relie des applications, comme Zapier et Make. Il se distingue par l'hébergement et par le code."
-          },
-          {
-            "type": "table",
-            "head": [
-              "Critère",
-              "n8n",
-              "Zapier ou Make"
-            ],
-            "rows": [
-              [
-                "Où tourne l'outil",
-                "Dans le cloud de n8n, ou sur votre serveur",
-                "Chez l'éditeur"
-              ],
-              [
-                "Code dans un workflow",
-                "Nœud Code (JavaScript ou Python) et expressions dans les champs",
-                "Possible, dans des étapes dédiées"
-              ],
-              [
-                "Prise en main",
-                "Plus longue",
-                "Plus rapide pour un cas simple"
-              ],
-              [
-                "Étape IA",
-                "Appel à un modèle d'IA dans le workflow",
-                "Appel à un modèle d'IA dans le scénario"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Je ne recommande pas n8n à tout le monde. Si vous avez trois automatisations simples dans Zapier et personne pour surveiller un serveur, rester en place est la bonne décision."
-          },
-          {
-            "type": "list",
-            "items": [
-              "n8n, installé sur votre serveur, a du sens quand le workflow et son historique doivent rester chez vous, ou quand la logique se complique : conditions en cascade, boucles, code.",
-              "Zapier ou Make suffisent pour un cas simple, un formulaire vers un tableau par exemple, sans serveur à surveiller."
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Les CRM comme HubSpot ou Salesforce se relient par leur API. Je vérifie cette connexion au cadrage, avant de chiffrer."
-          }
-        ]
-      },
-      {
-        "id": "risques-donnees-personnelles-et-gouverna",
-        "h2": "Risques, données personnelles et gouvernance",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Une automatisation IA comporte au moins trois risques : une réponse fausse du modèle, une panne silencieuse et une fuite de données. Chacun se traite avant la mise en service."
-          },
-          {
-            "type": "table",
-            "head": [
-              "Risque",
-              "Ce qui se passe",
-              "Ce qu'on prévoit"
-            ],
-            "rows": [
-              [
-                "Réponse fausse du modèle",
-                "Un lead est mal qualifié",
-                "Une personne relit les demandes que le modèle signale comme incertaines, et un échantillon des autres"
-              ],
-              [
-                "Panne silencieuse",
-                "Un outil change, le workflow s'arrête",
-                "Une alerte en cas d'échec"
-              ],
-              [
-                "Fuite de données",
-                "Un identifiant est partagé trop largement",
-                "Des accès limités, par personne"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Les données personnelles de vos clients passent par le workflow : nom, téléphone, e-mail. Avec n8n installé sur votre serveur, le workflow et son historique restent chez vous. Les données envoyées à un modèle d'IA ou à votre CRM vont chez ces fournisseurs : on choisit au cadrage ce qui leur est transmis."
-          },
-          {
-            "type": "p",
-            "text": "Je ne donne pas d'avis juridique sur le RGPD ni sur les règles locales de protection des données. Appuyez-vous sur votre juriste ou sur votre délégué à la protection des données."
-          },
-          {
-            "type": "p",
-            "text": "La gouvernance fixe qui fait quoi une fois le workflow en service. Quatre points sont à écrire :"
-          },
-          {
-            "type": "list",
-            "items": [
-              "Accès : qui modifie un workflow, qui lit les identifiants des outils ?",
-              "Sauvegardes : sont-elles régulières, et testées au moins une fois ?",
-              "Mises à jour : qui vérifie que les workflows tournent encore après une mise à jour ?",
-              "Validation : quelles décisions de l'agent IA une personne doit-elle confirmer ?"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "ma-methode-en-quatre-etapes",
-        "h2": "Ma méthode en quatre étapes",
-        "blocks": [
-          {
-            "type": "list",
-            "items": [
-              "Cadrage : vous me décrivez la tâche répétitive et les outils concernés.",
+              "Cadrage : nous repérons les outils traversés, les ressaisies et les critères de tri.",
               "Mesure : je vérifie que les données de départ sont justes.",
-              "Construction : je construis le workflow dans l'outil retenu au cadrage.",
-              "Remise : je vous remets les accès, la documentation et une alerte en cas d'échec."
+              "Construction : je construis le workflow et je prévois les cas d'erreur.",
+              "Remise : vous recevez les accès, la documentation et une alerte en cas d'échec."
             ]
           },
           {
@@ -5794,125 +5646,16 @@ export const CONTENT: Record<string, PageContent> = {
         ]
       },
       {
-        "id": "tarifs-d-un-consultant-en-automatisation",
-        "h2": "Tarifs d'un consultant en automatisation IA en Tunisie",
-        "blocks": [
-          {
-            "type": "table",
-            "head": [
-              "Formule",
-              "Pour quoi",
-              "Prix hors taxes"
-            ],
-            "rows": [
-              [
-                "Workflow, avec ou sans agent IA",
-                "Un workflow, de la conception à la remise",
-                "300 à 1 500 DT"
-              ],
-              [
-                "Journée",
-                "Mission facturée au temps passé",
-                "500 DT par jour"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Le prix d'un workflow dépend du nombre d'outils reliés, du volume de données et des cas particuliers à prévoir, une demande incomplète par exemple. Je le chiffre après avoir compris le besoin. Il n'y a pas de budget minimum."
-          },
-          {
-            "type": "p",
-            "text": "Les abonnements aux outils (n8n, modèle d'IA, serveur) sont à votre charge. En Tunisie, la TVA de 19 % s'ajoute. En France, la facture est sans taxe."
-          },
-          {
-            "type": "link",
-            "text": "Tous les tarifs",
-            "href": "/tarifs/"
-          }
-        ]
-      },
-      {
-        "id": "automatisation-ia-et-referencement-natur",
-        "h2": "Automatisation IA et référencement naturel (SEO)",
+        "id": "pourquoi-me-confier-vos-leads-publicitai",
+        "h2": "Pourquoi me confier vos leads publicitaires ?",
         "blocks": [
           {
             "type": "p",
-            "text": "L'automatisation sert le référencement naturel (SEO) sur les tâches de contrôle : suivi, alertes, listes."
-          },
-          {
-            "type": "table",
-            "head": [
-              "Tâche SEO",
-              "Ce que fait le workflow",
-              "Limite"
-            ],
-            "rows": [
-              [
-                "Suivi des positions",
-                "Relève les données de Google Search Console chaque semaine",
-                "Le workflow signale, une personne décide"
-              ],
-              [
-                "Contrôle technique",
-                "Alerte quand une page renvoie une erreur",
-                "Il faut une personne pour corriger"
-              ],
-              [
-                "Maillage interne",
-                "Liste les pages sans lien entrant",
-                "Le choix des liens reste éditorial"
-              ],
-              [
-                "Brouillon d'article",
-                "Prépare un plan à partir de vos sources",
-                "Une personne écrit, vérifie et signe"
-              ]
-            ]
+            "text": "Je gère des comptes Google Ads et Meta Ads depuis 2022, et je construis des automatisations depuis 2025. Je peux donc suivre une demande depuis la campagne qui l'a amenée jusqu'à sa fiche dans le CRM."
           },
           {
             "type": "p",
-            "text": "Publier des pages en série pour gagner des positions expose le site aux règles de Google sur l'utilisation abusive de contenu à grande échelle, que le texte soit écrit par une IA ou non."
-          },
-          {
-            "type": "p",
-            "text": "Je produis des contenus à l'aide de l'IA en respectant les consignes de Google : le texte sert le lecteur, une personne le vérifie et le signe."
-          },
-          {
-            "type": "p",
-            "text": "Les moteurs IA, comme ChatGPT et les AI Overviews de Google, citent des pages. Un workflow relève ces citations chaque semaine. Je ne promets pas qu'une IA vous cite."
-          },
-          {
-            "type": "link",
-            "text": "Consultant SEO en Tunisie : le service",
-            "href": "/services/seo/"
-          },
-          {
-            "type": "link",
-            "text": "Consultant GEO en Tunisie : le service",
-            "href": "/services/geo/"
-          }
-        ]
-      },
-      {
-        "id": "automatisation-google-ads-et-meta-ads",
-        "h2": "Automatisation, Google Ads et Meta Ads",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "L'automatisation relie la publicité à ce qui se passe après le clic."
-          },
-          {
-            "type": "list",
-            "items": [
-              "Lead : une demande Google Ads ou Meta Ads arrive dans le CRM sans ressaisie.",
-              "Qualification : chaque lead porte sa qualification dans le CRM.",
-              "Reporting : les chiffres des deux régies arrivent dans le même tableau chaque semaine."
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Je gère des comptes Google Ads depuis 2022. Un workflow de leads se construit sur un compte dont je comprends les campagnes, les formulaires et les conversions."
+            "text": "Je travaille seul. Pendant une absence, personne ne me remplace. Je ne prends pas les projets d'ERP complet, d'application métier ou qui demandent plusieurs développeurs : une agence de développement leur convient mieux."
           },
           {
             "type": "link",
@@ -5926,118 +5669,8 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Envoyer les leads Meta sur WhatsApp",
-            "href": "/ressources/meta-ads/leads-meta-whatsapp/"
-          }
-        ]
-      },
-      {
-        "id": "quand-l-automatisation-ia-n-est-pas-la-b",
-        "h2": "Quand l'automatisation IA n'est pas la bonne réponse",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "L'automatisation IA ne convient pas à tous les projets. Un workflow n'a pas de sens dans quatre cas."
-          },
-          {
-            "type": "list",
-            "items": [
-              "Tâche rare : elle revient une fois par mois, le workflow ne se rembourse pas.",
-              "Processus instable : les étapes changent chaque semaine, il faut d'abord les fixer.",
-              "Projet lourd : un ERP complet, une application métier ou un volume extrême en temps réel ne relèvent pas de mon offre.",
-              "Équipe à plein temps : un projet qui demande plusieurs développeurs n'est pas pour un consultant seul."
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Je travaille seul : pendant une absence, personne ne me remplace."
-          },
-          {
-            "type": "p",
-            "text": "Si vous voulez construire vos workflows vous-même, la formation vous servira plus qu'une prestation."
-          },
-          {
-            "type": "link",
-            "text": "Formation n8n",
-            "href": "/formations/n8n/"
-          },
-          {
-            "type": "link",
-            "text": "Formation IA en entreprise",
-            "href": "/formations/intelligence-artificielle/"
-          }
-        ]
-      },
-      {
-        "id": "consultant-en-automatisation-ia-ou-agenc",
-        "h2": "Consultant en automatisation IA ou agence",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Un consultant convient à un périmètre net et à un interlocuteur unique. Une agence convient à un projet qui mobilise plusieurs métiers en même temps : développement, design, gestion de projet."
-          },
-          {
-            "type": "table",
-            "head": [
-              "Critère",
-              "Consultant",
-              "Agence"
-            ],
-            "rows": [
-              [
-                "Interlocuteur",
-                "La personne qui construit le workflow",
-                "Un chef de projet, puis l'équipe"
-              ],
-              [
-                "Périmètre",
-                "Un à quelques workflows",
-                "Plusieurs chantiers en parallèle"
-              ],
-              [
-                "Développement sur mesure",
-                "Hors de mon offre : application métier, ERP",
-                "Applications et intégrations lourdes"
-              ],
-              [
-                "Marketing",
-                "Je pilote aussi le SEO, Google Ads et Meta Ads",
-                "Selon l'agence"
-              ]
-            ]
-          },
-          {
-            "type": "p",
-            "text": "Une automatisation nourrit un reporting, un suivi de leads ou une campagne. Comme je pilote aussi ces sujets, vous n'avez pas à coordonner deux prestataires."
-          },
-          {
-            "type": "link",
-            "text": "Consultant ou agence : comment choisir",
-            "href": "/ressources/choisir/freelance-ou-agence-seo/"
-          }
-        ]
-      },
-      {
-        "id": "qui-construit-vos-workflows",
-        "h2": "Qui construit vos workflows",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Je suis aussi consultant en SEO, GEO, Google Ads et Meta Ads. Je fais du SEO depuis 2013 et je gère des comptes Google Ads depuis 2022. Je construis des automatisations depuis 2025 pour ces métiers : relier les leads au CRM, produire un reporting."
-          },
-          {
-            "type": "p",
-            "text": "Mes outils : Google Analytics 4, Google Tag Manager, Shopify, Klaviyo, Zapier, n8n, Semrush et Screaming Frog."
-          },
-          {
-            "type": "link",
             "text": "Parcours de Majed Ayari",
             "href": "/a-propos/"
-          },
-          {
-            "type": "link",
-            "text": "Tous mes services",
-            "href": "/services/"
           }
         ]
       }
@@ -6045,39 +5678,19 @@ export const CONTENT: Record<string, PageContent> = {
     "faq": [
       {
         "q": "Combien coûte une automatisation IA en Tunisie ?",
-        "a": "Un workflow coûte de 300 à 1 500 DT hors taxes, de la conception à la remise. Le prix dépend du nombre d'outils reliés et du volume de données. Ce prix vaut aussi pour un workflow avec agent IA. Les abonnements aux outils sont à votre charge."
+        "a": "Un workflow coûte de 300 à 1 500 DT hors taxes, de la conception à la remise, avec ou sans agent IA. Le prix dépend du nombre d'outils à relier et des cas particuliers."
       },
       {
         "q": "Quelle différence entre un workflow et un agent IA ?",
         "a": "Un workflow suit des étapes fixes, écrites à l'avance. Un agent IA contient un modèle d'IA qui décide de la suite d'après ce qu'il lit, par exemple transmettre ou écarter une demande."
       },
       {
-        "q": "Faut-il un agent IA pour automatiser une tâche ?",
-        "a": "Non, une règle fixe suffit quand les étapes ne changent pas. L'IA sert quand il faut lire ou rédiger du texte : une demande de devis, un e-mail, un avis client."
+        "q": "Pouvez-vous relier un autre CRM que HubSpot ?",
+        "a": "Oui, si votre CRM propose une API, c'est-à-dire un accès prévu pour les autres logiciels. Je le vérifie au cadrage, avant de chiffrer."
       },
       {
-        "q": "Combien de temps faut-il pour automatiser un processus ?",
-        "a": "Je donne le délai après avoir compris le besoin, pas avant."
-      },
-      {
-        "q": "Mes données restent-elles chez moi ?",
-        "a": "En partie seulement : avec n8n installé sur votre serveur, le workflow et son historique restent chez vous. Ce que le workflow envoie à un modèle d'IA ou à votre CRM va chez ces fournisseurs."
-      },
-      {
-        "q": "Un agent IA peut-il se tromper ?",
-        "a": "Oui, un modèle d'IA peut mal qualifier une demande. Prévoyez qu'une personne relise les demandes signalées comme incertaines, plus un échantillon des autres, et confirme les décisions qui engagent l'entreprise, un devis par exemple."
-      },
-      {
-        "q": "Que se passe-t-il quand un workflow tombe en panne ?",
-        "a": "Un workflow s'arrête quand un outil change ou qu'un identifiant expire. Je remets chaque workflow avec une alerte en cas d'échec, pour ne pas le découvrir trois semaines plus tard."
-      },
-      {
-        "q": "n8n est-il adapté à mon entreprise ?",
-        "a": "n8n, installé sur votre serveur, est adapté si le workflow et son historique doivent rester chez vous, ou si la logique se complique. Avec quelques automatisations simples et personne pour surveiller un serveur, Zapier ou Make suffisent."
-      },
-      {
-        "q": "Construisez-vous des chatbots WhatsApp ?",
-        "a": "Oui, un chatbot WhatsApp fait partie de mon offre. Il répond aux questions courantes et transmet la demande à votre équipe. Le périmètre se fixe au cadrage."
+        "q": "Combien de temps faut-il pour mettre en place un workflow ?",
+        "a": "Je donne le délai après avoir compris le besoin. Il dépend surtout des accès aux outils et du nombre de cas à prévoir."
       },
       {
         "q": "Travaillez-vous avec des entreprises hors de Tunisie ?",
@@ -6085,8 +5698,8 @@ export const CONTENT: Record<string, PageContent> = {
       }
     ],
     "cta": {
-      "title": "Parlons de votre première automatisation",
-      "text": "Décrivez-moi la tâche que vous refaites chaque semaine et les outils concernés. Je vous dis si un workflow a du sens, et je vous envoie un devis écrit.",
+      "title": "Où se perdent vos demandes aujourd'hui ?",
+      "text": "Montrez-moi le chemin d'une demande, de l'annonce au premier appel. Je vous dis si un workflow vous serait utile, puis je vous envoie un devis écrit. Réponse sous 48 heures.",
       "label": "Réserver un diagnostic"
     }
   },

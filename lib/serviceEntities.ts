@@ -133,20 +133,21 @@ export const SERVICE_ENTITIES: Record<string, { about: LinkedEntity[]; mentions:
       e("LinkedIn", "Q213660", "https://fr.wikipedia.org/wiki/LinkedIn"),
     ],
   },
+  // Page recentrée sur les leads publicitaires le 30/12/2026 : identifiants vérifiés dans l'API Wikidata.
   S60: {
     about: [
-      e("Intelligence artificielle", "Q11660", "https://fr.wikipedia.org/wiki/Intelligence_artificielle"),
       e("Automatisation", "Q12076007", "https://fr.wikipedia.org/wiki/Automatisme"),
+      e("Gestion de la relation client", "Q485643", "https://fr.wikipedia.org/wiki/Gestion_de_la_relation_client"),
     ],
     mentions: [
+      e("Intelligence artificielle", "Q11660", "https://fr.wikipedia.org/wiki/Intelligence_artificielle"),
       e("Workflow", "Q627335", "https://fr.wikipedia.org/wiki/Workflow"),
-      e("Tunisie", "Q948", "https://fr.wikipedia.org/wiki/Tunisie"),
+      e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),
+      e("HubSpot", "Q5926631", "https://fr.wikipedia.org/wiki/HubSpot"),
+      e("WhatsApp", "Q1049511", "https://fr.wikipedia.org/wiki/WhatsApp"),
+      { name: "n8n", sameAs: [] },
       e("Consultant", "Q15978655", "https://fr.wikipedia.org/wiki/Consultant"),
-      e("Apprentissage automatique", "Q2539", "https://fr.wikipedia.org/wiki/Apprentissage_automatique"),
-      e("Google", "Q95", "https://fr.wikipedia.org/wiki/Google"),
-      e("Courrier électronique", "Q9158", "https://fr.wikipedia.org/wiki/Courrier_%C3%A9lectronique"),
-      e("Microsoft", "Q2283", "https://fr.wikipedia.org/wiki/Microsoft"),
-      e("Réseaux sociaux", "Q3220391", "https://fr.wikipedia.org/wiki/R%C3%A9seau_social_(Internet)"),
+      e("Tunisie", "Q948", "https://fr.wikipedia.org/wiki/Tunisie"),
     ],
   },
 };
