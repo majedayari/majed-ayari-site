@@ -62,6 +62,13 @@ export function childrenOf(url: string) {
   return PAGES.filter((p) => p.url !== url && p.cluster !== "Légal" && parentOf(p.url)?.url === url);
 }
 
+/** Cartes d'un hub. Rubrique Ressources : seulement les pages publiées ; /ressources/ liste tous ses articles, à tout niveau. */
+export function hubItems(page: SitePage) {
+  if (page.id === "R-00") return PAGES.filter((p) => p.id !== page.id && p.url.startsWith(page.url) && isPublished(p));
+  const kids = childrenOf(page.url);
+  return page.url.startsWith("/ressources/") ? kids.filter(isPublished) : kids;
+}
+
 /** Fil d'Ariane : on ne garde que les ancêtres qui existent comme pages. */
 export function breadcrumbsOf(url: string) {
   const s = slugOf(url);

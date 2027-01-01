@@ -2081,7 +2081,8 @@
    "label": "Ressources",
    "silo": "/ressources/",
    "url": "/ressources/",
-   "h1": "Ressources : guides SEO, référencement IA, Google Ads, Meta Ads et automatisation",
+   "h1": "Guides marketing digital en Tunisie : Google Ads, mesure et cas réels",
+   "seoTitle": "Guides marketing digital en Tunisie : Google Ads et mesure",
    "pageType": "Pilier (hub ressources)",
    "primaryQuery": "guides marketing digital tunisie",
    "queries": [
@@ -2103,7 +2104,7 @@
    "status": "squelette",
    "tunisie": {
     "title": "Des guides écrits depuis la Tunisie",
-    "text": "Ces guides sont rédigés depuis la Tunisie par un consultant qui gère des comptes en France et au Québec : chaque exemple précise le marché concerné.",
+    "text": "J'écris ces guides depuis Hammamet, à partir de relevés faits sur la Tunisie et de comptes publicitaires que j'analyse. Ces comptes ne sont pas tous tunisiens.",
     "query": "blog seo tunisie",
     "link": "S00"
    }

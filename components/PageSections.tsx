@@ -21,6 +21,16 @@ function Txt({ text }: { text: string }) {
   );
 }
 
+const CELL_LINK = /\[([^\]]+)\]\((\/[^)\s]*)\)/;
+
+/** Cellule de tableau : texte simple, ou texte avec un lien interne écrit « [texte](/url/) ». */
+function Cell({ text }: { text: string }) {
+  const m = text.match(CELL_LINK);
+  if (!m) return <Txt text={text} />;
+  const i = m.index ?? 0;
+  return <><Txt text={text.slice(0, i)} /><a href={m[2]} className="font-medium text-accent">{m[1]}</a><Txt text={text.slice(i + m[0].length)} /></>;
+}
+
 export function BlockView({ b }: { b: Block }) {
   switch (b.type) {
     case "p":
@@ -45,7 +55,7 @@ export function BlockView({ b }: { b: Block }) {
     case "table":
       return (
         <div className="mt-6 overflow-x-auto border border-ink/20">
-          <table className="w-full min-w-[32rem] text-left text-sm">
+          <table className={`w-full text-left text-sm ${b.head.length > 2 ? "min-w-[32rem]" : ""}`}>
             <thead className="bg-cream">
               <tr>{b.head.map((h, i) => <th key={i} scope="col" className="mono px-4 py-3 text-muted"><Money text={h} /></th>)}</tr>
             </thead>
@@ -53,7 +63,7 @@ export function BlockView({ b }: { b: Block }) {
               {b.rows.map((r, i) => (
                 <tr key={i} className="border-t border-ink/15 align-top">
                   {r.map((c, j) => (
-                    <td key={j} className={`px-4 py-3 leading-relaxed ${j === 0 ? "font-semibold text-ink" : "text-muted"}`}><Txt text={c} /></td>
+                    <td key={j} className={`px-4 py-3 leading-relaxed ${j === 0 ? "font-semibold text-ink" : "text-muted"}`}><Cell text={c} /></td>
                   ))}
                 </tr>
               ))}

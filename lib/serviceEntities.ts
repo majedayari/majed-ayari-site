@@ -9,6 +9,20 @@ export type LinkedEntity = { name: string; sameAs: string[] };
 const e = (name: string, q: string, wiki: string): LinkedEntity => ({ name, sameAs: [`https://www.wikidata.org/wiki/${q}`, wiki] });
 
 export const SERVICE_ENTITIES: Record<string, { about: LinkedEntity[]; mentions: LinkedEntity[] }> = {
+  // Hub Ressources. Identifiants vérifiés dans l'API Wikipédia le 31/12/2026.
+  "R-00": {
+    about: [
+      e("Marketing numérique", "Q189507", "https://fr.wikipedia.org/wiki/Marketing_%C3%A9lectronique"),
+      e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),
+    ],
+    mentions: [
+      e("Google Analytics", "Q220577", "https://fr.wikipedia.org/wiki/Google_Analytics"),
+      e("Taux de conversion", "Q2604926", "https://fr.wikipedia.org/wiki/Taux_de_conversion"),
+      e("Optimisation pour les moteurs de recherche", "Q180711", "https://fr.wikipedia.org/wiki/Optimisation_pour_les_moteurs_de_recherche"),
+      e("Tunisie", "Q948", "https://fr.wikipedia.org/wiki/Tunisie"),
+      { name: "Meta Ads", sameAs: [] },
+    ],
+  },
   // Identifiants vérifiés dans l'API Wikidata le 30/12/2026. La carte technologique n'a pas de fiche : nom seul.
   // Identifiants vérifiés dans l'API Wikidata le 31/12/2026. Performance Max n'a pas de fiche : nom seul.
   "R-A00": {

@@ -1,4 +1,4 @@
-import { backlinksOf, breadcrumbsOf, childrenOf, contextualLinks, isPublished, PERSONAS, type SitePage } from "@/lib/structure";
+import { backlinksOf, breadcrumbsOf, contextualLinks, hubItems, isPublished, PERSONAS, type SitePage } from "@/lib/structure";
 import { Money } from "@/components/Money";
 import { assertNoPlaceholders, getContent } from "@/lib/pageContent";
 import { PageSections } from "@/components/PageSections";
@@ -17,7 +17,7 @@ const SHOW_BRIEF = process.env.NODE_ENV === "development";
  *  En `npm run dev`, un encadré « brief seovoc » rappelle la cible de la page (jamais dans le build). */
 export function PageTemplate({ page }: { page: SitePage }) {
   const crumbs = breadcrumbsOf(page.url);
-  const children = childrenOf(page.url);
+  const children = hubItems(page);
   const related = contextualLinks(page);
   const linked = backlinksOf(page);
   const isContact = page.id === "H05";
@@ -75,7 +75,7 @@ export function PageTemplate({ page }: { page: SitePage }) {
 
           {children.length > 0 && (
             <div className="mt-16">
-              <h2>Dans cette rubrique</h2>
+              <h2>{page.id === "R-00" ? "Tous les guides publiés" : "Dans cette rubrique"}</h2>
               <ul className="mt-6 grid gap-[18px] sm:grid-cols-2 lg:grid-cols-3">
                 {children.map((c) => (
                   <li key={c.id}>

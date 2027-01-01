@@ -13,7 +13,7 @@ const postal = (o: (typeof OFFICES)[number]) => ({
   addressRegion: o.region,
   addressCountry: o.countryCode,
 });
-import { breadcrumbsOf, childrenOf, isPublished, type SitePage } from "@/lib/structure";
+import { breadcrumbsOf, hubItems, isPublished, type SitePage } from "@/lib/structure";
 import { getCase } from "@/lib/cases";
 import { getContent } from "@/lib/pageContent";
 
@@ -91,7 +91,7 @@ function mainEntity(p: SitePage) {
         "@type": "CollectionPage",
         mainEntity: {
           "@type": "ItemList",
-          itemListElement: childrenOf(p.url).map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.label, url: abs(c.url) })),
+          itemListElement: hubItems(p).map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.label, url: abs(c.url) })),
         },
       };
     case "ContactPage":

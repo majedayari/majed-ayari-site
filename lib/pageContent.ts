@@ -39,6 +39,186 @@ export type PageContent = {
 const MARKER = /\[À (COMPLÉTER|CONFIRMER)[^\]]*\]/g;
 
 export const CONTENT: Record<string, PageContent> = {
+  // ───────── R-00 · Hub Ressources ─────────
+  "R-00": {
+    "meta": "Guides marketing digital pour les entreprises en Tunisie : coût d'un clic Google Ads, paiement, conversions à vérifier et trois études de cas chiffrées.",
+    "answer": "Ces guides marketing digital aident une entreprise en Tunisie à lancer Google Ads, à payer ses annonces et à compter ses vraies demandes. Vous trouverez ici quatre guides et trois études de cas, avec des chiffres datés. Commencez par la ligne du tableau qui décrit votre problème.",
+    "sections": [
+      {
+        "id": "quel-guide-lire-selon-votre-probleme",
+        "h2": "Quel guide lire selon votre problème ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Chaque guide répond à un problème précis et se lit seul."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Votre problème",
+              "À lire"
+            ],
+            "rows": [
+              [
+                "Je n'ai jamais fait de publicité sur Google",
+                "[Guide Google Ads en Tunisie](/ressources/google-ads/), 12 min"
+              ],
+              [
+                "Ma carte est refusée ou plafonnée",
+                "[Payer Google Ads depuis la Tunisie](/ressources/google-ads/payer-google-ads-depuis-la-tunisie/), 9 min"
+              ],
+              [
+                "Google Ads dépense, personne ne me contacte",
+                "[Google Ads sans conversion](/ressources/google-ads/zero-conversion/), 8 min"
+              ],
+              [
+                "Mes outils n'affichent pas le même chiffre",
+                "[Conversions GA4 et Google Ads](/ressources/mesure/conversions-ga4-google-ads/), 10 min"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "comment-lancer-et-payer-google-ads-en-tu",
+        "h2": "Comment lancer et payer Google Ads en Tunisie ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pour lancer Google Ads en Tunisie, il faut un budget de test et une carte que Google accepte. Deux guides couvrent ces points."
+          },
+          {
+            "type": "p",
+            "text": "Le guide Google Ads donne le coût moyen d'un clic sur neuf recherches faites en Tunisie, de 0,06 dollar pour « climatiseur tunisie » à 1,43 dollar pour « création site web tunisie » (relevé du 31 décembre 2026). Il explique ensuite le calcul du budget et les huit étapes d'une première campagne."
+          },
+          {
+            "type": "link",
+            "text": "Lire le guide Google Ads en Tunisie",
+            "href": "/ressources/google-ads/"
+          },
+          {
+            "type": "p",
+            "text": "Le deuxième guide traite du paiement. La Banque Centrale de Tunisie plafonne la carte technologique, la carte prévue pour les achats en ligne à l'étranger, à 10 000 dinars par an pour une société. Le guide cite les circulaires et liste les questions à poser à votre banque."
+          },
+          {
+            "type": "link",
+            "text": "Payer Google Ads depuis la Tunisie",
+            "href": "/ressources/google-ads/payer-google-ads-depuis-la-tunisie/"
+          }
+        ]
+      },
+      {
+        "id": "que-faire-quand-la-publicite-ne-rapporte",
+        "h2": "Que faire quand la publicité ne rapporte rien ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Vérifiez d'abord ce que vos outils comptent, avant de changer vos annonces. Une demande peut arriver sans être comptée, et un simple clic compte parfois comme une demande."
+          },
+          {
+            "type": "p",
+            "text": "Le guide « Google Ads sans conversion » part d'un compte réel : 183 clics et 0 conversion du 1er au 29 décembre 2026. Il donne l'ordre des contrôles et le nombre de clics à attendre avant de s'inquiéter."
+          },
+          {
+            "type": "link",
+            "text": "Google Ads dépense sans convertir : les causes à vérifier",
+            "href": "/ressources/google-ads/zero-conversion/"
+          },
+          {
+            "type": "p",
+            "text": "Le guide sur les conversions compare Google Analytics 4 (GA4), l'outil de statistiques de Google, avec Google Ads. Pour le même formulaire, en octobre 2026, la balise de Google Ads comptait 199 conversions, et l'import depuis GA4 en comptait 143. La liste des demandes reçues par l'entreprise a servi à les départager."
+          },
+          {
+            "type": "link",
+            "text": "Comparer les conversions GA4 et Google Ads",
+            "href": "/ressources/mesure/conversions-ga4-google-ads/"
+          }
+        ]
+      },
+      {
+        "id": "ou-trouver-des-etudes-de-cas-chiffrees",
+        "h2": "Où trouver des études de cas chiffrées ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Trois études de cas chiffrées sont en ligne sur ce site. Chacune donne la période, les captures ou les sources, et les limites du résultat."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Google Ads, mars 2026 : 301 conversions affichées, dont 34 formulaires seulement.",
+              "Meta Ads, juillet 2026 : deux objectifs de campagne comparés, avec un coût par achat après un clic presque quatre fois plus bas pour l'objectif Ventes, sur de petits volumes.",
+              "SEO, de septembre 2025 à septembre 2026 : 63 % de clics Google en plus pour un site de formation."
+            ]
+          },
+          {
+            "type": "link",
+            "text": "Conversions Google Ads faussées",
+            "href": "/etudes-de-cas/conversions-faussees-google-ads/"
+          },
+          {
+            "type": "link",
+            "text": "Meta Ads : objectif Trafic ou Ventes",
+            "href": "/etudes-de-cas/meta-ads-trafic-ou-ventes/"
+          },
+          {
+            "type": "link",
+            "text": "SEO : un site de formation sur un an",
+            "href": "/etudes-de-cas/seo-habilitation-electrique/"
+          }
+        ]
+      },
+      {
+        "id": "d-ou-viennent-les-chiffres-de-ces-guides",
+        "h2": "D'où viennent les chiffres de ces guides ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Les chiffres viennent des comptes que j'ai analysés et de sources publiques. Côté comptes : Google Ads, Meta Ads, Google Analytics, Search Console et les demandes reçues par l'entreprise. Côté public : les prix du clic estimés par Google et relevés avec l'outil DataForSEO, les pages d'aide de Google et de Meta, et les circulaires de la Banque Centrale de Tunisie. Les clients restent anonymes, sauf accord de leur part."
+          },
+          {
+            "type": "p",
+            "text": "Un compte ne représente pas tout un secteur, et les réglages de Google changent. Regardez la date de publication en haut du guide avant d'appliquer un conseil."
+          }
+        ]
+      },
+      {
+        "id": "quels-sujets-manquent-encore",
+        "h2": "Quels sujets manquent encore ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Je n'ai pas encore publié de guide sur le SEO, Meta Ads, la visibilité dans ChatGPT et l'automatisation. Ces guides viendront quand j'aurai assez de données pour les écrire. En attendant, mes pages de services expliquent ma façon de travailler et mes prix."
+          },
+          {
+            "type": "link",
+            "text": "Voir les services et les prix",
+            "href": "/services/"
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Ces guides sont-ils gratuits ?",
+        "a": "Oui, les quatre guides et les trois études de cas se lisent gratuitement, sans inscription et sans laisser d'adresse e-mail."
+      },
+      {
+        "q": "Par quel guide commencer quand on débute ?",
+        "a": "Commencez par le guide Google Ads si vos clients cherchent déjà votre service sur Google. Il indique aussi les cas où la publicité sur Google ne convient pas, par exemple un produit que personne ne cherche encore."
+      },
+      {
+        "q": "Les conseils valent-ils hors de Tunisie ?",
+        "a": "La plupart des réglages et des contrôles valent aussi ailleurs. Le coût des clics, les moyens de paiement et certains formats, comme les annonces Shopping, changent selon le pays."
+      }
+    ],
+    "cta": {
+      "title": "Votre cas n'est pas dans la liste ?",
+      "text": "Je suis Majed Ayari, consultant à Hammamet. Décrivez-moi votre problème pendant un diagnostic gratuit de 30 minutes. Vous recevez un compte rendu écrit sous 48 heures.",
+      "label": "Réserver un diagnostic"
+    }
+  },
+  // ───────── fin R-00 ─────────
   // ───────── R-A00 · Guide Google Ads ─────────
   "R-A00": {
     "published": "2026-12-31",
