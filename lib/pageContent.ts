@@ -181,21 +181,6 @@ export const CONTENT: Record<string, PageContent> = {
             "text": "Un compte ne représente pas tout un secteur, et les réglages de Google changent. Regardez la date de publication en haut du guide avant d'appliquer un conseil."
           }
         ]
-      },
-      {
-        "id": "quels-sujets-manquent-encore",
-        "h2": "Quels sujets manquent encore ?",
-        "blocks": [
-          {
-            "type": "p",
-            "text": "Je n'ai pas encore publié de guide sur le SEO, Meta Ads, la visibilité dans ChatGPT et l'automatisation. Ces guides viendront quand j'aurai assez de données pour les écrire. En attendant, mes pages de services expliquent ma façon de travailler et mes prix."
-          },
-          {
-            "type": "link",
-            "text": "Voir les services et les prix",
-            "href": "/services/"
-          }
-        ]
       }
     ],
     "faq": [
