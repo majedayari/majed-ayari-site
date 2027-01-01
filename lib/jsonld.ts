@@ -1,4 +1,4 @@
-import { CAREER, CERTIFICATIONS, EDUCATION, FAQS, GBP, ICPS, OFFICES, PROOFS, SITE, SOCIALS, TOOLS } from "@/lib/data";
+import { CAREER, CERTIFICATIONS, EDUCATION, FAQS, GBP, ICPS, NAMESAKES, OFFICES, PROOFS, SITE, SOCIALS, TOOLS } from "@/lib/data";
 import { sameAsOf, thing } from "@/lib/entities";
 import { formuleOffers, offerCatalog, offersOfPage } from "@/lib/offers";
 import { ogImage } from "@/lib/og";
@@ -23,6 +23,8 @@ const SERVICE_ID = `${SITE.url}/#service`;
 const AREA_SERVED = ["Tunisie", "France", "Canada"].map((c) => thing(c, "Country"));
 const EVENT_ID = `${SITE.url}/#seo-camp-day-lille-2019`;
 const abs = (url: string) => `${SITE.url}${url}`;
+/** Chaque page est reliée à la même entité Person (désambiguïsation du nom). */
+const PAGE_OWNER = { author: { "@id": PERSON_ID }, publisher: { "@id": PERSON_ID } };
 
 /** « Search engine optimization (Q180711) » → entité avec sameAs Wikidata et Wikipédia (lib/entities.ts). */
 function aboutOf(about: string) {
@@ -113,6 +115,7 @@ export function pageJsonLd(p: SitePage) {
     url: abs(p.url),
     inLanguage: "fr",
     isPartOf: { "@id": WEBSITE_ID },
+    ...PAGE_OWNER,
     primaryImageOfPage: imageOf(p),
     breadcrumb: { "@id": `${abs(p.url)}#breadcrumb` },
     // Pages de service rédigées : about et mentions viennent du rapport d'entités de la page (lib/serviceEntities.ts).
@@ -169,6 +172,15 @@ export const siteJsonLd = {
       alternateName: "Majed Ayari consultant SEO",
       jobTitle: SITE.role,
       description: `Consultant SEO, GEO, Google Ads et Meta Ads. ${SITE.workFrom}`,
+      disambiguatingDescription: SITE.disambiguation,
+      // « Personne différente de » : propriété OWL écrite en IRI complète, car schema.org n'a pas d'équivalent à l'inverse de sameAs.
+      "http://www.w3.org/2002/07/owl#differentFrom": NAMESAKES.map((n) => ({
+        "@type": "Person",
+        ...(n.wikidata && { "@id": `http://www.wikidata.org/entity/${n.wikidata}` }),
+        name: n.name,
+        description: n.description,
+        ...(n.wikidata ? { sameAs: [`https://www.wikidata.org/wiki/${n.wikidata}`, n.url] } : { url: n.url }),
+      })),
       url: `${SITE.url}/a-propos/`,
       mainEntityOfPage: `${SITE.url}/a-propos/`,
       worksFor: { "@id": SERVICE_ID },
@@ -211,7 +223,8 @@ export const siteJsonLd = {
         ...(c.image && { image: `${SITE.url}${c.image}` }),
       })),
       // sameAs : uniquement des profils fournis par Majed / vérifiés (06/10/2026)
-      sameAs: [...SOCIALS.map((s) => s.href), `https://www.google.com/search?kgmid=${GBP.kgId}`],
+      // L'identifiant Google /g/… désigne la fiche d'établissement : il est porté par ProfessionalService, pas par la personne.
+      sameAs: SOCIALS.map((s) => s.href),
       performerIn: { "@id": EVENT_ID },
       subjectOf: PROOFS.map((p) => ({ "@id": p.url })),
     },
@@ -244,18 +257,20 @@ export const siteJsonLd = {
       publisher: { "@type": "Organization", name: "Rocketlinks", url: "https://www.rocketlinks.com/" },
       contributor: [{ "@id": PERSON_ID }, { "@type": "Person", name: "Olivier Andrieu" }, { "@type": "Person", name: "Olivier Duffez" }],
     },
-    { "@type": "WebSite", "@id": WEBSITE_ID, url: SITE.url, name: SITE.name, inLanguage: "fr", publisher: { "@id": PERSON_ID } },
+    { "@type": "WebSite", "@id": WEBSITE_ID, url: SITE.url, name: SITE.name, inLanguage: "fr", about: { "@id": PERSON_ID }, publisher: { "@id": PERSON_ID } },
     {
       "@type": "ProfessionalService",
       "@id": SERVICE_ID,
       // Nom identique à la fiche Google (cohérence NAP) ; libellé long en alternateName
       name: GBP.name,
       alternateName: `${SITE.name} — ${SITE.role}`,
+      disambiguatingDescription: `Activité de conseil de Majed Ayari, consultant en marketing digital à Hammamet, en Tunisie : ${SITE.role.replace("Consultant ", "")}.`,
+      identifier: { "@type": "PropertyValue", propertyID: "Google Knowledge Graph ID", value: GBP.kgId },
       url: SITE.url,
       telephone: OFFICES.map((o) => o.phoneE164),
       hasMap: GBP.mapsUrl,
       image: `${SITE.url}${SITE.photo}`,
-      sameAs: [GBP.mapsUrl],
+      sameAs: [GBP.mapsUrl, `https://www.google.com/search?kgmid=${GBP.kgId}`],
       geo: { "@type": "GeoCoordinates", latitude: GBP.geo.lat, longitude: GBP.geo.lng },
       founder: { "@id": PERSON_ID },
       address: OFFICES.map(postal),
@@ -276,6 +291,7 @@ export const homeJsonLd = {
       name: `${SITE.name} · Consultant marketing digital en Tunisie, SEO et Google Ads`,
       inLanguage: "fr",
       isPartOf: { "@id": WEBSITE_ID },
+      ...PAGE_OWNER,
       about: { "@id": PERSON_ID },
       mainEntity: { "@id": SERVICE_ID },
       primaryImageOfPage: { "@type": "ImageObject", url: abs(ogImage("/")), width: 1200, height: 630 },

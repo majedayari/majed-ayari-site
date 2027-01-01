@@ -14,12 +14,23 @@ export const SITE = {
   phone: "+216 50 908 530",
   phoneE164: "+21650908530",
   url: "https://majed-ayari.com",
+  /** Désambiguïsation (JSON-LD, toutes les pages) : faits déjà affichés sur le site, puis absence de lien avec les homonymes, déclarée par Majed le 01/01/2027. */
+  disambiguation:
+    "Majed Ayari, consultant en marketing digital établi à Hammamet, en Tunisie : SEO depuis 2013, Google Ads et Meta Ads depuis 2022. Intervenant au SEO CAMP Day de Lille en 2019 et co-auteur du livre blanc Rocketlinks sur le netlinking. Aucun lien avec Yassine Ayari (blogueur et homme politique), Chedly Ayari (économiste et homme politique), Sayed Ayari (handballeur) et Michaël Béchir Ayari (analyste à l'International Crisis Group), ni avec les autres personnalités de la politique, de l'analyse et du sport qui portent ce nom : ce sont des personnes différentes.",
   tagline: "Arrêtez de choisir entre visibilité et rentabilité.",
   zones: "Basé en Tunisie · Clients en France et au Canada",
   /** Phrase de positionnement géographique, reprise dans le pied de page et le contact. */
   workFrom: "Je travaille depuis la Tunisie (Hammamet), pour des entreprises en France, au Canada et en Tunisie.",
   calendly: "/contact/",
 };
+
+/** Homonymes de nom à distinguer (owl:differentFrom). Identités vérifiées le 01/01/2027 : Wikidata, ou page officielle si aucune fiche Wikidata. */
+export const NAMESAKES: { name: string; description: string; wikidata?: string; url: string }[] = [
+  { name: "Yassine Ayari", description: "Blogueur et homme politique tunisien", wikidata: "Q12251558", url: "https://fr.wikipedia.org/wiki/Yassine_Ayari" },
+  { name: "Chedly Ayari", description: "Économiste et homme politique tunisien", wikidata: "Q2961945", url: "https://fr.wikipedia.org/wiki/Chedly_Ayari" },
+  { name: "Sayed Ayari", description: "Handballeur tunisien", wikidata: "Q19951776", url: "https://fr.wikipedia.org/wiki/Sayed_Ayari" },
+  { name: "Michaël Béchir Ayari", description: "Analyste à l'International Crisis Group", url: "https://www.crisisgroup.org/who-we-are/people/michael-bechir-ayari" },
+];
 
 export type Office = {
   label: string;
