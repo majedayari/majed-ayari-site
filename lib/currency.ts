@@ -33,8 +33,8 @@ export function formatPrice(min: number, max: number, cur: Exclude<Currency, "TN
   return `${a === b ? nf(a) : `${nf(a)} à ${nf(b)}`}\u00a0${SYMBOL[cur]}`;
 }
 
-/** Un montant en dinars dans un texte : « 600 à 2 000 DT », « 500 DT ». Groupes : minimum, maximum éventuel. */
-export const PRICE_RE = /(\d{1,3}(?:[ \u00a0\u202f]\d{3})*|\d+)(?:[ \u00a0\u202f]à[ \u00a0\u202f](\d{1,3}(?:[ \u00a0\u202f]\d{3})*|\d+))?[ \u00a0\u202f]DT\b/g;
+/** Un montant en dinars dans un texte : « 600 à 2 000 DT », « 500 DT ». Groupes : minimum, maximum éventuel. Un montant à virgule (« 3,15 DT ») n'est pas un prix : jamais converti. */
+export const PRICE_RE = /(?<![\d,.])(\d{1,3}(?:[ \u00a0\u202f]\d{3})*|\d+)(?:[ \u00a0\u202f]à[ \u00a0\u202f](\d{1,3}(?:[ \u00a0\u202f]\d{3})*|\d+))?[ \u00a0\u202f]DT\b/g;
 
 /** Phrase qui annonce la devise d'affichage : vraie seulement quand les prix sont montrés en dinars. */
 export const CURRENCY_NOTE_RE = /(?:affich|fix)[^ ]* en (?:dinars|DT)|sont en dinars/;

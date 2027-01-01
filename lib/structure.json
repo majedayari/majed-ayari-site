@@ -1697,7 +1697,8 @@
    "label": "Guide Google Ads",
    "silo": "/ressources/google-ads/",
    "url": "/ressources/google-ads/",
-   "h1": "Google Ads en Tunisie : le guide",
+   "h1": "Guide Google Ads en Tunisie : prix du clic, budget et première campagne",
+   "seoTitle": "Guide Google Ads en Tunisie : coût, budget, campagne",
    "pageType": "Pilier (guide)",
    "primaryQuery": "guide google ads",
    "queries": [
@@ -1725,7 +1726,7 @@
    "status": "squelette",
    "tunisie": {
     "title": "Google Ads depuis la Tunisie",
-    "text": "Ce guide part de la réalité tunisienne (paiement en devises, petits budgets) et la compare aux comptes français que je gère.",
+    "text": "Les prix du clic de ce guide sont relevés sur la Tunisie. Je suis basé à Hammamet et je gère aussi des comptes à distance, pour des annonceurs en France.",
     "query": "guide google ads tunisie",
     "link": "S30"
    }

@@ -39,6 +39,500 @@ export type PageContent = {
 const MARKER = /\[À (COMPLÉTER|CONFIRMER)[^\]]*\]/g;
 
 export const CONTENT: Record<string, PageContent> = {
+  // ───────── R-A00 · Guide Google Ads ─────────
+  "R-A00": {
+    "published": "2026-12-31",
+    "meta": "Guide Google Ads : la publicité sur Google pour une entreprise en Tunisie. Coût du clic sur neuf recherches, calcul du budget, réglages et cas réels.",
+    "answer": "Google Ads est la publicité de Google : votre entreprise choisit des mots clés, écrit une annonce et paie quand une personne clique. En Tunisie, le coût moyen d'un clic va de 0,06 à 1,43 dollar sur les neuf recherches relevées ici. Ce guide en tire un budget de test, puis une première campagne.",
+    "sections": [
+      {
+        "id": "comment-fonctionne-google-ads",
+        "h2": "Comment fonctionne Google Ads ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Google Ads lance une enchère à chaque recherche, puis décide quelles annonces s'affichent et dans quel ordre. Vous indiquez le montant maximal que vous acceptez de payer pour un clic. Le montant réel est souvent inférieur."
+          },
+          {
+            "type": "p",
+            "text": "Google classe les annonces selon six facteurs, dont votre enchère, la qualité de l'annonce et de la page ouverte après le clic, et la concurrence sur la recherche. Une page qui répond mal à la recherche peut donc vous coûter des positions, même avec une enchère élevée. Google donne un indice pour chaque mot clé : le niveau de qualité, noté de 1 à 10."
+          },
+          {
+            "type": "link",
+            "text": "Aide Google Ads : le classement des annonces",
+            "href": "https://support.google.com/google-ads/answer/1722122?hl=fr"
+          },
+          {
+            "type": "p",
+            "text": "Google Ads diffuse aussi des annonces sur YouTube, Gmail, Maps et des sites partenaires. Ce guide parle surtout du Réseau de Recherche, les résultats de Google, parce qu'une PME y rencontre des personnes qui cherchent déjà son service."
+          }
+        ]
+      },
+      {
+        "id": "google-ads-convient-il-a-votre-entrepris",
+        "h2": "Google Ads convient-il à votre entreprise ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Google Ads convient à une entreprise dont les clients tapent leur besoin dans Google. Trois cas appellent la prudence :"
+          },
+          {
+            "type": "p",
+            "text": "Personne ne cherche votre produit. L'annonce ne s'affiche presque pas, et les réseaux sociaux conviennent mieux à un produit nouveau."
+          },
+          {
+            "type": "p",
+            "text": "Votre marge est trop petite. Chaque vente doit payer tous les clics qui n'ont rien donné."
+          },
+          {
+            "type": "p",
+            "text": "Personne ne répond aux demandes. Un appel manqué coûte le même prix qu'un appel pris."
+          },
+          {
+            "type": "p",
+            "text": "Vous vendez en ligne ? Google a aussi des annonces Shopping, avec photo et prix du produit. La Tunisie ne figure pas dans sa liste des pays acceptés, relevée le 31 décembre 2026 : vérifiez avant d'y compter."
+          },
+          {
+            "type": "link",
+            "text": "Aide Merchant Center : pays et devises acceptés",
+            "href": "https://support.google.com/merchants/answer/160637?hl=fr"
+          },
+          {
+            "type": "p",
+            "text": "Votre métier dépend d'un ordre professionnel, comme les médecins ou les avocats ? Vérifiez ses règles sur la publicité avant de créer un compte."
+          }
+        ]
+      },
+      {
+        "id": "combien-coute-un-clic-sur-google-ads-en-",
+        "h2": "Combien coûte un clic sur Google Ads en Tunisie ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un clic coûte en moyenne de 0,06 à 1,43 dollar sur les neuf recherches du tableau, soit de 0,19 à 4,50 dinars environ. Ce sont des données Google Ads obtenues par DataForSEO, pour des recherches faites en Tunisie."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Recherche",
+              "Coût moyen d'un clic",
+              "Recherches par mois"
+            ],
+            "rows": [
+              [
+                "hotel hammamet",
+                "0,32 $",
+                "14 800"
+              ],
+              [
+                "location voiture tunisie",
+                "0,36 $",
+                "12 100"
+              ],
+              [
+                "climatiseur tunisie",
+                "0,06 $",
+                "1 600"
+              ],
+              [
+                "location voiture djerba",
+                "0,43 $",
+                "1 000"
+              ],
+              [
+                "agence immobilière tunis",
+                "0,17 $",
+                "720"
+              ],
+              [
+                "déménagement tunis",
+                "1,18 $",
+                "320"
+              ],
+              [
+                "panneau solaire tunisie",
+                "0,49 $",
+                "320"
+              ],
+              [
+                "création site web tunisie",
+                "1,43 $",
+                "170"
+              ],
+              [
+                "assurance auto tunisie",
+                "0,28 $",
+                "70"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Relevé du 31 décembre 2026, en dollars américains. Les volumes sont des moyennes de décembre 2025 à novembre 2026. Les dinars sont calculés à 3,15 dinars le dollar, cours arrondi de la Banque Centrale de Tunisie du 29 décembre 2026."
+          },
+          {
+            "type": "p",
+            "text": "L'Outil de planification des mots clés, gratuit dans Google Ads, donne aussi la fourchette des enchères qui placent une annonce en haut de la première page. Le coût moyen dépasse cette fourchette sur quatre recherches, dont « déménagement tunis ». Pour fixer votre prix maximal, prenez le plus élevé entre le coût moyen et l'enchère haute, puis ajustez selon les clics obtenus."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/guide-google-ads/encheres-haut-de-page-tunisie.svg",
+            "alt": "Graphique : enchères de haut de page en Tunisie pour neuf recherches, de 0,02 à 0,09 dollar pour « climatiseur tunisie » à 0,44 à 0,85 dollar pour « déménagement tunis »",
+            "width": 640,
+            "height": 760,
+            "caption": "Enchères de haut de page, fourchettes basse et haute, Outil de planification des mots clés de Google, Tunisie, 31 décembre 2026. En dollars américains."
+          },
+          {
+            "type": "p",
+            "text": "Ces montants sont des estimations de Google, pas les factures d'un compte. Ils changent selon la ville, le moment et la qualité de votre page. Servez-vous-en pour préparer un budget, puis remplacez-les par les prix payés dès les premiers jours."
+          },
+          {
+            "type": "p",
+            "text": "La saison compte autant que le prix. « Climatiseur tunisie » passe de 5 400 recherches en juillet à 260 en novembre, et « hotel hammamet » de 33 100 en août à 4 400 en février. Un budget identique toute l'année risque d'être trop petit en été et de ne pas se dépenser en hiver."
+          }
+        ]
+      },
+      {
+        "id": "quel-budget-faut-il-pour-commencer-sur-g",
+        "h2": "Quel budget faut-il pour commencer sur Google Ads ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le budget de test se calcule : 150 clics multipliés par le coût moyen d'un clic. Si 2 visiteurs sur 100 vous contactent d'habitude, 150 clics sans aucune demande signalent un problème. Avec moins de clics, un zéro peut venir du hasard. Ce test ne mesure pas encore la rentabilité. Gardez une marge : certains clics coûteront plus que la moyenne."
+          },
+          {
+            "type": "link",
+            "text": "Voir le calcul du nombre de clics avant de s'inquiéter",
+            "href": "/ressources/google-ads/zero-conversion/"
+          },
+          {
+            "type": "table",
+            "head": [
+              "Recherche",
+              "Coût de 150 clics",
+              "Durée"
+            ],
+            "rows": [
+              [
+                "location voiture tunisie",
+                "54 $ (170 dinars)",
+                "4 jours"
+              ],
+              [
+                "location voiture djerba",
+                "65 $ (203 dinars)",
+                "1 mois et demi"
+              ],
+              [
+                "déménagement tunis",
+                "177 $ (558 dinars)",
+                "5 mois"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "La durée est un ordre de grandeur. Elle compte une seule recherche par ligne et suppose qu'une recherche sur dix finit par un clic sur votre annonce. Cette part est une hypothèse, à remplacer par vos chiffres. Une campagne avec plusieurs mots clés ira plus vite."
+          },
+          {
+            "type": "p",
+            "text": "Pour un déménageur à Tunis, mettre plus d'argent sur ce seul mot clé ne suffit pas : les recherches manquent. Il faut ajouter des recherches voisines, d'autres villes ou un autre canal."
+          },
+          {
+            "type": "p",
+            "text": "Le moyen de paiement fixe une autre limite. La carte technologique, la carte bancaire tunisienne pour les achats en ligne à l'étranger, est plafonnée à 10 000 dinars par an pour une société, soit 833 dinars par mois en moyenne. Ce plafond couvre toutes les dépenses de la carte. Une carte prépayée ne convient pas : Google la refuse avec le mode de paiement ouvert aux comptes tunisiens."
+          },
+          {
+            "type": "link",
+            "text": "Payer Google Ads depuis la Tunisie : plafonds et cartes refusées",
+            "href": "/ressources/google-ads/payer-google-ads-depuis-la-tunisie/"
+          },
+          {
+            "type": "p",
+            "text": "Dans Google Ads, vous saisissez un budget quotidien moyen. Pour « location voiture djerba », 65 dollars sur 45 jours donnent environ 1,45 dollar par jour. Google peut dépenser jusqu'à deux fois ce montant un jour donné, mais pas plus de 30,4 fois ce montant sur le mois."
+          },
+          {
+            "type": "link",
+            "text": "Aide Google Ads : le budget quotidien moyen",
+            "href": "https://support.google.com/google-ads/answer/1704443?hl=fr"
+          }
+        ]
+      },
+      {
+        "id": "quel-type-de-campagne-choisir-pour-debut",
+        "h2": "Quel type de campagne choisir pour débuter ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une campagne sur le Réseau de Recherche est mon premier choix pour une PME de services. Vous choisissez les mots clés, vous lisez les recherches tapées et vous comprenez chaque dépense."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Campagne",
+              "Où passent les annonces",
+              "Quand la lancer"
+            ],
+            "rows": [
+              [
+                "Réseau de Recherche",
+                "Résultats de Google",
+                "En premier, si vos clients cherchent déjà votre service"
+              ],
+              [
+                "Performance Max",
+                "Tous les espaces de Google, choisis par son IA",
+                "Quand vos conversions (les demandes ou ventes comptées) sont fiables"
+              ],
+              [
+                "Display et YouTube",
+                "Sites partenaires et vidéos",
+                "Pour vous faire connaître ou relancer des visiteurs"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Performance Max laisse l'intelligence artificielle de Google répartir le budget selon vos objectifs de conversion. Si ces objectifs comptent de fausses demandes, elle en cherchera d'autres du même genre."
+          }
+        ]
+      },
+      {
+        "id": "comment-creer-sa-premiere-campagne-googl",
+        "h2": "Comment créer sa première campagne Google Ads ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La première campagne se prépare en huit étapes, et le suivi des demandes passe avant les annonces."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Créez le compte sans campagne",
+                "text": "Connectez-vous avec un compte Google qui appartient à l'entreprise, puis ignorez les propositions de campagne : Google l'autorise. Vérifiez la devise et le fuseau horaire."
+              },
+              {
+                "title": "Réglez le suivi des conversions",
+                "text": "Une conversion est une action utile : un formulaire envoyé, un appel, un clic vers WhatsApp. Dans Google Ads, créez une action par type de demande, puis faites poser la balise, le petit code de mesure, par la personne qui gère votre site. Testez chaque action vous-même."
+              },
+              {
+                "title": "Choisissez les réseaux",
+                "text": "Décochez « Réseau Display » et les partenaires de recherche pour ce premier test. Vous aurez moins d'affichages, mais vous saurez d'où vient chaque clic."
+              },
+              {
+                "title": "Réglez la zone géographique",
+                "text": "Le choix par défaut touche aussi les personnes intéressées par la zone, même si elles n'y sont pas."
+              },
+              {
+                "title": "Fixez l'enchère et le budget",
+                "text": "Choisissez « Maximiser les clics » et remplissez la limite d'enchère au CPC (coût par clic) maximale : c'est votre prix maximal. Prenez le plus élevé entre le coût moyen et l'enchère haute."
+              },
+              {
+                "title": "Créez un groupe d'annonces par service",
+                "text": "Mettez-y les mots clés du même service, entre guillemets ou entre crochets, comme expliqué plus bas."
+              },
+              {
+                "title": "Ajoutez des mots clés à exclure",
+                "text": "Bloquez les recherches sans achat, par exemple « emploi », « gratuit » ou « formation » si vous n'en vendez pas."
+              },
+              {
+                "title": "Écrivez l'annonce",
+                "text": "Google demande de 3 à 15 titres de 30 caractères et de 2 à 4 descriptions de 90 caractères. Ajoutez votre numéro et des liens vers vos pages utiles."
+              }
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Google approuve en général une annonce en un jour ouvré. La diffusion peut prendre quelques jours de plus."
+          },
+          {
+            "type": "p",
+            "text": "Exemple d'annonce pour un déménageur fictif. Titres : « Déménagement à Tunis », « Devis en 24 h », « Camion et 3 porteurs ». Descriptions : « Prix fixé avant le départ. Grand Tunis, samedi compris. Appelez ou écrivez sur WhatsApp. » et « Démontage, emballage et transport. Envoyez vos photos, recevez un devis écrit. » Chaque élément donne une information vérifiable. N'annoncez que ce que vous tenez."
+          },
+          {
+            "type": "link",
+            "text": "Aide Google Ads : créer une campagne sur le Réseau de Recherche",
+            "href": "https://support.google.com/google-ads/answer/9510373?hl=fr"
+          },
+          {
+            "type": "link",
+            "text": "Faire installer et vérifier le suivi des conversions",
+            "href": "/services/mesure-conversions/"
+          }
+        ]
+      },
+      {
+        "id": "quels-reglages-changer-pour-une-entrepri",
+        "h2": "Quels réglages changer pour une entreprise en Tunisie ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Vérifiez d'abord la zone géographique, puis la langue de vos annonces."
+          },
+          {
+            "type": "p",
+            "text": "Un plombier à Tunis choisit l'option « Présence ». Ses annonces visent alors les personnes qui se trouvent dans la zone ou s'y rendent souvent. Un loueur de voitures à Djerba garde plutôt l'option par défaut et ajoute les pays de ses clients, car une partie réserve avant le voyage. Ces recherches faites à l'étranger ne sont pas comptées dans mes tableaux, et leurs prix peuvent être différents."
+          },
+          {
+            "type": "p",
+            "text": "Google a annoncé la suppression du réglage de langue des campagnes de recherche à partir de septembre 2026. L'annonce doit alors être choisie selon sa propre langue et celle de la recherche. Si vos clients cherchent en français et en arabe, écrivez une annonce et une page dans chaque langue."
+          },
+          {
+            "type": "link",
+            "text": "Aide Google Ads : le ciblage linguistique",
+            "href": "https://support.google.com/google-ads/answer/1722078?hl=fr"
+          }
+        ]
+      },
+      {
+        "id": "quels-mots-cles-choisir-et-avec-quelle-c",
+        "h2": "Quels mots clés choisir et avec quelle correspondance ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Choisissez des mots clés qui montrent une intention d'achat, en expression exacte ou en mot clé exact. Commencez par une courte liste par service. « Déménagement tunis » est un bon mot clé pour un déménageur. « Emploi déménageur » va dans les mots clés à exclure."
+          },
+          {
+            "type": "p",
+            "text": "La correspondance règle la distance entre votre mot clé et la recherche tapée. Google applique la requête large par défaut : si vous ne changez rien, vous obtenez le ciblage le plus ouvert."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Type",
+              "Écriture",
+              "Ce que Google peut déclencher"
+            ],
+            "rows": [
+              [
+                "Requête large",
+                "déménagement tunis",
+                "Des recherches en rapport, même sans le sens direct du mot clé"
+              ],
+              [
+                "Expression exacte",
+                "\"déménagement tunis\"",
+                "Des recherches qui incluent le sens du mot clé"
+              ],
+              [
+                "Mot clé exact",
+                "[déménagement tunis]",
+                "Des recherches de même sens ou de même intention"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Google demande d'associer la requête large à ses enchères intelligentes, celles qui visent des conversions. Je la teste donc plus tard, quand le compte a des conversions fiables."
+          },
+          {
+            "type": "link",
+            "text": "Aide Google Ads : les types de correspondance",
+            "href": "https://support.google.com/google-ads/answer/7478529?hl=fr"
+          }
+        ]
+      },
+      {
+        "id": "quelle-strategie-d-encheres-choisir-au-d",
+        "h2": "Quelle stratégie d'enchères choisir au départ ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La stratégie de départ est un prix par clic plafonné. Je commence avec un prix par clic maximal, puis je passe aux enchères qui visent des demandes quand celles-ci arrivent régulièrement. Google ne partage pas tout à fait cet avis : son aide indique que le CPA cible, le coût moyen que vous visez par demande, fonctionne sans historique de conversions."
+          },
+          {
+            "type": "p",
+            "text": "La même aide conseille toutefois de juger ces enchères sur une période d'au moins 30 conversions. Un compte que je suis en reçoit environ deux par mois : il lui faudrait plus d'un an. Avec si peu de demandes, je préfère garder la main sur le prix maximal d'un clic."
+          },
+          {
+            "type": "p",
+            "text": "Un plafond trop bas réduit le nombre de clics. Et cette stratégie cherche des clics, sans regarder s'ils deviennent des demandes."
+          },
+          {
+            "type": "link",
+            "text": "Aide Google Ads : les enchères au CPA cible",
+            "href": "https://support.google.com/google-ads/answer/6268632?hl=fr"
+          }
+        ]
+      },
+      {
+        "id": "que-verifier-pendant-le-premier-mois",
+        "h2": "Que vérifier pendant le premier mois ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le premier mois sert à nettoyer les recherches, pas à juger la rentabilité."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Chaque semaine : ouvrez « Insights et rapports », puis « Termes de recherche ». Cette liste montre ce que les gens ont tapé. Excluez ce qui sort de votre offre.",
+              "Chaque semaine : comparez les conversions affichées aux demandes reçues par téléphone, formulaire et WhatsApp.",
+              "À 150 clics : regardez le nombre de demandes. À zéro, contrôlez le suivi et la page avant de changer les annonces.",
+              "À la fin du mois : divisez la dépense par le nombre de demandes. Vous obtenez le coût par demande, à comparer à votre marge."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "trois-lecons-tirees-de-vrais-comptes",
+        "h2": "Trois leçons tirées de vrais comptes",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ces trois cas viennent de comptes que j'ai analysés. Les clients restent anonymes."
+          },
+          {
+            "type": "p",
+            "text": "Ne croyez pas la colonne « Conversions » sans la vérifier. Un compte affichait 301 conversions pour 34 formulaires : le reste était surtout des visites en magasin estimées par Google."
+          },
+          {
+            "type": "link",
+            "text": "Étude de cas : 301 conversions affichées, 34 formulaires",
+            "href": "/etudes-de-cas/conversions-faussees-google-ads/"
+          },
+          {
+            "type": "p",
+            "text": "Testez un formulaire sur la page de votre offre. Chez un fabricant de mobilier pour magasins, la page la plus visitée n'avait pas de formulaire : 579 clics, 3 conversions. La page Contact en a reçu 302 et donné 6, dont 3 par téléphone. Avec si peu de conversions, c'est une piste à tester, pas une preuve."
+          },
+          {
+            "type": "p",
+            "text": "Comptez vos demandes dans un deuxième outil. En octobre 2026, une entreprise a enregistré 303 formulaires dans son logiciel de suivi des clients. Google Analytics 4, l'outil de statistiques de Google, n'en montrait que 208."
+          },
+          {
+            "type": "link",
+            "text": "Comparer GA4, Google Ads et vos vraies demandes",
+            "href": "/ressources/mesure/conversions-ga4-google-ads/"
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Google Ads est-il rentable ?",
+        "a": "Google Ads est rentable quand le bénéfice d'une vente dépasse le coût des demandes nécessaires pour l'obtenir. Exemple avec des chiffres inventés : à 20 dinars la demande et une vente pour cinq demandes, chaque vente coûte 100 dinars de publicité. Si elle rapporte 80 dinars de marge, vous perdez de l'argent."
+      },
+      {
+        "q": "Faut-il accepter les recommandations de Google Ads ?",
+        "a": "Les recommandations de Google Ads se lisent une par une. Vous pouvez activer ou désactiver leur application automatique à tout moment dans les paramètres. Sur un petit compte, mieux vaut la laisser désactivée : l'ajout automatique de mots clés peut élargir les recherches payées."
+      },
+      {
+        "q": "Peut-on faire Google Ads soi-même ?",
+        "a": "Oui, une campagne de recherche simple se gère soi-même en suivant les huit étapes de ce guide. Prévoyez du temps chaque semaine pour lire les recherches. Un consultant devient utile quand le suivi des conversions pose problème ou quand le budget perdu dépasse ses honoraires."
+      },
+      {
+        "q": "Faut-il choisir Google Ads ou le référencement naturel ?",
+        "a": "Google Ads amène des visites dès que les annonces sont approuvées, et elles s'arrêtent avec le budget. Le référencement naturel demande plus de temps, mais les pages restent en ligne. Google Ads permet aussi de repérer les recherches qui amènent des demandes avant d'écrire des pages pour elles."
+      }
+    ],
+    "cta": {
+      "title": "Vous préparez votre première campagne ?",
+      "text": "Je suis Majed Ayari, consultant Google Ads à Hammamet. Pendant 30 minutes, nous vérifions si vos clients cherchent votre service sur Google et quel budget de test prévoir. Vous recevez un compte rendu écrit sous 48 heures, gratuitement.",
+      "label": "Réserver un diagnostic"
+    }
+  },
+  // ───────── fin R-A00 ─────────
   // ───────── R-M01 · Conversions GA4 et Google Ads ─────────
   "R-M01": {
     "published": "2026-12-31",

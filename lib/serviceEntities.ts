@@ -10,6 +10,23 @@ const e = (name: string, q: string, wiki: string): LinkedEntity => ({ name, same
 
 export const SERVICE_ENTITIES: Record<string, { about: LinkedEntity[]; mentions: LinkedEntity[] }> = {
   // Identifiants vérifiés dans l'API Wikidata le 30/12/2026. La carte technologique n'a pas de fiche : nom seul.
+  // Identifiants vérifiés dans l'API Wikidata le 31/12/2026. Performance Max n'a pas de fiche : nom seul.
+  "R-A00": {
+    about: [
+      e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),
+      e("Publicité en ligne", "Q624902", "https://fr.wikipedia.org/wiki/Publicit%C3%A9_en_ligne"),
+    ],
+    mentions: [
+      e("Google", "Q95", "https://fr.wikipedia.org/wiki/Google"),
+      e("Tunisie", "Q948", "https://fr.wikipedia.org/wiki/Tunisie"),
+      e("Coût par clic", "Q29778", "https://fr.wikipedia.org/wiki/Co%C3%BBt_par_clic"),
+      e("Enchère", "Q177923", "https://fr.wikipedia.org/wiki/Ench%C3%A8re"),
+      e("Mot clé", "Q1128340", "https://fr.wikipedia.org/wiki/Mot_cl%C3%A9"),
+      e("Petite ou moyenne entreprise", "Q622439", "https://fr.wikipedia.org/wiki/Petite_ou_moyenne_entreprise"),
+      e("Compte Google", "Q913902", "https://fr.wikipedia.org/wiki/Compte_Google"),
+      { name: "Performance Max", sameAs: [] },
+    ],
+  },
   // Identifiants vérifiés dans l'API Wikipédia/Wikidata le 31/12/2026. GA4 n'a pas de fiche propre : celle de Google Analytics.
   "R-M01": {
     about: [
