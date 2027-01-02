@@ -39,10 +39,408 @@ export type PageContent = {
 const MARKER = /\[À (COMPLÉTER|CONFIRMER)[^\]]*\]/g;
 
 export const CONTENT: Record<string, PageContent> = {
+  // ───────── R-S01 · Prix du SEO ─────────
+  "R-S01": {
+    "published": "2027-01-01",
+    "meta": "Prix du SEO en Tunisie : sept tarifs de référencement relevés le 1er janvier 2027, de 349 à 900 dinars par mois, et l'effet du site et de la concurrence.",
+    "answer": "Le SEO, ou référencement naturel, coûte 650 dinars par mois en Tunisie : c'est le prix d'entrée médian de sept prestataires, relevé le 1er janvier 2027. Mon audit coûte 500 à 1 500 DT et mon accompagnement 600 à 2 000 DT par mois, hors taxes. L'écart dépend surtout du travail compris.",
+    "sections": [
+      {
+        "id": "combien-coute-le-seo-en-tunisie",
+        "h2": "Combien coûte le SEO en Tunisie ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un forfait SEO démarre entre 349 et 900 dinars par mois chez les sept prestataires du tableau. J'ai lu leurs pages publiques le 1er janvier 2027. Chaque nom mène à la page source. Les prix d'AlphaZed, d'Energiedin et de DCB concernent des formules de SEO local. SEORank vend aussi un forfait limité à la fiche Google, dès 300 dinars."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Prestataire",
+              "Prix d'entrée par mois",
+              "Ce que ce prix comprend",
+              "Engagement affiché"
+            ],
+            "rows": [
+              [
+                "[SEORank](https://seorank.tn/tarifs/)",
+                "349 dinars",
+                "5 mots-clés suivis, 5 pages optimisées, un contenu tous les deux mois",
+                "6 mois"
+              ],
+              [
+                "[E-Skills](https://eskills.agency/fr/news/referencement-naturel-seo-en-tunisie-prix-methode-et-delais-reels)",
+                "500 dinars",
+                "Selon les travaux à faire",
+                "Non indiqué"
+              ],
+              [
+                "[DigiFive](https://digifive.tn/)",
+                "600 dinars",
+                "2 à 4 articles et 5 à 12 backlinks par mois, SEO local",
+                "6 mois"
+              ],
+              [
+                "[AlphaZed](https://alphazed.eu/agence-seo-tunisie/)",
+                "650 dinars",
+                "Audit technique, 10 mots-clés locaux, fiche Google Maps, rapport mensuel",
+                "Au mois, préavis de 15 jours"
+              ],
+              [
+                "[Energiedin](https://www.energiedin.com/fr-tn/tarif-seo/)",
+                "650 dinars",
+                "SEO local : fiche Google, pages de services, 2 contenus par mois",
+                "Pas de contrat de 12 mois ; 6 mois recommandés"
+              ],
+              [
+                "[Visibilité 24](https://www.web-visibilite-24.com/pack-prix-tarifs-referencement-seo-tunisie-paris-france/)",
+                "850 dinars",
+                "Audit technique, optimisation de toutes les pages, netlinking, un article de blog",
+                "12 mois"
+              ],
+              [
+                "[DCB](https://dcbag.net/guides/prix-seo-tunisie-agence)",
+                "900 dinars",
+                "SEO local : fiche d'établissement, pages par ville, contenu, suivi",
+                "Non indiqué"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "E-Skills, AlphaZed et DCB ne précisent pas, sur les pages lues, si leur prix est hors taxes. Les quatre autres prix sont hors taxes. Pour un lecteur en France, 1 000 dinars valent environ 300 euros, au taux arrondi de ce site."
+          },
+          {
+            "type": "p",
+            "text": "Ce relevé a deux limites. Il ne compte que des prestataires qui affichent un prix et que j'ai trouvés sur Google. Je suis aussi leur concurrent : je compare des prix et des contenus, pas la qualité de leur travail."
+          },
+          {
+            "type": "p",
+            "text": "Les formules supérieures montent plus haut : 949 dinars chez SEORank, 1 400 chez Visibilité 24, 2 800 chez AlphaZed et jusqu'à 4 500 chez Energiedin pour l'export et le e-commerce. SEORank et Visibilité 24 proposent aussi une formule sur devis."
+          }
+        ]
+      },
+      {
+        "id": "quel-montant-comparer-entre-deux-forfait",
+        "h2": "Quel montant comparer entre deux forfaits SEO ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Comparez le prix mensuel multiplié par la durée d'engagement : c'est la somme sur laquelle vous vous engagez. L'ordre du tableau précédent change alors."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Prestataire",
+              "Calcul",
+              "Montant minimum engagé"
+            ],
+            "rows": [
+              [
+                "AlphaZed",
+                "650 dinars, au mois",
+                "650 dinars"
+              ],
+              [
+                "Majed Ayari",
+                "600 dinars sur 3 mois",
+                "1 800 dinars"
+              ],
+              [
+                "SEORank",
+                "349 dinars sur 6 mois",
+                "2 094 dinars"
+              ],
+              [
+                "DigiFive",
+                "600 dinars sur 6 mois",
+                "3 600 dinars"
+              ],
+              [
+                "Visibilité 24",
+                "850 dinars sur 12 mois",
+                "10 200 dinars"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ces montants partent du prix d'entrée et de l'engagement affichés. E-Skills et DCB n'y figurent pas, faute de durée indiquée. Energiedin non plus : l'agence recommande 6 mois, sans annoncer de minimum obligatoire."
+          },
+          {
+            "type": "p",
+            "text": "Je demande un engagement de 3 mois minimum. Une durée courte n'accélère pas les résultats : elle vous laisse partir plus tôt si le travail ne vous convient pas."
+          }
+        ]
+      },
+      {
+        "id": "faut-il-un-audit-un-forfait-mensuel-ou-u",
+        "h2": "Faut-il un audit, un forfait mensuel ou une journée ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le bon format dépend de la personne qui fera les corrections sur votre site. Un audit suffit si vous avez un développeur et un rédacteur. Sans eux, ses recommandations risquent de ne jamais être appliquées."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Format",
+              "Mon prix hors taxes",
+              "Quand le choisir"
+            ],
+            "rows": [
+              [
+                "Audit SEO",
+                "500 à 1 500 DT, une fois",
+                "Quelqu'un chez vous peut appliquer les corrections"
+              ],
+              [
+                "Accompagnement",
+                "600 à 2 000 DT par mois, 3 mois minimum",
+                "Personne chez vous ne peut le faire"
+              ],
+              [
+                "Mission ponctuelle",
+                "500 DT par jour",
+                "Un chantier précis, par exemple une migration ou une refonte"
+              ]
+            ]
+          },
+          {
+            "type": "link",
+            "text": "Voir le contenu de l'audit et de l'accompagnement SEO",
+            "href": "/services/seo/"
+          }
+        ]
+      },
+      {
+        "id": "pourquoi-le-prix-du-seo-change-t-il-selo",
+        "h2": "Pourquoi le prix du SEO change-t-il selon le site et la concurrence ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le prix du SEO suit la quantité de travail, et trois critères la déterminent dans mes devis. Ils font passer un audit de 500 à 1 500 DT, et un accompagnement de 600 à 2 000 DT par mois."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Le nombre de pages : un site de 20 pages se lit page par page, un site de 2 000 pages demande un tri par modèle de page.",
+              "Les langues : chaque version, par exemple le français et l'arabe, a ses propres textes et ses propres recherches à étudier.",
+              "La boutique en ligne : les catégories, les filtres et les fiches produits créent beaucoup de pages proches les unes des autres."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "La concurrence augmente aussi le prix du SEO chez certains prestataires. Visibilité 24 fixe ainsi ses trois formules à prix affiché : 850 dinars pour une concurrence faible, 1 100 pour une moyenne, 1 400 pour une forte."
+          },
+          {
+            "type": "p",
+            "text": "L'état technique de votre site web conditionne le coût de départ : si Google ne peut pas lire certaines pages, il faut les réparer avant d'écrire du nouveau contenu."
+          },
+          {
+            "type": "p",
+            "text": "Les backlinks, c'est-à-dire les liens d'autres sites vers le vôtre, justifient une part du coût, car obtenir un lien dans la presse ou chez un partenaire demande des échanges, un par un."
+          }
+        ]
+      },
+      {
+        "id": "que-comprend-mon-forfait-a-600-dt-par-mo",
+        "h2": "Que comprend mon forfait à 600 DT par mois ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Mon forfait à 600 DT comprend l'optimisation de pages, la rédaction d'articles et la recherche de backlinks. J'y ajoute les liens entre vos pages, les données structurées, un rapport commenté et un appel chaque mois."
+          },
+          {
+            "type": "p",
+            "text": "Mon devis indique le nombre de pages, d'articles et de liens, avant tout engagement. Je ne publie pas de quantité standard ici, parce qu'elle dépend des trois critères ci-dessus."
+          },
+          {
+            "type": "p",
+            "text": "Pour les liens, je vise vos partenaires et la presse, sans achat de liens douteux. Je ne garantis aucune position sur Google et je n'annonce pas de délai de résultat."
+          },
+          {
+            "type": "link",
+            "text": "Comparer tous mes tarifs",
+            "href": "/tarifs/"
+          }
+        ]
+      },
+      {
+        "id": "une-offre-seo-pas-chere-est-elle-un-pieg",
+        "h2": "Une offre SEO pas chère est-elle un piège ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une offre SEO pas chère devient un piège quand elle promet plus de travail que le prix n'en paie. Un petit prix reste honnête si le contenu est petit et écrit : cinq pages, un article, un rapport."
+          },
+          {
+            "type": "p",
+            "text": "Voici un devis fictif. Je l'ai composé pour montrer ma façon de lire une offre ; il ne vient d'aucun prestataire réel. Prix : 250 DT par mois, sur 12 mois."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Ligne du devis fictif",
+              "Ce qui m'alerte",
+              "La question à poser"
+            ],
+            "rows": [
+              [
+                "« Première page Google garantie »",
+                "Personne ne contrôle le classement de Google",
+                "Sur quelles recherches, et que se passe-t-il en cas d'échec ?"
+              ],
+              [
+                "« 50 backlinks par mois »",
+                "Aucun site n'est nommé",
+                "Quels sites, et ces liens sont-ils achetés ?"
+              ],
+              [
+                "« 10 articles par mois »",
+                "25 DT par article, si rien d'autre n'est fait",
+                "Qui écrit, et qui relit ?"
+              ],
+              [
+                "« Optimisation complète du site »",
+                "Aucune page n'est citée",
+                "Quelles pages, et quels changements ?"
+              ],
+              [
+                "« Rapport de positions »",
+                "Il ne dit pas combien de clients vous contactent",
+                "Verrai-je aussi les appels et les formulaires reçus ?"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Google met aussi en garde contre les garanties : personne ne peut promettre la première position. L'achat de liens destinés à améliorer un classement enfreint les règles de Google contre le spam."
+          },
+          {
+            "type": "link",
+            "text": "Google : faut-il faire appel à un référenceur ?",
+            "href": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=fr"
+          },
+          {
+            "type": "link",
+            "text": "Google : les règles contre le spam",
+            "href": "https://developers.google.com/search/docs/essentials/spam-policies?hl=fr"
+          }
+        ]
+      },
+      {
+        "id": "que-doit-contenir-un-devis-seo",
+        "h2": "Que doit contenir un devis SEO ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un devis SEO doit contenir des quantités, des noms et des dates. Sans eux, vous ne pouvez ni comparer deux offres, ni vérifier le travail fait. Cherchez ces sept points :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Le nombre de pages à optimiser, avec leur adresse",
+              "Le nombre d'articles, avec le nom de la personne qui les écrit",
+              "Le type de sites visés pour les backlinks, avec le budget prévu",
+              "La durée d'engagement, avec les conditions d'arrêt",
+              "Le prix hors taxes, avec la TVA de 19 % pour une entreprise en Tunisie",
+              "Le propriétaire des comptes, comme la Search Console et Google Analytics : ce doit être vous",
+              "Le contenu du rapport, avec les demandes reçues en plus des clics"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "combien-coute-un-consultant-seo-en-franc",
+        "h2": "Combien coûte un consultant SEO en France ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un consultant SEO expérimenté coûte en moyenne 498 euros par jour en France, selon le baromètre de la plateforme Malt lu le 1er janvier 2027. La moyenne va de 282 euros pour un débutant à 576 euros au-delà de 15 ans d'expérience."
+          },
+          {
+            "type": "p",
+            "text": "En agence, La Fabrique du Net estime un suivi continu entre 800 et 1 700 euros hors taxes par mois. Ce calcul part de 2 917 budgets déclarés par des agences et leurs clients."
+          },
+          {
+            "type": "link",
+            "text": "Baromètre Malt des consultants SEO",
+            "href": "https://www.malt.fr/t/barometre-tarifs/marketing/consultant-seo"
+          },
+          {
+            "type": "link",
+            "text": "La Fabrique du Net : tarifs des agences SEO",
+            "href": "https://www.lafabriquedunet.fr/agences/pages/agences-seo/tarifs"
+          },
+          {
+            "type": "p",
+            "text": "Ma journée coûte 500 DT. Pour une entreprise française, je facture en euros et sans taxe. Le prix seul ne suffit pas à juger la qualité. Demandez un résultat daté et sa source."
+          },
+          {
+            "type": "link",
+            "text": "Voir mon résultat mesuré sur un site français",
+            "href": "/etudes-de-cas/seo-habilitation-electrique/"
+          }
+        ]
+      },
+      {
+        "id": "quand-le-seo-n-est-il-pas-pour-vous",
+        "h2": "Quand le SEO n'est-il pas pour vous ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le SEO n'est pas pour vous si vous avez besoin de clients ce mois-ci. Je n'annonce aucun délai, parce que Google décide seul. La publicité répond mieux à une urgence."
+          },
+          {
+            "type": "link",
+            "text": "Lire le guide Google Ads en Tunisie",
+            "href": "/ressources/google-ads/"
+          },
+          {
+            "type": "p",
+            "text": "Il ne convient pas non plus si personne ne cherche ce que vous vendez. Demandez le nombre de recherches par mois avant de signer."
+          },
+          {
+            "type": "p",
+            "text": "Pour savoir si la dépense se justifie, divisez le prix mensuel par votre marge sur un client. Avec 600 DT par mois et 200 DT de marge, il faut trois clients de plus chaque mois pour couvrir le forfait. Si ce nombre vous paraît hors d'atteinte, gardez votre argent."
+          },
+          {
+            "type": "p",
+            "text": "Une petite entreprise locale peut aussi commencer seule. Google estime qu'elle peut probablement faire elle-même la plus grande partie du travail."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Est-ce que le SEO est payant ?",
+        "a": "Apparaître dans les résultats naturels de Google est gratuit : Google ne vend pas ces places. Vous payez le travail sur votre site, fait par vous, un salarié ou un prestataire."
+      },
+      {
+        "q": "Combien coûte un audit SEO ?",
+        "a": "Mon audit SEO coûte 500 à 1 500 DT hors taxes, selon le nombre de pages, les langues et la présence d'une boutique en ligne. Il est rendu en une semaine, avec un plan d'action classé par priorité."
+      },
+      {
+        "q": "Le SEO se paie-t-il une fois ou tous les mois ?",
+        "a": "Un audit ou une migration SEO se paie une fois. Un accompagnement se paie chaque mois, parce que les contenus, les liens et les corrections s'ajoutent au fil du temps."
+      },
+      {
+        "q": "Le diagnostic gratuit remplace-t-il un audit ?",
+        "a": "Le diagnostic gratuit ne remplace pas un audit : c'est un appel de 30 minutes, suivi d'un compte rendu écrit avec trois priorités sous 48 heures. L'audit examine tout le site et il est payant."
+      }
+    ],
+    "cta": {
+      "title": "Obtenir un prix pour votre site",
+      "text": "Donnez-moi trois informations : le nombre de pages, les langues et la présence ou non d'une boutique en ligne. Le diagnostic de 30 minutes est gratuit, et vous recevez un compte rendu écrit sous 48 heures.",
+      "label": "Demander mon diagnostic gratuit"
+    }
+  },
+  // ───────── fin R-S01 ─────────
   // ───────── R-00 · Hub Ressources ─────────
   "R-00": {
     "meta": "Guides marketing digital pour les entreprises en Tunisie : coût d'un clic Google Ads, paiement, conversions à vérifier et trois études de cas chiffrées.",
-    "answer": "Ces guides marketing digital aident une entreprise en Tunisie à lancer Google Ads, à payer ses annonces et à compter ses vraies demandes. Vous trouverez ici quatre guides et trois études de cas, avec des chiffres datés. Commencez par la ligne du tableau qui décrit votre problème.",
+    "answer": "Ces guides marketing digital aident une entreprise en Tunisie à lancer Google Ads, à comparer des prix SEO et à compter ses vraies demandes. Vous trouverez ici cinq guides et trois études de cas, avec des chiffres datés. Commencez par la ligne du tableau qui décrit votre problème.",
     "sections": [
       {
         "id": "quel-guide-lire-selon-votre-probleme",
@@ -74,6 +472,10 @@ export const CONTENT: Record<string, PageContent> = {
               [
                 "Mes outils n'affichent pas le même chiffre",
                 "[Conversions GA4 et Google Ads](/ressources/mesure/conversions-ga4-google-ads/), 10 min"
+              ],
+              [
+                "Je compare des devis SEO",
+                "[Prix du SEO en Tunisie](/ressources/seo/prix-seo/), 8 min"
               ]
             ]
           }
@@ -132,6 +534,21 @@ export const CONTENT: Record<string, PageContent> = {
             "type": "link",
             "text": "Comparer les conversions GA4 et Google Ads",
             "href": "/ressources/mesure/conversions-ga4-google-ads/"
+          }
+        ]
+      },
+      {
+        "id": "combien-coute-le-seo-en-tunisie",
+        "h2": "Combien coûte le SEO en Tunisie ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un forfait SEO démarre entre 349 et 900 dinars par mois chez les sept prestataires relevés le 1er janvier 2027. Le guide montre ce que chaque prix comprend, la durée d'engagement et la façon de lire un devis."
+          },
+          {
+            "type": "link",
+            "text": "Comparer les prix du SEO en Tunisie",
+            "href": "/ressources/seo/prix-seo/"
           }
         ]
       },
@@ -3127,7 +3544,12 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "p",
-            "text": "Un devis écrit précise le périmètre avant tout engagement."
+            "text": "Le prix dépend du nombre de pages, des langues et de la présence d'une boutique en ligne. Un devis écrit précise le périmètre avant tout engagement."
+          },
+          {
+            "type": "link",
+            "text": "Comparer les prix du SEO en Tunisie",
+            "href": "/ressources/seo/prix-seo/"
           },
           {
             "type": "link",
@@ -3333,7 +3755,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "p",
-            "text": "Je ne fais pas d'audit gratuit : un outil en ligne donne une première liste d'alertes, pas la priorisation. [À CONFIRMER : ce qui place un audit à 500 DT ou à 1 500 DT]"
+            "text": "Je ne fais pas d'audit gratuit : un outil en ligne donne une première liste d'alertes, pas la priorisation. Le prix monte avec le nombre de pages, les langues et la présence d'une boutique en ligne."
           },
           {
             "type": "link",
@@ -3735,7 +4157,7 @@ export const CONTENT: Record<string, PageContent> = {
           },
           {
             "type": "link",
-            "text": "Prix du SEO en 2026 : France et Tunisie",
+            "text": "Prix du SEO en Tunisie en 2027",
             "href": "/ressources/seo/prix-seo/"
           },
           {
@@ -7268,6 +7690,7 @@ export const CONTENT: Record<string, PageContent> = {
               ["Mission ponctuelle (taux journalier)", "500 DT par jour"],
             ],
           },
+          { type: "link", text: "Comparer avec les prix du SEO en Tunisie", href: "/ressources/seo/prix-seo/" },
         ],
       },
       {

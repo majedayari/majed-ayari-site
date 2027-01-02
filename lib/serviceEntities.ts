@@ -41,6 +41,22 @@ export const SERVICE_ENTITIES: Record<string, { about: LinkedEntity[]; mentions:
       { name: "Performance Max", sameAs: [] },
     ],
   },
+  // Identifiants vérifiés dans l'API Wikidata le 01/01/2027.
+  "R-S01": {
+    about: [
+      e("Optimisation pour les moteurs de recherche", "Q180711", "https://fr.wikipedia.org/wiki/Optimisation_pour_les_moteurs_de_recherche"),
+      { name: "Prix du SEO", sameAs: [] },
+    ],
+    mentions: [
+      e("Référencement", "Q1958286", "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rencement"),
+      e("Tunisie", "Q948", "https://fr.wikipedia.org/wiki/Tunisie"),
+      e("Concurrence", "Q319676", "https://fr.wikipedia.org/wiki/Concurrence"),
+      e("Site web", "Q35127", "https://fr.wikipedia.org/wiki/Site_web"),
+      e("Lien retour", "Q373952", "https://fr.wikipedia.org/wiki/Lien_retour"),
+      e("Google", "Q95", "https://fr.wikipedia.org/wiki/Google"),
+      { name: "Audit SEO", sameAs: [] },
+    ],
+  },
   // Identifiants vérifiés dans l'API Wikipédia/Wikidata le 31/12/2026. GA4 n'a pas de fiche propre : celle de Google Analytics.
   "R-M01": {
     about: [

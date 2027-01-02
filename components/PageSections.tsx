@@ -21,14 +21,14 @@ function Txt({ text }: { text: string }) {
   );
 }
 
-const CELL_LINK = /\[([^\]]+)\]\((\/[^)\s]*)\)/;
+const CELL_LINK = /\[([^\]]+)\]\(((?:\/|https:\/\/)[^)\s]*)\)/;
 
-/** Cellule de tableau : texte simple, ou texte avec un lien interne écrit « [texte](/url/) ». */
+/** Cellule de tableau : texte simple, ou texte avec un lien écrit « [texte](/url/) ». Un lien externe de tableau (prestataire cité) est en nofollow. */
 function Cell({ text }: { text: string }) {
   const m = text.match(CELL_LINK);
   if (!m) return <Txt text={text} />;
   const i = m.index ?? 0;
-  return <><Txt text={text.slice(0, i)} /><a href={m[2]} className="font-medium text-accent">{m[1]}</a><Txt text={text.slice(i + m[0].length)} /></>;
+  return <><Txt text={text.slice(0, i)} /><a href={m[2]} {...(m[2].startsWith("https://") && { rel: "nofollow noopener" })} className="font-medium text-accent">{m[1]}</a><Txt text={text.slice(i + m[0].length)} /></>;
 }
 
 export function BlockView({ b }: { b: Block }) {
