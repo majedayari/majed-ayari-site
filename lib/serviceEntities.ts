@@ -73,6 +73,22 @@ export const SERVICE_ENTITIES: Record<string, { about: LinkedEntity[]; mentions:
       e("Site web", "Q35127", "https://fr.wikipedia.org/wiki/Site_web"),
     ],
   },
+  // Black Friday Q86483 et Cyber Monday Q112055 vérifiés dans l'API Wikidata le 01/01/2027.
+  "R-A06": {
+    about: [
+      e("Black Friday", "Q86483", "https://fr.wikipedia.org/wiki/Black_Friday_(commerce)"),
+      e("Publicité en ligne", "Q624902", "https://fr.wikipedia.org/wiki/Publicit%C3%A9_en_ligne"),
+    ],
+    mentions: [
+      e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),
+      { name: "Meta Ads", sameAs: [] },
+      { name: "Cyber Monday", sameAs: ["https://www.wikidata.org/wiki/Q112055"] },
+      e("Commerce en ligne", "Q484847", "https://fr.wikipedia.org/wiki/Commerce_en_ligne"),
+      { name: "Code de la consommation", sameAs: ["https://www.wikidata.org/wiki/Q2981492"] },
+      { name: "Loi tunisienne n° 98-40 du 2 juin 1998", sameAs: [] },
+      { name: "Coût pour mille affichages (CPM)", sameAs: [] },
+    ],
+  },
   "R-A05": {
     about: [
       e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),

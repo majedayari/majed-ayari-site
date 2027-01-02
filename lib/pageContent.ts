@@ -40,6 +40,452 @@ export type PageContent = {
 const MARKER = /\[À (COMPLÉTER|CONFIRMER)[^\]]*\]/g;
 
 export const CONTENT: Record<string, PageContent> = {
+  // ───────── R-A06 · Campagnes Black Friday ─────────
+  "R-A06": {
+    "published": "2027-01-01",
+    "meta": "Préparer ses campagnes Black Friday 2027 : calendrier daté, calcul du budget, réglages Google Ads et Meta Ads, et les chiffres réels d'une boutique en ligne.",
+    "answer": "Préparez vos campagnes Black Friday dès la fin août, pour le vendredi 26 novembre 2027. Fixez d'abord l'offre et la marge, vérifiez le suivi des achats en octobre, puis lancez la campagne au plus tard le 8 novembre. Dans la boutique analysée ici, les achats ont grimpé dès le lundi 23 novembre 2026.",
+    "sections": [
+      {
+        "id": "que-se-passe-t-il-vraiment-pendant-le-bl",
+        "h2": "Que se passe-t-il vraiment pendant le Black Friday ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La publicité Meta Ads peut devenir plus chère, et pourtant le coût par achat peut baisser. Dans une boutique de cosmétiques en ligne que j'ai suivie en novembre 2026, le prix de 1 000 affichages, appelé CPM, est passé de 6,04 à 15,41 $. La boutique proposait un code promo de 15 %. Le client reste anonyme."
+          },
+          {
+            "type": "p",
+            "text": "Le tableau porte sur une seule campagne, créée en juillet. Les montants sont dans la monnaie du compte."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Même campagne Meta Ads",
+              "2 au 8 novembre",
+              "27 au 30 novembre"
+            ],
+            "rows": [
+              [
+                "Dépense par jour",
+                "148 $",
+                "96 $"
+              ],
+              [
+                "CPM",
+                "6,04 $",
+                "15,41 $"
+              ],
+              [
+                "Achats attribués par Meta, pour 100 clics",
+                "3,4",
+                "9,8"
+              ],
+              [
+                "Coût par achat",
+                "13,08 $",
+                "6,72 $"
+              ]
+            ]
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/black-friday/capture-meta-ads-meme-campagne.webp",
+            "alt": "Captures du Gestionnaire de publicités Meta : la même campagne du 2 au 8 novembre puis du 27 au 30 novembre 2026, avec la dépense, le CPM et les achats",
+            "width": 1164,
+            "height": 314,
+            "caption": "Montage de deux captures du Gestionnaire de publicités Meta, même campagne sur deux périodes. Nom de la campagne masqué, état « désactivé » au jour de la capture."
+          },
+          {
+            "type": "p",
+            "text": "Lisez ces chiffres avec quatre réserves :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Les achats sont ceux que Meta s'attribue. Ils peuvent suivre une simple vue, sans clic, et je ne les ai pas rapprochés des commandes.",
+              "La campagne dépensait 35 % de moins par jour pendant le second relevé.",
+              "Sur tout le compte, la baisse du coût par achat est plus faible : de 13,90 à 10,29 $.",
+              "Le code promo et la période ont joué ensemble, et je ne peux pas séparer leurs effets."
+            ]
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/black-friday/achats-cpm-par-jour-novembre-2026.svg",
+            "alt": "Graphique : achats attribués par Meta chaque jour à toute la boutique et CPM d'une campagne permanente, du 16 novembre au 6 décembre 2026",
+            "width": 960,
+            "height": 560,
+            "caption": "Achats de tout le compte et CPM de la campagne permanente, relevés dans Meta Ads."
+          },
+          {
+            "type": "p",
+            "text": "Les achats passent de 19 par jour la semaine précédente à 61 dès le lundi 23 novembre. Le vendredi en compte 88. Le mardi 1er décembre, il n'en reste que 16."
+          }
+        ]
+      },
+      {
+        "id": "le-black-friday-vaut-il-le-coup-pour-vot",
+        "h2": "Le Black Friday vaut-il le coup pour votre boutique ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le Black Friday n'a pas le même effet partout. Dans une boutique d'outillage que j'ai aussi analysée, le pic est resté modeste : environ 34 achats en ligne attribués à Google Ads le vendredi 27 novembre 2026, contre 22 par jour du 1er au 14 novembre. Le mardi 1er décembre, elle en comptait 36."
+          },
+          {
+            "type": "p",
+            "text": "Passez votre tour si vous êtes dans l'un de ces cas :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Votre marge ne supporte pas le rabais et le coût de la publicité.",
+              "Votre stock ne couvre pas une semaine de ventes nettement plus forte.",
+              "Votre suivi des achats n'est pas fiable.",
+              "Votre clientèle achète par besoin, pas parce que le prix baisse."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quand-commencer-a-preparer-ses-campagnes",
+        "h2": "Quand commencer à préparer ses campagnes ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La préparation commence trois mois avant le premier jour du prix réduit, parce que les prix de cette période servent à calculer le prix barré en Tunisie. Pour une offre du 26 novembre 2027, comptez à partir du 26 août. Pour une offre avancée au lundi 22 novembre, comptez à partir du 22 août. Hors règle de prix, les dates du tableau sont mes recommandations."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Période",
+              "À faire"
+            ],
+            "rows": [
+              [
+                "Fin août",
+                "Noter les prix pratiqués, éviter les petites promotions qui abaissent le prix de référence"
+              ],
+              [
+                "Septembre",
+                "Choisir l'offre, calculer la marge, commander le stock"
+              ],
+              [
+                "Octobre",
+                "Passer une commande test, vérifier qu'elle apparaît dans Google Ads et Meta Ads, finir les changements d'enchères"
+              ],
+              [
+                "1er au 8 novembre",
+                "Lancer la campagne au prix normal, préparer la page et les annonces de l'offre"
+              ],
+              [
+                "9 au 21 novembre",
+                "Monter les budgets par étapes, faire valider les annonces de l'offre"
+              ],
+              [
+                "22 au 29 novembre",
+                "Activer l'offre à la date choisie, surveiller le stock et le coût par achat, éviter les grosses hausses de budget"
+              ],
+              [
+                "30 novembre et 1er décembre",
+                "Retirer l'offre, puis baisser les budgets"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le Cyber Monday tombe le lundi 29 novembre 2027. Google examine la plupart des annonces en un jour ouvré. Gardez tout de même une semaine de marge pour un refus."
+          },
+          {
+            "type": "link",
+            "text": "Délais d'examen des annonces (aide Google Ads)",
+            "href": "https://support.google.com/google-ads/answer/1722120?hl=fr"
+          }
+        ]
+      },
+      {
+        "id": "quel-budget-prevoir-pour-le-black-friday",
+        "h2": "Quel budget prévoir pour le Black Friday ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le budget se calcule à partir de la marge qui reste après le rabais, pas à partir du budget habituel. Prenons un exemple fictif, hors taxes, sans frais de paiement ni retours : un panier de 120 dinars avec 72 dinars de coûts."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Exemple fictif",
+              "Sans rabais",
+              "Avec 15 % de rabais"
+            ],
+            "rows": [
+              [
+                "Prix payé",
+                "120 dinars",
+                "102 dinars"
+              ],
+              [
+                "Coûts du produit et de la livraison",
+                "72 dinars",
+                "72 dinars"
+              ],
+              [
+                "Coût maximal d'un achat, sans rien gagner",
+                "48 dinars",
+                "30 dinars"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Un rabais de 15 % retire ici 37,5 % de la marge, et le coût par achat acceptable baisse d'autant."
+          },
+          {
+            "type": "p",
+            "text": "Le calcul tient ensuite en trois étapes :"
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Fixez le coût par achat",
+                "text": "Retirez de la marge restante le bénéfice que vous voulez garder."
+              },
+              {
+                "title": "Estimez les ventes possibles",
+                "text": "Partez du stock disponible et de vos ventes de novembre dernier."
+              },
+              {
+                "title": "Multipliez les deux",
+                "text": "Le résultat est le plafond de dépense pour toute la période."
+              }
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Montez ensuite les budgets par étapes de 20 à 30 %, en commençant une à deux semaines avant. Cette fourchette est un repère prudent, pas une règle de Google ou de Meta."
+          }
+        ]
+      },
+      {
+        "id": "comment-regler-google-ads-pour-le-black-",
+        "h2": "Comment régler Google Ads pour le Black Friday ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Google Ads demande surtout de la stabilité avant le pic. Par prudence, terminez tout changement de stratégie d'enchères quatre semaines avant, soit fin octobre."
+          },
+          {
+            "type": "p",
+            "text": "Vérifiez ces quatre points :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Comptez uniquement les vrais achats comme conversions principales.",
+              "Séparez les recherches de votre marque des autres, sinon vos fidèles gonflent les résultats.",
+              "Assouplissez un peu l'objectif de ROAS ou de CPA si les annonces ne dépensent plus leur budget.",
+              "Ajoutez l'offre et ses dates dans les annonces."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "L'ajustement de saisonnalité prévient Google Ads d'une hausse attendue du taux de conversion. Google le réserve aux variations majeures et le juge idéal pour 1 à 7 jours. Les enchères intelligentes tiennent déjà compte des événements saisonniers. Je ne l'utiliserais donc pas par réflexe, surtout sans chiffres de l'année précédente."
+          },
+          {
+            "type": "link",
+            "text": "Ajustements de saisonnalité (aide Google Ads)",
+            "href": "https://support.google.com/google-ads/answer/10369906?hl=fr"
+          },
+          {
+            "type": "link",
+            "text": "Pourquoi votre Google Ads dépense sans convertir",
+            "href": "/ressources/google-ads/zero-conversion/"
+          }
+        ]
+      },
+      {
+        "id": "faut-il-creer-une-campagne-meta-ads-spec",
+        "h2": "Faut-il créer une campagne Meta Ads spéciale Black Friday ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une campagne spéciale peut compléter vos campagnes déjà actives, mais elle ne les remplace pas. Dans la boutique de cosmétiques, deux campagnes Black Friday ont été créées le mardi 24 novembre au soir. Du 23 au 30 novembre, elles ont apporté 117 achats sur 477, soit un quart."
+          },
+          {
+            "type": "table",
+            "head": [
+              "23 au 30 novembre 2026",
+              "Dépense",
+              "Achats",
+              "Coût par achat"
+            ],
+            "rows": [
+              [
+                "2 campagnes Black Friday",
+                "956 $",
+                "117",
+                "8,17 $"
+              ],
+              [
+                "5 campagnes déjà actives",
+                "2 379 $",
+                "360",
+                "6,61 $"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "La comparaison a une limite : les nouvelles campagnes n'ont pas tourné le lundi ni la journée du mardi."
+          },
+          {
+            "type": "p",
+            "text": "Ces campagnes avaient moins de trois jours le vendredi matin. Meta indique qu'un ensemble de publicités sort de sa phase d'apprentissage après environ 50 résultats en une semaine. L'ajout d'une annonce relance cette phase, et une forte hausse de budget peut la relancer aussi. C'est pourquoi je conseille un lancement au plus tard le 8 novembre, puis un seul ajout des annonces de l'offre, avant le 22."
+          },
+          {
+            "type": "link",
+            "text": "Phase d'apprentissage (aide Meta)",
+            "href": "https://www.facebook.com/business/help/112167992830700"
+          },
+          {
+            "type": "link",
+            "text": "Modifications importantes et apprentissage (aide Meta)",
+            "href": "https://www.facebook.com/business/help/316478108955072"
+          },
+          {
+            "type": "p",
+            "text": "Le même compte fait l'objet d'une étude de cas sur le choix de l'objectif de campagne."
+          },
+          {
+            "type": "link",
+            "text": "Étude de cas Meta Ads : Trafic ou Ventes",
+            "href": "/etudes-de-cas/meta-ads-trafic-ou-ventes/"
+          }
+        ]
+      },
+      {
+        "id": "quelles-regles-de-prix-respecter-en-tuni",
+        "h2": "Quelles règles de prix respecter en Tunisie et en France ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "En Tunisie, le prix barré d'une promotion est le plus bas prix pratiqué pendant les trois mois précédents. En France, la règle porte sur 30 jours."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Pays",
+              "Prix de référence",
+              "Texte"
+            ],
+            "rows": [
+              [
+                "Tunisie",
+                "Le plus bas prix pratiqué pendant les trois mois précédents",
+                "Loi n° 98-40, article 21"
+              ],
+              [
+                "France",
+                "Le plus bas prix pratiqué pendant les 30 jours précédents",
+                "Code de la consommation, article L. 112-1-1"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "La loi prévoit des exceptions. En Tunisie, elles visent les produits qui se détériorent vite et le lancement d'un nouveau produit."
+          },
+          {
+            "type": "p",
+            "text": "La loi n° 98-40 encadre aussi vos annonces :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Indiquez la réduction, les produits concernés, la date de début et la période de la promotion.",
+              "Affichez l'ancien prix barré à côté du nouveau, ou les mentions « ancien prix » et « nouveau prix ».",
+              "Évitez les fourchettes : « de 20 à 50 % » est interdit.",
+              "Prévoyez assez de stock pour satisfaire la demande pendant toute la période."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Enfin, les promotions sont interdites pendant les soldes et les 40 jours qui les précèdent."
+          },
+          {
+            "type": "p",
+            "text": "Ce délai compte si vous prolongez l'offre en décembre. Pour des soldes d'hiver ouverts le 15 janvier 2027, la période interdite commençait le 6 décembre 2026. Vérifiez la date des prochains soldes avant d'annoncer une prolongation. Je ne suis pas juriste : en cas de doute, demandez au ministère du Commerce."
+          },
+          {
+            "type": "link",
+            "text": "Loi n° 98-40, les promotions (Jurisite Tunisie)",
+            "href": "https://www.jurisitetunisie.com/tunisie/codes/vente/ven1015.htm"
+          },
+          {
+            "type": "link",
+            "text": "Loi n° 98-40, les annonces de réduction (Jurisite Tunisie)",
+            "href": "https://www.jurisitetunisie.com/tunisie/codes/vente/ven1020.htm"
+          },
+          {
+            "type": "link",
+            "text": "Article L. 112-1-1 du Code de la consommation (Légifrance)",
+            "href": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044549592/"
+          }
+        ]
+      },
+      {
+        "id": "que-faire-pendant-le-week-end-et-apres",
+        "h2": "Que faire pendant le week-end et après ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pendant le week-end, surveillez le stock, le paiement et le coût par achat. Arrêtez l'annonce d'un produit épuisé."
+          },
+          {
+            "type": "p",
+            "text": "Pour la boutique de cosmétiques, j'ai recommandé des hausses de budget et un collègue les a appliquées. Le vendredi à 14 h 30, sept ensembles de publicités déjà actifs sont passés de 216 à 299 $ par jour au total. Le mardi 1er décembre au matin, leur budget est redescendu à 181 $. Meta a attribué 16 achats sur cette journée."
+          },
+          {
+            "type": "p",
+            "text": "Cette hausse de 38 %, faite le vendredi même, dépasse l'étape de 20 à 30 % que je conseille plus haut. Je ne peux pas dire ce qu'elle a apporté : le meilleur jour avait déjà commencé. En 2027, je la placerais avant le lundi 22 novembre."
+          },
+          {
+            "type": "p",
+            "text": "Après le Black Friday, baissez les budgets dès la fin de l'offre et notez vos chiffres jour par jour : CPM, achats, coût par achat, stock restant. Ils serviront de base pour 2028. Comparez aussi les achats annoncés par Meta et Google Ads avec vos vraies commandes."
+          },
+          {
+            "type": "link",
+            "text": "Vérifier vos conversions dans GA4 et Google Ads",
+            "href": "/ressources/mesure/conversions-ga4-google-ads/"
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quelle est la date du Black Friday 2027 ?",
+        "a": "Le Black Friday 2027 tombe le vendredi 26 novembre. Le Cyber Monday suit le lundi 29 novembre."
+      },
+      {
+        "q": "Le Black Friday fait-il partie des soldes en Tunisie ?",
+        "a": "Non, le Black Friday n'est pas une période officielle de soldes en Tunisie. Une offre limitée dans le temps suit les règles des promotions de la loi n° 98-40."
+      },
+      {
+        "q": "Peut-on préparer le Black Friday au dernier moment ?",
+        "a": "Oui, en gardant vos campagnes actives. Ajoutez les annonces de l'offre en une seule fois et montez les budgets par étapes, au lieu de tout recréer trois jours avant."
+      },
+      {
+        "q": "Faut-il choisir Google Ads ou Meta Ads pour le Black Friday ?",
+        "a": "Google Ads répond aux personnes qui cherchent déjà votre produit. Meta Ads fait découvrir l'offre à celles qui ne la cherchent pas. Avec un petit budget, gardez le canal qui vous apporte déjà des ventes."
+      }
+    ],
+    "cta": {
+      "title": "Préparer votre prochain Black Friday",
+      "text": "Le diagnostic de 30 minutes est gratuit. Nous regardons votre marge, votre suivi des achats et vos campagnes actives, et je vous envoie un compte rendu écrit sous 48 heures.",
+      "label": "Réserver un diagnostic"
+    }
+  },
+  // ───────── fin R-A06 ─────────
   // ───────── R-S01 · Prix du SEO ─────────
   "R-S01": {
     "published": "2027-01-01",
@@ -441,7 +887,7 @@ export const CONTENT: Record<string, PageContent> = {
   // ───────── R-00 · Hub Ressources ─────────
   "R-00": {
     "meta": "Guides marketing digital pour les entreprises en Tunisie : coût d'un clic Google Ads, paiement, conversions à vérifier et trois études de cas chiffrées.",
-    "answer": "Ces guides marketing digital aident une entreprise en Tunisie à lancer Google Ads, à comparer des prix SEO et à compter ses vraies demandes. Vous trouverez ici cinq guides et trois études de cas, avec des chiffres datés. Commencez par la ligne du tableau qui décrit votre problème.",
+    "answer": "Ces guides marketing digital aident une entreprise en Tunisie à lancer Google Ads, à comparer des prix SEO et à compter ses vraies demandes. Vous trouverez ici six guides et trois études de cas, avec des chiffres datés. Commencez par la ligne du tableau qui décrit votre problème.",
     "sections": [
       {
         "id": "quel-guide-lire-selon-votre-probleme",
@@ -473,6 +919,10 @@ export const CONTENT: Record<string, PageContent> = {
               [
                 "Mes outils n'affichent pas le même chiffre",
                 "[Conversions GA4 et Google Ads](/ressources/mesure/conversions-ga4-google-ads/), 10 min"
+              ],
+              [
+                "Je prépare une promotion ou le Black Friday",
+                "[Campagnes Black Friday](/ressources/google-ads/campagnes-black-friday/), 8 min"
               ],
               [
                 "Je compare des devis SEO",
@@ -604,7 +1054,7 @@ export const CONTENT: Record<string, PageContent> = {
     "faq": [
       {
         "q": "Ces guides sont-ils gratuits ?",
-        "a": "Oui, les quatre guides et les trois études de cas se lisent gratuitement, sans inscription et sans laisser d'adresse e-mail."
+        "a": "Oui, les six guides et les trois études de cas se lisent gratuitement, sans inscription et sans laisser d'adresse e-mail."
       },
       {
         "q": "Par quel guide commencer quand on débute ?",

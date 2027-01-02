@@ -1922,6 +1922,46 @@
    }
   },
   {
+   "id": "R-A06",
+   "label": "Campagnes Black Friday",
+   "seoTitle": "Campagnes Black Friday 2027 : calendrier, budget, chiffres",
+   "silo": "/ressources/google-ads/",
+   "url": "/ressources/google-ads/campagnes-black-friday/",
+   "h1": "Préparer ses campagnes Black Friday 2027 : calendrier, budget et chiffres réels",
+   "pageType": "Article",
+   "primaryQuery": "préparer campagnes black friday",
+   "queries": [
+    "campagne black friday",
+    "publicité black friday",
+    "black friday google ads"
+   ],
+   "cluster": "Cluster Google Ads",
+   "intent": "informationnelle",
+   "personas": [
+    "EXP",
+    "MKT"
+   ],
+   "about": "Black Friday (Q86483)",
+   "mentions": [
+    "Google Ads",
+    "Meta Ads",
+    "Cyber Monday",
+    "loi n° 98-40"
+   ],
+   "schema": "Article + Person + FAQPage",
+   "inbound": "R-A00, C03, S40",
+   "gap": "",
+   "priority": "P2",
+   "lock": "",
+   "status": "squelette",
+   "tunisie": {
+    "title": "Préparer le Black Friday depuis la Tunisie",
+    "text": "En Tunisie, le prix barré se calcule sur les trois derniers mois. Je travaille à distance depuis la Tunisie, avec un accès à vos comptes Google Ads et Meta Ads.",
+    "query": "black friday tunisie publicité",
+    "link": "S40"
+   }
+  },
+  {
    "id": "R-M01",
    "label": "Vérifier ses conversions",
    "silo": "/ressources/mesure/",
