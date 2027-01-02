@@ -73,6 +73,23 @@ export const SERVICE_ENTITIES: Record<string, { about: LinkedEntity[]; mentions:
       e("Site web", "Q35127", "https://fr.wikipedia.org/wiki/Site_web"),
     ],
   },
+  // Identifiants vérifiés dans l'API Wikidata le 02/01/2027.
+  "R-C02": {
+    about: [
+      e("Marketing", "Q39809", "https://fr.wikipedia.org/wiki/Marketing"),
+      e("Escroquerie", "Q7023752", "https://fr.wikipedia.org/wiki/Escroquerie"),
+    ],
+    mentions: [
+      e("Site web", "Q35127", "https://fr.wikipedia.org/wiki/Site_web"),
+      e("Référencement", "Q1958286", "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rencement"),
+      e("Google", "Q95", "https://fr.wikipedia.org/wiki/Google"),
+      e("Publicité", "Q37038", "https://fr.wikipedia.org/wiki/Publicit%C3%A9"),
+      e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),
+      e("WordPress", "Q13166", "https://fr.wikipedia.org/wiki/WordPress"),
+      e("Marketing numérique", "Q189507", "https://fr.wikipedia.org/wiki/Marketing_%C3%A9lectronique"),
+      { name: "Back-office", sameAs: [] },
+    ],
+  },
   // Black Friday Q86483 et Cyber Monday Q112055 vérifiés dans l'API Wikidata le 01/01/2027.
   "R-A06": {
     about: [

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" font-family="Inter, system-ui, sans-serif">
+<title>Site web et comptes publicitaires : ce qui reste à votre nom, ce que l'agence marketing reçoit</title>
+<rect width="960" height="420" fill="#232323"/>
+<rect x="20" y="20" width="920" height="48" fill="#3a3a3a"/>
+<text x="40" y="50" font-size="16" font-weight="700" fill="#ffffff">Élément</text>
+<text x="300" y="50" font-size="16" font-weight="700" fill="#ffffff">Ce qui reste à votre nom</text>
+<text x="660" y="50" font-size="16" font-weight="700" fill="#ffffff">Ce que reçoit l'agence</text>
+<rect x="20" y="80" width="920" height="56" fill="#2e2e2e" stroke="#3a3a3a"/>
+<text x="40" y="114" font-size="16" font-weight="700" fill="#efefef">Nom de domaine</text>
+<text x="300" y="114" font-size="15" fill="#efefef">Enregistré à votre nom</text>
+<text x="660" y="114" font-size="15" fill="#b4b4b4">Aucun accès nécessaire</text>
+<rect x="20" y="144" width="920" height="56" fill="#282828" stroke="#3a3a3a"/>
+<text x="40" y="178" font-size="16" font-weight="700" fill="#efefef">Hébergement</text>
+<text x="300" y="178" font-size="15" fill="#efefef">Payé avec votre moyen de paiement</text>
+<text x="660" y="178" font-size="15" fill="#b4b4b4">Accès technique, retirable</text>
+<rect x="20" y="208" width="920" height="56" fill="#2e2e2e" stroke="#3a3a3a"/>
+<text x="40" y="242" font-size="16" font-weight="700" fill="#efefef">Back-office du site web</text>
+<text x="300" y="242" font-size="15" fill="#efefef">Compte administrateur à votre nom</text>
+<text x="660" y="242" font-size="15" fill="#b4b4b4">Compte à son nom, retirable</text>
+<rect x="20" y="272" width="920" height="56" fill="#282828" stroke="#3a3a3a"/>
+<text x="40" y="306" font-size="16" font-weight="700" fill="#efefef">Compte publicitaire</text>
+<text x="300" y="306" font-size="15" fill="#efefef">Créé à votre nom, payé par vous</text>
+<text x="660" y="306" font-size="15" fill="#b4b4b4">Utilisateur ajouté, retirable</text>
+<rect x="20" y="336" width="920" height="56" fill="#2e2e2e" stroke="#3a3a3a"/>
+<text x="40" y="370" font-size="16" font-weight="700" fill="#efefef">Comptes de mesure</text>
+<text x="300" y="370" font-size="15" fill="#efefef">Google Analytics et Search Console à votre nom</text>
+<text x="660" y="370" font-size="15" fill="#b4b4b4">Utilisateur ajouté, retirable</text>
+</svg>

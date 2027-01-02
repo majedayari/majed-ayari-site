@@ -2227,12 +2227,14 @@
   {
    "id": "R-C02",
    "label": "Agences à éviter",
+   "seoTitle": "Arnaques d'agences marketing : 7 signaux avant de signer",
    "silo": "/ressources/choisir/",
    "url": "/ressources/choisir/arnaques-agences-marketing/",
-   "h1": "Les signaux d'une agence à éviter (garanties, compte confisqué…)",
+   "h1": "Arnaques d'agences marketing : sept signaux à repérer avant de signer",
    "pageType": "Article",
-   "primaryQuery": "arnaque agence seo",
+   "primaryQuery": "arnaques agences marketing",
    "queries": [
+    "arnaque agence seo",
     "garantie première position google",
     "agence garde compte google ads",
     "agence offshore tunisie"
@@ -2242,12 +2244,12 @@
    "personas": [
     "ALL"
    ],
-   "about": "Prestataire marketing digital",
+   "about": "Marketing (Q39809)",
    "mentions": [
     "garantie",
     "propriété du compte"
    ],
-   "schema": "Article + Person",
+   "schema": "Article + Person + FAQPage",
    "inbound": "R-C01, H03",
    "gap": "Objections Reddit r/smallbusiness, r/PPC.",
    "priority": "P3",
@@ -2255,7 +2257,7 @@
    "status": "squelette",
    "tunisie": {
     "title": "Prestataire offshore : les signaux d'alerte",
-    "text": "Travailler avec un prestataire en Tunisie n'est pas un risque en soi ; les signaux d'alerte sont les mêmes qu'avec une agence française. Guide écrit depuis la Tunisie.",
+    "text": "Travailler avec un prestataire en Tunisie n'est pas un risque en soi ; les signaux d'alerte sont les mêmes qu'avec une agence de votre pays. Guide écrit depuis la Tunisie.",
     "query": "agence offshore tunisie",
     "link": "R-C01"
    }

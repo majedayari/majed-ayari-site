@@ -40,6 +40,409 @@ export type PageContent = {
 const MARKER = /\[À (COMPLÉTER|CONFIRMER)[^\]]*\]/g;
 
 export const CONTENT: Record<string, PageContent> = {
+  // ───────── R-C02 · Arnaques d'agences marketing ─────────
+  "R-C02": {
+    "published": "2027-01-02",
+    "meta": "Arnaques d'agences marketing : sept signaux avant de signer, du référencement garanti sur Google au site web et au compte publicitaire confisqués.",
+    "answer": "Avant de signer avec une agence marketing, trois signaux doivent vous alerter en premier : un référencement garanti en première place sur Google, des comptes ouverts au nom de l'agence, un contrat long sans clause de sortie. Aucun ne prouve une arnaque ou une escroquerie, mais chacun justifie une question écrite. Ce guide en détaille sept.",
+    "sections": [
+      {
+        "id": "comment-reconnaitre-une-arnaque-d-agence",
+        "h2": "Comment reconnaître une arnaque d'agence marketing ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une arnaque se reconnaît à ce que l'agence refuse d'écrire, à commencer par le propriétaire des comptes et les conditions de sortie. Le tableau liste sept signaux d'alerte et la question à poser pour chacun."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Signal d'alerte",
+              "Ce que vous entendez",
+              "Ce que vous demandez par écrit"
+            ],
+            "rows": [
+              [
+                "Résultat garanti",
+                "« Première place sur Google en trois mois »",
+                "La liste des travaux livrés chaque mois"
+              ],
+              [
+                "Compte publicitaire au nom de l'agence",
+                "« Nous créons tout pour vous »",
+                "Un compte à votre nom, où l'agence est ajoutée comme utilisateur"
+              ],
+              [
+                "Budget et honoraires mélangés",
+                "« Un forfait tout compris »",
+                "Le montant payé à Google et les honoraires, sur deux lignes"
+              ],
+              [
+                "Site web sans accès",
+                "« Nous gérons la technique »",
+                "Un accès administrateur à votre nom"
+              ],
+              [
+                "Contrat long",
+                "« 24 mois, c'est la norme »",
+                "La durée, le préavis et ce qui vous est remis à la fin"
+              ],
+              [
+                "Rapport invérifiable",
+                "« 300 conversions ce mois-ci »",
+                "L'accès en lecture aux comptes et la liste des actions comptées"
+              ],
+              [
+                "Pression pour signer",
+                "« L'offre expire ce soir »",
+                "Le devis par e-mail et une semaine de réflexion"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Un seul signal ne suffit pas à juger. J'emploie « arnaque » au sens courant : un service vendu sur une promesse intenable ou un contrat qui vous enferme. L'escroquerie est un délit, que seul un juge peut constater."
+          }
+        ]
+      },
+      {
+        "id": "une-agence-peut-elle-garantir-la-premier",
+        "h2": "Une agence peut-elle garantir la première place sur Google ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Non, aucune agence ne peut garantir la première place sur Google. Google classe les sites avec ses propres systèmes, et il le dit lui-même : « Personne ne peut garantir la première position dans les résultats de recherche Google. » Sa page d'aide ajoute un conseil : si un référenceur vous garantit la première place, « trouvez quelqu'un d'autre »."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/arnaques-agences/google-garantie-premiere-position.webp",
+            "alt": "Capture de la documentation de Google sur le référencement : « Personne ne peut garantir la première position dans les résultats de recherche Google »",
+            "width": 780,
+            "height": 110,
+            "caption": "Documentation Google Search Central, page « Avez-vous besoin d'un référenceur ? », capture du 2 janvier 2027."
+          },
+          {
+            "type": "link",
+            "text": "Lire la page de Google sur le choix d'un référenceur",
+            "href": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=fr"
+          },
+          {
+            "type": "p",
+            "text": "Quand une agence promet la première place, la garantie peut tenir sur un détail : elle porte sur le nom de votre marque, ou sur une recherche que personne ne tape. Demandez toujours sur quelles recherches porte l'engagement."
+          },
+          {
+            "type": "p",
+            "text": "La règle vaut aussi pour la publicité. Le règlement de Google Ads sur les tiers interdit aux agences de « garantir les meilleurs emplacements sur Google » et de se dire affiliées à Google (règlement consulté le 2 janvier 2027)."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/arnaques-agences/google-ads-reglement-tiers-pratiques-interdites.webp",
+            "alt": "Capture du règlement Google Ads sur les tiers : une agence marketing ne peut ni se dire affiliée à Google ni garantir les meilleurs emplacements sur Google pour la publicité de ses clients",
+            "width": 780,
+            "height": 460,
+            "caption": "Règlement Google concernant les tiers, rubrique « Pratiques interdites », capture du 2 janvier 2027."
+          },
+          {
+            "type": "link",
+            "text": "Lire le règlement de Google Ads concernant les tiers",
+            "href": "https://support.google.com/adspolicy/answer/6086450?hl=fr"
+          },
+          {
+            "type": "p",
+            "text": "Une agence sérieuse s'engage sur son travail, pas sur le classement : un audit, un nombre de pages corrigées, un nombre d'articles de blog, un rapport mensuel. Elle vous remet cette liste par écrit avant la première facture, avec sa stratégie de référencement."
+          }
+        ]
+      },
+      {
+        "id": "a-qui-appartiennent-le-site-web-et-les-c",
+        "h2": "À qui appartiennent le site web et les comptes publicitaires ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le contrat dit à qui appartiennent le site web et les comptes publicitaires. En pratique, celui dont le nom figure sur le compte en garde le contrôle. Vérifiez donc ce nom avant de signer. Cinq éléments doivent être à votre nom :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "le nom de domaine, enregistré à votre nom chez le bureau d'enregistrement ;",
+              "l'hébergement, payé avec votre moyen de paiement ;",
+              "le back-office du site web, avec un compte administrateur à votre nom ;",
+              "le compte publicitaire, par exemple Google Ads ou le gestionnaire de publicités de Meta ;",
+              "les comptes de mesure, par exemple Google Analytics et Search Console."
+            ]
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/arnaques-agences/site-web-comptes-publicitaires-a-votre-nom.svg",
+            "alt": "Schéma : nom de domaine, hébergement, back-office du site web, compte publicitaire et comptes de mesure restent à votre nom, l'agence marketing reçoit au plus un accès retirable",
+            "width": 960,
+            "height": 420,
+            "caption": "Les cinq éléments à garder à votre nom, et l'accès à donner à l'agence."
+          },
+          {
+            "type": "p",
+            "text": "Vous ne détenez vraiment votre site web qu'avec le back-office, le nom de domaine et l'hébergement. Sur WordPress, ouvrez le menu « Comptes » : votre adresse e-mail doit porter le rôle « Administrateur ». WordPress est un logiciel libre. Un site WordPress passe donc d'un prestataire à un autre sans être refait, à condition d'avoir cet accès, une sauvegarde des fichiers et de la base de données, et les licences du thème et des extensions payantes."
+          },
+          {
+            "type": "p",
+            "text": "Pour la publicité, regardez qui paie Google. Si l'agence paie avec sa carte et vous refacture, vous ne voyez le montant réel dépensé que si vous avez accès au compte. Le règlement de Google Ads sur les tiers impose notamment trois obligations aux agences :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "indiquer le montant exact facturé par Google, hors frais de l'agence, quand elles communiquent les coûts ;",
+              "signaler par écrit l'existence de frais de gestion avant la première vente, et en porter le montant sur les factures ;",
+              "communiquer le numéro client du compte Google Ads à l'annonceur qui le demande."
+            ]
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/arnaques-agences/google-ads-reglement-tiers-frais-de-gestion.webp",
+            "alt": "Capture du règlement Google Ads sur les tiers : l'agence informe son client par écrit des frais de gestion de la publicité avant la première vente",
+            "width": 780,
+            "height": 185,
+            "caption": "Règlement Google concernant les tiers, rubrique « Frais de gestion », capture du 2 janvier 2027."
+          },
+          {
+            "type": "p",
+            "text": "Ce règlement exige aussi un compte distinct pour chaque annonceur. Il ne dit pas à qui appartient le compte. C'est votre contrat qui le dit. Faites-y écrire que le compte publicitaire, son historique et ses audiences vous reviennent à la fin de la mission."
+          }
+        ]
+      },
+      {
+        "id": "que-faire-si-une-agence-refuse-de-rendre",
+        "h2": "Que faire si une agence refuse de rendre les accès ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Si une agence bloque le back-office ou un compte, demandez les accès par écrit et datez votre demande. Un e-mail suffit pour commencer. Procédez ensuite dans cet ordre :"
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Relisez le contrat",
+                "text": "Cherchez les mots « propriété », « restitution » et « réversibilité »."
+              },
+              {
+                "title": "Vérifiez le nom de domaine",
+                "text": "S'il est enregistré à votre nom, vous pouvez demander au bureau d'enregistrement de vous en redonner l'accès, après vérification de votre identité."
+              },
+              {
+                "title": "Demandez le numéro client Google Ads",
+                "text": "Le règlement de Google oblige l'agence à vous le communiquer, et ce numéro vous permet de contacter Google directement."
+              },
+              {
+                "title": "Exportez ce qui vous reste accessible",
+                "text": "Gardez les rapports, les factures et la liste des pages du site."
+              },
+              {
+                "title": "Signalez l'agence à Google",
+                "text": "La page du règlement propose un formulaire pour signaler un tiers qui ne le respecte pas."
+              },
+              {
+                "title": "Consultez un avocat si l'agence refuse toujours",
+                "text": "Il dira si le litige relève du contrat ou du pénal."
+              }
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Un compte publicitaire perdu se recrée. Son historique ne se recrée pas : les audiences et les données de conversion restent dans l'ancien compte. Cette perte a un coût, mais elle ne doit pas vous retenir chez un prestataire qui vous bloque."
+          }
+        ]
+      },
+      {
+        "id": "quelles-clauses-verifier-dans-le-contrat",
+        "h2": "Quelles clauses vérifier dans le contrat d'une agence ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Vérifiez cinq clauses dans le contrat : la durée, la reconduction, le préavis, la propriété et la remise des accès."
+          },
+          {
+            "type": "list",
+            "items": [
+              "La durée indique pendant combien de mois vous payez, même sans résultat.",
+              "La reconduction indique si le contrat repart seul pour la même durée.",
+              "Le préavis indique combien de jours avant l'échéance vous devez écrire.",
+              "La propriété indique à qui reviennent le site web, les textes et les comptes.",
+              "La remise des accès indique ce que l'agence vous transmet à la fin, et sous quel délai."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Un contrat de 24 mois vous piège s'il ne prévoit aucune sortie et si le site web reste à l'agence quand vous arrêtez de payer. Lisez aussi les frais de sortie : certains contrats facturent la « cession » du site que vous avez déjà payé chaque mois."
+          }
+        ]
+      },
+      {
+        "id": "un-prix-tres-bas-est-il-un-signe-d-arnaq",
+        "h2": "Un prix très bas est-il un signe d'arnaque ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Non, un prix bas n'est pas un signe d'arnaque à lui seul. Il le devient quand le devis ne dit pas ce qui est livré. En Tunisie, le prix d'entrée médian d'un forfait SEO est de 650 dinars par mois chez sept prestataires, d'après mon relevé du 1er janvier 2027. Devant un forfait affiché au tiers de ce prix, demandez ce qui est retiré."
+          },
+          {
+            "type": "p",
+            "text": "Demandez le détail : le nombre de pages et d'articles de blog, puis l'origine des liens. Mon guide des prix commente un devis fictif ligne par ligne."
+          },
+          {
+            "type": "link",
+            "text": "Lire le guide des prix du SEO en Tunisie",
+            "href": "/ressources/seo/prix-seo/"
+          }
+        ]
+      },
+      {
+        "id": "comment-verifier-les-resultats-annonces-",
+        "h2": "Comment vérifier les résultats annoncés par une agence ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Vérifiez les résultats dans les comptes eux-mêmes, pas dans le rapport. Demandez un accès en lecture, puis posez une question : quelles actions comptez-vous comme des conversions ? Deux comptes que j'ai analysés montrent pourquoi. Les clients restent anonymes."
+          },
+          {
+            "type": "p",
+            "text": "Le premier appartient à une entreprise de services qui a des succursales. En mars 2026, Google Ads y affichait 301 conversions. Le compte n'avait reçu que 34 formulaires. Les 267 autres étaient des visites en magasin estimées par Google, dont 262 comptées après le simple affichage d'une annonce, sans clic. Le chiffre n'était pas inventé, mais il ne mesurait pas ce que le lecteur du rapport croyait."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/conversions-faussees/capture-google-ads-mars-2026.webp",
+            "alt": "Capture Google Ads de mars 2026 : 301 conversions affichées pour la publicité d'une entreprise de services, dont 262 comptées après affichage d'une annonce",
+            "width": 1568,
+            "height": 462,
+            "caption": "Éditeur de rapports Google Ads, du 1er au 31 mars 2026. Client anonymisé à sa demande : noms des campagnes floutés."
+          },
+          {
+            "type": "link",
+            "text": "Lire l'étude de cas : 301 conversions affichées, 34 formulaires",
+            "href": "/etudes-de-cas/conversions-faussees-google-ads/"
+          },
+          {
+            "type": "p",
+            "text": "Le second appartient à une autre entreprise de services. En octobre 2026, son logiciel de suivi des clients a enregistré 303 formulaires. Google Analytics 4 en montrait 208. Pour les seules annonces Google, le logiciel en comptait 183 et la balise Google Ads 199. GA4 n'en attribuait que 136 à la publicité Google."
+          },
+          {
+            "type": "figure",
+            "src": "/preuves/conversions-ga4-google-ads/ga4-generate-lead-par-source.webp",
+            "alt": "Capture Google Analytics 4 d'octobre 2026 : 208 événements clés generate_lead, dont 136 pour google / cpc, la publicité Google",
+            "width": 753,
+            "height": 342,
+            "caption": "GA4, rapport « Acquisition de trafic », événement clé generate_lead, du 1er au 31 octobre 2026."
+          },
+          {
+            "type": "link",
+            "text": "Comprendre les écarts entre GA4 et Google Ads",
+            "href": "/ressources/mesure/conversions-ga4-google-ads/"
+          },
+          {
+            "type": "p",
+            "text": "Aucun de ces deux comptes n'est une arnaque. Ils prouvent qu'un chiffre de « conversions » ne vaut rien sans sa définition. Comparez toujours le rapport avec vos propres demandes reçues, par e-mail et par téléphone. Méfiez-vous aussi des résultats portés par les recherches sur votre marque. Ces clients vous connaissaient déjà."
+          }
+        ]
+      },
+      {
+        "id": "quelles-questions-poser-avant-de-signer-",
+        "h2": "Quelles questions poser avant de signer avec une agence ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Posez dix questions par écrit avant de signer. Copiez cette liste dans un e-mail :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Quels travaux livrez-vous chaque mois ?",
+              "Sur quoi vous engagez-vous, et sur quoi ne vous engagez-vous pas ?",
+              "À quel nom sont créés le compte publicitaire et les comptes de mesure ?",
+              "Qui paie Google ou Meta, et avec quel moyen de paiement ?",
+              "Vos honoraires sont-ils séparés du budget publicitaire sur la facture ?",
+              "Aurai-je un accès administrateur au site web et aux comptes ?",
+              "Quelle est la durée du contrat, et comment se renouvelle-t-il ?",
+              "Quel préavis dois-je respecter pour arrêter ?",
+              "Que me remettez-vous à la fin de la mission ?",
+              "Quelles actions comptez-vous comme des conversions dans vos rapports ?"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Une agence de marketing digital sérieuse répond à ces dix questions sans difficulté. Un refus de répondre par écrit est le signal le plus net de cette page."
+          },
+          {
+            "type": "p",
+            "text": "La pression pour signer en est un autre. Google interdit aux agences d'exercer une pression excessive sur un annonceur pour l'inciter à s'inscrire. Une offre qui expire le soir même est une raison d'attendre."
+          }
+        ]
+      },
+      {
+        "id": "travailler-avec-un-prestataire-en-tunisi",
+        "h2": "Travailler avec un prestataire en Tunisie est-il risqué ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Travailler avec un prestataire en Tunisie n'est pas un risque en soi. Les signaux d'alerte sont les mêmes qu'avec une agence de votre pays, à commencer par la garantie de résultat et les comptes confisqués. La distance ajoute deux précautions. Demandez un devis écrit et une facture au nom d'une entreprise identifiable, avec son matricule fiscal. Gardez ensuite tous les comptes à votre nom, puisque vous ne pourrez pas passer au bureau du prestataire. J'écris ce guide depuis Hammamet, où je travaille seul."
+          }
+        ]
+      },
+      {
+        "id": "comment-je-travaille-et-quand-ce-n-est-p",
+        "h2": "Comment je travaille, et quand ce n'est pas pour vous",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Voici ce que j'applique sur les comptes, la garantie, le devis et la durée :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Je laisse les comptes au nom du client : Google Ads, Google Analytics, Search Console et Tag Manager. Aucune campagne ne tourne sur un compte qui m'appartient.",
+              "Je travaille comme utilisateur ajouté par le client. Il peut retirer mes accès à tout moment et garde l'historique, les audiences et les réglages.",
+              "Mes clients paient Google avec leur propre carte. Le budget publicitaire ne passe pas par moi.",
+              "Je ne garantis aucune position sur Google, ni aucun délai de résultat.",
+              "Je n'audite un compte Google Ads qu'en lecture seule, sans rien y modifier.",
+              "Je remets un devis écrit avant tout engagement.",
+              "Je demande 3 mois minimum sur les accompagnements mensuels. L'audit est sans engagement de durée."
+            ]
+          },
+          {
+            "type": "link",
+            "text": "Voir ma méthode",
+            "href": "/methode/"
+          },
+          {
+            "type": "p",
+            "text": "Ce cadre a deux limites. Je suis consultant et je travaille seul : si vous cherchez une équipe qui produit aussi les visuels et anime plusieurs réseaux sociaux en parallèle, une agence vous conviendra mieux. Et si vous préférez qu'un prestataire ouvre et paie les comptes à votre place, ma façon de travailler ne vous conviendra pas."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Comment savoir si mon compte Google Ads est à mon nom ?",
+        "a": "Connectez-vous à Google Ads avec votre propre adresse e-mail, puis ouvrez « Accès et sécurité » dans le menu d'administration. Votre adresse doit y figurer avec le niveau « Administrateur ». Regardez aussi les comptes administrateur associés : si celui de l'agence est déclaré propriétaire, elle peut retirer vos accès. Si vous ne pouvez pas vous connecter du tout, vous n'avez aucun contrôle sur le compte."
+      },
+      {
+        "q": "Une agence peut-elle garder mon site si j'arrête de payer ?",
+        "a": "Une agence peut en général couper votre site web à la fin du contrat si celui-ci prévoit une location. Les textes et les photos que vous avez fournis, et un nom de domaine enregistré à votre nom restent à vous, sauf clause contraire. Si le contrat prévoit une vente, demandez la remise des fichiers et des accès. En cas de refus, un avocat dira ce que le contrat vous donne. Faites écrire avant de signer ce qui se passe le jour où vous arrêtez."
+      },
+      {
+        "q": "Le badge Google Partner protège-t-il d'une arnaque ?",
+        "a": "Non, le badge Google Partner ne protège pas d'une arnaque : il indique que l'agence remplit les critères d'un programme de Google. Il ne dit rien de votre contrat ni du propriétaire de vos comptes. Google interdit d'ailleurs d'afficher ce badge sans y être autorisé."
+      },
+      {
+        "q": "Une garantie « satisfait ou remboursé » est-elle fiable ?",
+        "a": "Une garantie « satisfait ou remboursé » n'a de valeur que si le contrat définit le résultat, la façon de le mesurer et le délai du remboursement. Une garantie sur « la première page de Google » sans liste de recherches n'engage l'agence à rien."
+      }
+    ],
+    "cta": {
+      "title": "Un doute sur une proposition ?",
+      "text": "Le diagnostic est gratuit : un appel de 30 minutes, puis un compte rendu écrit avec trois priorités, envoyé sous 48 heures.",
+      "label": "Réserver le diagnostic gratuit"
+    }
+  },
+  // ───────── fin R-C02 ─────────
   // ───────── R-A06 · Campagnes Black Friday ─────────
   "R-A06": {
     "published": "2027-01-01",
@@ -887,7 +1290,7 @@ export const CONTENT: Record<string, PageContent> = {
   // ───────── R-00 · Hub Ressources ─────────
   "R-00": {
     "meta": "Guides marketing digital pour les entreprises en Tunisie : coût d'un clic Google Ads, paiement, conversions à vérifier et trois études de cas chiffrées.",
-    "answer": "Ces guides marketing digital aident une entreprise en Tunisie à lancer Google Ads, à comparer des prix SEO et à compter ses vraies demandes. Vous trouverez ici six guides et trois études de cas, avec des chiffres datés. Commencez par la ligne du tableau qui décrit votre problème.",
+    "answer": "Ces guides marketing digital aident une entreprise en Tunisie à lancer Google Ads, à comparer des prix SEO et à compter ses vraies demandes. Vous trouverez ici sept guides et trois études de cas, avec des chiffres datés. Commencez par la ligne du tableau qui décrit votre problème.",
     "sections": [
       {
         "id": "quel-guide-lire-selon-votre-probleme",
@@ -927,6 +1330,10 @@ export const CONTENT: Record<string, PageContent> = {
               [
                 "Je compare des devis SEO",
                 "[Prix du SEO en Tunisie](/ressources/seo/prix-seo/), 8 min"
+              ],
+              [
+                "Une agence me propose un contrat",
+                "[Arnaques d'agences marketing](/ressources/choisir/arnaques-agences-marketing/), 10 min"
               ]
             ]
           }
@@ -1054,7 +1461,7 @@ export const CONTENT: Record<string, PageContent> = {
     "faq": [
       {
         "q": "Ces guides sont-ils gratuits ?",
-        "a": "Oui, les six guides et les trois études de cas se lisent gratuitement, sans inscription et sans laisser d'adresse e-mail."
+        "a": "Oui, les sept guides et les trois études de cas se lisent gratuitement, sans inscription et sans laisser d'adresse e-mail."
       },
       {
         "q": "Par quel guide commencer quand on débute ?",
