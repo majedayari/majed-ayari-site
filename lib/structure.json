@@ -2343,16 +2343,17 @@
    "label": "Entreprises françaises et canadiennes",
    "silo": "/pour/",
    "url": "/pour/entreprises-francaises-canadiennes/",
-   "h1": "Externaliser son SEO et son Google Ads en Tunisie : un consultant senior, francophone, à une heure de Paris",
+   "h1": "Externaliser son marketing digital en Tunisie : SEO, Google Ads et Meta Ads avec un consultant francophone",
    "pageType": "Persona (offre nearshore)",
-   "primaryQuery": "freelance tunisie",
+   "primaryQuery": "externaliser son marketing digital en tunisie",
    "queries": [
+    "externalisation marketing",
+    "externaliser son marketing",
     "externalisation seo",
     "externalisation marketing digital",
     "prestataire seo tunisie",
     "seo offshore",
     "nearshore tunisie",
-    "agence web offshore tunisie",
     "consultant marketing digital tunisie pour entreprise française"
    ],
    "cluster": "ICP",
@@ -2370,18 +2371,19 @@
     "CAD",
     "propriété des comptes"
    ],
-   "schema": "WebPage + Service + FAQPage + BreadcrumbList",
+   "schema": "Service (provider Person) + FAQPage + BreadcrumbList",
    "inbound": "Accueil (hero), P00, N01, N04, encarts Tunisie, H04",
    "gap": "DataForSEO 06/10 (France) : « freelance tunisie » 90, « externalisation seo » 10, « seo offshore » 20 ; la demande passe surtout par les IA, les plateformes et LinkedIn. Sections : coût comparé à la France et au Québec, décalage horaire, langue, contrat et facturation (EUR, CAD), propriété des comptes, preuves (SEO CAMP, Rocketlinks, CNFSE), FAQ.",
    "priority": "P1",
-   "lock": "Grille tarifaire EUR/CAD à fournir pour la section « coût »",
+   "lock": "",
    "status": "squelette",
    "tunisie": {
-    "title": "Pourquoi un consultant en Tunisie plutôt qu'en France ?",
-    "text": "Même langue, au plus une heure de décalage avec Paris, des comptes qui restent à votre nom, et la structure de coûts d'un consultant installé à Hammamet. Pour le Canada, les points d'étape se calent sur les heures du Québec.",
-    "query": "consultant marketing digital tunisie pour entreprise française",
-    "link": "H05"
-   }
+    "title": "Votre entreprise est en Tunisie ?",
+    "text": "Cette page s'adresse aux entreprises de France et du Canada. Pour une entreprise tunisienne, la page Tarifs donne les prix en dinars et la TVA à ajouter.",
+    "query": "tarif consultant seo tunisie",
+    "link": "H04"
+   },
+   "seoTitle": "Externaliser son marketing digital en Tunisie · Majed Ayari"
   },
   {
    "id": "R-G05",

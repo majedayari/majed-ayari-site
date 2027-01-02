@@ -61,7 +61,7 @@ function mainEntity(p: SitePage) {
   switch (type) {
     case "Service": {
       const offers = isPublished(p) ? offersOfPage(p.id) : [];
-      return { ...base, "@type": "Service", serviceType: p.label, provider: { "@id": PERSON_ID }, areaServed: AREA_SERVED, audience: ICPS.map((i) => ({ "@type": "Audience", audienceType: i.label })), ...(offers.length && { offers }) };
+      return { ...base, "@type": "Service", serviceType: p.silo === "/pour/" ? p.about : p.label, provider: { "@id": PERSON_ID }, areaServed: AREA_SERVED, audience: ICPS.map((i) => ({ "@type": "Audience", audienceType: i.label })), ...(offers.length && { offers }) };
     }
     case "Course":
       return { ...base, "@type": "Course", description: p.h1, provider: { "@id": PERSON_ID }, inLanguage: "fr", ...(about && { about }) };

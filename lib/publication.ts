@@ -17,6 +17,7 @@ export const PUBLISHED = new Set<string>([
   "H04", // tarifs
   "H05", // contact : diagnostic gratuit de 30 minutes, compte rendu écrit sous 48 heures (confirmé par Majed le 24/12/2026)
   "H06", // avis : 2 avis Google relevés le 24/12/2026, avec lien vers la fiche, sans note balisée
+  "P07", // entreprises françaises et canadiennes, rédigée le 01/01/2027
   "R-00", // hub Ressources : liste seulement les articles publiés
   "R-A00", // guide pilier Google Ads, prix du clic en Tunisie relevés le 31/12/2026
   "R-S01", // article : prix du SEO, sept tarifs tunisiens relevés le 01/01/2027

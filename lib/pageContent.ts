@@ -1,3 +1,4 @@
+import { formatPrice } from "@/lib/currency";
 // Contenu rédigé des pages services et formations (gabarit PageSections).
 // Entités : extraites des concurrents tunisiens (majed-ayari-structure/entites/, 13/10/2026).
 // Règle : aucun fait inventé. Tout ce que Majed doit fournir ou confirmer est marqué « [À COMPLÉTER : …] » ou « [À CONFIRMER : …] ».
@@ -7536,6 +7537,339 @@ export const CONTENT: Record<string, PageContent> = {
     cta: { title: "Une question sur vos données ?", text: "Écrivez ou appelez : Majed Ayari répond lui-même.", label: "Contacter Majed Ayari" },
   },
 
+  // ───────── P07 · Entreprises françaises et canadiennes (seo-contentX, 01/01/2027) ─────────
+  P07: {
+    "meta": "Externaliser son marketing digital en Tunisie : SEO, Google Ads et Meta Ads avec un consultant francophone. Prix en euros et en $ CA, horaires et limites.",
+    "answer": `Je suis Majed Ayari, consultant en marketing digital à Hammamet. Externaliser son marketing digital en Tunisie avec moi, c'est confier son référencement et ses publicités à un seul interlocuteur francophone. Une formule mensuelle coûte de ${formatPrice(1000, 2500, "EUR")} hors taxes, soit ${formatPrice(1000, 2500, "CAD")}, sans le budget publicitaire.`,
+    "sections": [
+      {
+        "id": "que-pouvez-vous-confier-a-un-consultant-",
+        "h2": "Que pouvez-vous confier à un consultant en Tunisie ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Vous pouvez me confier le référencement de votre site, vos campagnes publicitaires et la mesure de vos demandes. Tout se fait à distance, sur vos propres comptes."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Service",
+              "Ce que je prends en charge"
+            ],
+            "rows": [
+              [
+                "Référencement naturel (SEO)",
+                "L'optimisation de vos pages, la rédaction d'articles et les liens vers votre site"
+              ],
+              [
+                "Visibilité dans les IA (GEO)",
+                "Votre présence dans les réponses de ChatGPT, Gemini et Perplexity"
+              ],
+              [
+                "Google Ads",
+                "La création et la gestion des campagnes"
+              ],
+              [
+                "Meta Ads",
+                "Les publicités sur Facebook et Instagram"
+              ],
+              [
+                "Suivi des conversions",
+                "Les réglages qui comptent vos formulaires, appels et achats"
+              ],
+              [
+                "Automatisation",
+                "Le tri de vos demandes et vos rapports publicitaires, avec n8n"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Cette page s'adresse surtout à deux profils : une PME sans équipe marketing, ou un responsable marketing qui cherche un renfort sur le SEO ou la publicité. Si votre projet demande un développement sur mesure, un développeur devra s'en charger."
+          },
+          {
+            "type": "link",
+            "text": "Voir le détail de chaque service",
+            "href": "/services/"
+          }
+        ]
+      },
+      {
+        "id": "combien-coute-un-consultant-en-tunisie-p",
+        "h2": "Combien coûte un consultant en Tunisie pour une entreprise française ou canadienne ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": `Une formule mensuelle coûte ${formatPrice(1000, 1000, "EUR")} ou ${formatPrice(2500, 2500, "EUR")} hors taxes, soit ${formatPrice(1000, 1000, "CAD")} ou ${formatPrice(2500, 2500, "CAD")}, avec un engagement de trois mois. Un service seul est aussi possible, avec le même engagement. Une mission à l'unité, comme un audit, se paie une seule fois.`
+          },
+          {
+            "type": "table",
+            "head": [
+              "Prestation",
+              "En €",
+              "En $ CA"
+            ],
+            "rows": [
+              [
+                "Formule Visibilité : SEO et GEO",
+                `${formatPrice(1000, 1000, "EUR")} par mois`,
+                `${formatPrice(1000, 1000, "CAD")} par mois`
+              ],
+              [
+                "Formule Demandes : Google Ads, Meta Ads et suivi des conversions",
+                `${formatPrice(1000, 1000, "EUR")} par mois`,
+                `${formatPrice(1000, 1000, "CAD")} par mois`
+              ],
+              [
+                "Formule Pilotage complet : les deux précédentes, plus un workflow d'automatisation par trimestre",
+                `${formatPrice(2500, 2500, "EUR")} par mois`,
+                `${formatPrice(2500, 2500, "CAD")} par mois`
+              ],
+              [
+                "SEO seul",
+                `${formatPrice(600, 2000, "EUR")} par mois`,
+                `${formatPrice(600, 2000, "CAD")} par mois`
+              ],
+              [
+                "Google Ads seul, ou Meta Ads seul",
+                `${formatPrice(400, 1500, "EUR")} par mois`,
+                `${formatPrice(400, 1500, "CAD")} par mois`
+              ],
+              [
+                "Audit SEO, rendu en une semaine",
+                `${formatPrice(500, 1500, "EUR")}`,
+                `${formatPrice(500, 1500, "CAD")}`
+              ],
+              [
+                "Audit Google Ads, rendu en une semaine",
+                `${formatPrice(400, 500, "EUR")}`,
+                `${formatPrice(400, 500, "CAD")}`
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Je fixe mes prix en dinars tunisiens, puis je les convertis à un taux fixe. La grille est donc la même pour une entreprise de Lyon, de Montréal ou de Tunis. Votre budget publicitaire est à part : vous payez Google et Meta directement, et je ne prends aucun pourcentage dessus."
+          },
+          {
+            "type": "p",
+            "text": "À titre de repère, La Fabrique du Net estime un accompagnement SEO en agence française entre 800 et 1 700 € hors taxes par mois. Ce calcul date du 1er janvier 2027 et repose sur 2 917 budgets. Je n'ai pas trouvé de relevé équivalent pour le Québec."
+          },
+          {
+            "type": "link",
+            "text": "La Fabrique du Net : tarifs des agences SEO",
+            "href": "https://www.lafabriquedunet.fr/agences/pages/agences-seo/tarifs"
+          },
+          {
+            "type": "p",
+            "text": "Ne comparez pas seulement les montants. Demandez à chaque prestataire le nombre de pages, d'articles et de liens compris dans son prix. Mon devis les indique."
+          },
+          {
+            "type": "link",
+            "text": "Tous les tarifs",
+            "href": "/tarifs/"
+          }
+        ]
+      },
+      {
+        "id": "quel-est-le-decalage-horaire-avec-la-fra",
+        "h2": "Quel est le décalage horaire avec la France et le Québec ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La Tunisie a la même heure que Paris en hiver et une heure de moins en été. Avec le Québec, l'écart est de six heures en hiver et de cinq heures en été."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Chez vous",
+              "Hammamet, hiver",
+              "Hammamet, été"
+            ],
+            "rows": [
+              [
+                "10 h à Paris",
+                "10 h",
+                "9 h"
+              ],
+              [
+                "9 h à Montréal",
+                "15 h",
+                "14 h"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Les points d'étape se font en visio, aux heures de bureau de votre pays. Pour le Québec, le matin convient le mieux : c'est déjà l'après-midi en Tunisie. Nous parlons français, ou anglais si votre équipe le préfère. Vous recevez un compte rendu écrit après chaque point."
+          },
+          {
+            "type": "link",
+            "text": "Ma méthode de travail",
+            "href": "/methode/"
+          }
+        ]
+      },
+      {
+        "id": "comment-se-passe-la-facturation",
+        "h2": "Comment se passe la facturation ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Vous recevez un devis écrit avant tout engagement, puis une facture sans taxe, à régler par virement bancaire. Ce qui reste à faire de votre côté dépend de votre pays."
+          },
+          {
+            "type": "p",
+            "text": "Si votre entreprise est en France, la facture est en euros. Un service acheté hors de l'Union européenne a ses propres règles de déclaration de TVA. Montrez le devis à votre expert-comptable avant de signer, pour savoir quoi déclarer."
+          },
+          {
+            "type": "p",
+            "text": "Si votre entreprise est au Québec, la facture est en dollars canadiens. Vous n'avez en général ni TPS ni TVQ à payer sur un service rendu à l'extérieur du Canada. Revenu Québec pose deux conditions. Le prestataire doit être un non-résident qui n'exploite pas d'entreprise au Canada et qui n'est pas tenu de s'inscrire à ces taxes ; de mon côté, je n'ai pas d'entreprise au Canada. Le service doit aussi vous servir à 90 % ou plus dans vos activités commerciales, sinon c'est à vous de verser les taxes. Faites confirmer votre cas par votre comptable."
+          },
+          {
+            "type": "link",
+            "text": "Revenu Québec : achat de services à l'extérieur du Canada",
+            "href": "https://www.revenuquebec.ca/fr/entreprises/taxes/tpstvh-et-tvq/situations-particulieres-liees-a-la-tpstvh-et-a-la-tvq/importations/achat-de-services-ou-de-biens-meubles-incorporels-a-lexterieur-du-canada/"
+          }
+        ]
+      },
+      {
+        "id": "a-qui-appartiennent-les-comptes-et-les-d",
+        "h2": "À qui appartiennent les comptes et les données ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Vous restez propriétaire de votre site et de vos comptes Google Ads, Meta Ads, Google Analytics et Search Console. Vous m'ajoutez comme utilisateur et vous retirez mes accès quand vous le voulez. Si nous arrêtons, vous gardez l'historique, les audiences et les réglages."
+          },
+          {
+            "type": "p",
+            "text": "Les données personnelles demandent plus d'attention, par exemple les noms et les courriels reçus par vos formulaires. Me donner accès à votre CRM, le logiciel où vous suivez vos clients, revient à les rendre accessibles depuis la Tunisie."
+          },
+          {
+            "type": "list",
+            "items": [
+              "En France, le RGPD encadre ce transfert. La Tunisie ne figure pas dans la liste des pays que la Commission européenne juge assez protecteurs. Il faut donc une autre garantie, comme les clauses contractuelles types, un modèle de contrat publié par la Commission. La CNIL propose aussi un guide pour analyser les risques du transfert.",
+              "Au Québec, la Loi 25 demande d'abord une évaluation des facteurs relatifs à la vie privée. La communication n'est possible que si cette évaluation conclut à une protection adéquate, et avec une entente écrite."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le plus simple est de limiter les accès. Un audit SEO ou Google Ads se fait avec un accès en lecture, sans ouvrir votre CRM. Si la mission demande davantage, réglez ce point avec votre juriste avant de me donner l'accès."
+          },
+          {
+            "type": "link",
+            "text": "CNIL : transférer des données hors de l'Union européenne",
+            "href": "https://www.cnil.fr/fr/les-outils-de-la-conformite/transferer-des-donnees-hors-de-lue"
+          },
+          {
+            "type": "link",
+            "text": "Commission européenne : liste des pays reconnus (en anglais)",
+            "href": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en"
+          },
+          {
+            "type": "link",
+            "text": "Commission d'accès à l'information du Québec : ce que change la Loi 25",
+            "href": "https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/principaux-changements-loi-25"
+          }
+        ]
+      },
+      {
+        "id": "quels-sont-les-risques-et-quand-choisir-",
+        "h2": "Quels sont les risques, et quand choisir une agence ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Les risques d'une externalisation en Tunisie sont l'absence de relais, un devis flou et des comptes ouverts au nom du prestataire. Le premier me concerne : je travaille seul, et je gère aussi des comptes Google Ads pour une agence numérique de Québec. Pendant une absence, personne ne me remplace. L'avantage est que la personne qui vous répond est celle qui fait le travail."
+          },
+          {
+            "type": "table",
+            "head": [
+              "Votre besoin",
+              "Mon conseil"
+            ],
+            "rows": [
+              [
+                "Un interlocuteur unique pour le SEO et la publicité",
+                "Un consultant convient"
+              ],
+              [
+                "Un renfort pour votre équipe marketing",
+                "Un consultant convient"
+              ],
+              [
+                "Une réponse garantie chaque jour de l'année",
+                "Choisissez une agence avec une équipe de relais"
+              ],
+              [
+                "Des réunions régulières dans vos locaux",
+                "Choisissez un prestataire de votre région"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Je ne garantis ni une position sur Google ni un délai de résultat. Avant de signer avec un prestataire à distance, moi compris, vérifiez trois choses :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Lisez le devis : il doit dire ce qui est livré, et en quelle quantité.",
+              "Gardez les comptes publicitaires à votre nom dès le premier jour.",
+              "Demandez un résultat daté, avec sa source."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quels-resultats-puis-je-vous-montrer",
+        "h2": "Quels résultats puis-je vous montrer ?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le site de formation habilitations-electrique.fr est passé de 2 417 à 3 941 clics Google par mois entre septembre 2025 et septembre 2026, soit 63 % de plus. Sa position moyenne est passée de 14,0 à 8,1. Ces chiffres viennent de la Search Console, et l'étude de cas précise ce qu'ils ne prouvent pas."
+          },
+          {
+            "type": "link",
+            "text": "Étude de cas SEO : habilitations-electrique.fr",
+            "href": "/etudes-de-cas/seo-habilitation-electrique/"
+          },
+          {
+            "type": "p",
+            "text": "Je fais du référencement depuis 2013 et de la publicité sur Google et Meta depuis 2022. Je suis intervenu au SEO CAMP Day de Lille en 2019 et j'ai coécrit le livre blanc de Rocketlinks sur les liens. Les sources de ces deux références sont sur ma page de présentation."
+          },
+          {
+            "type": "link",
+            "text": "Mon parcours et mes sources",
+            "href": "/a-propos/"
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Peut-on commencer par une petite mission ?",
+        "a": "Oui, un audit SEO ou Google Ads se commande seul, sans engagement de durée. Il est rendu en une semaine."
+      },
+      {
+        "q": "Puis-je payer en dinars tunisiens ?",
+        "a": "Non, pas si votre entreprise est en France : la facture est en euros, par virement bancaire. Pour une entreprise au Québec, elle est en dollars canadiens."
+      },
+      {
+        "q": "Travaillez-vous sur les résultats de Google en France et au Canada ?",
+        "a": "Oui, je travaille sur les deux, à partir des recherches faites dans chaque pays. Un même service ne se cherche pas toujours avec les mêmes mots en France et au Québec."
+      },
+      {
+        "q": "Que se passe-t-il si j'arrête la collaboration ?",
+        "a": "Vous gardez vos comptes, leur historique et les comptes rendus écrits. Il vous suffit de retirer mes accès."
+      }
+    ],
+    "cta": {
+      "title": "Votre projet peut-il se faire à distance ?",
+      "text": "Le diagnostic de 30 minutes est gratuit, en visio. Décrivez votre site et votre objectif. Vous recevez un compte rendu écrit dans les 48 heures qui suivent l'appel, avec trois priorités.",
+      "label": "Réserver un diagnostic"
+    }
+  },
+
   // ───────────────────────── H03 · Ma méthode (USP U4) ─────────────────────────
   H03: {
     answer:
@@ -7629,6 +7963,7 @@ export const CONTENT: Record<string, PageContent> = {
         h2: "Travailler avec un consultant en Tunisie : ce qui change pour vous",
         blocks: [
           { type: "p", text: "Rien sur la propriété de vos comptes. Je travaille depuis Hammamet. Les points d'étape se font en visio aux heures de bureau de votre pays : la Tunisie a au plus une heure de décalage avec Paris." },
+          { type: "link", text: "Externaliser son marketing digital en Tunisie, depuis la France ou le Canada", href: "/pour/entreprises-francaises-canadiennes/" },
         ],
       },
     ],
@@ -7636,7 +7971,7 @@ export const CONTENT: Record<string, PageContent> = {
       { q: "À qui appartient le compte Google Ads ?", a: "À vous. Je travaille dans votre compte avec les accès que vous me donnez, et vous pouvez les retirer à tout moment." },
       { q: "Que se passe-t-il si j'arrête la collaboration ?", a: "Vous gardez vos comptes, votre historique, vos audiences et un compte rendu écrit. Rien ne dépend d'un outil qui m'appartient." },
       { q: "Comment suivez-vous un projet à distance ?", a: "Par visio aux heures de bureau de votre pays, avec un compte rendu écrit après chaque point. La Tunisie a au plus une heure de décalage avec Paris." },
-      { q: "Quels accès demandez-vous ?", a: "Un accès utilisateur à Google Ads, Google Analytics, Search Console et Tag Manager, plus l'accès à votre CRM en lecture si vous en avez un." },
+      { q: "Quels accès demandez-vous ?", a: "Un accès utilisateur à Google Ads, Google Analytics, Search Console et Tag Manager. L'accès à votre CRM, en lecture, n'est demandé que si la mission l'exige." },
       { q: "Combien de temps prend un audit ?", a: "Une semaine." },
       { q: "Utilisez-vous l'intelligence artificielle ?", a: "Oui, pour comparer vos pages aux attentes de Google, préparer des briefs et automatiser des rapports. Chaque chiffre et chaque texte est relu avant d'être livré." },
     ],
@@ -7731,11 +8066,12 @@ export const CONTENT: Record<string, PageContent> = {
             type: "list",
             items: [
               "Tunisie : facture en dinars avec TVA à 19 %. Pas de retenue à la source.",
-              "France et Québec : facture sans taxe, en euros pour la France.",
+              "France et Québec : facture sans taxe, en euros pour la France et en dollars canadiens pour le Québec.",
               "Moyen de paiement : virement bancaire.",
               "Engagement minimum : 3 mois pour les accompagnements mensuels.",
             ],
           },
+          { type: "link", text: "Externaliser son marketing digital en Tunisie, depuis la France ou le Canada", href: "/pour/entreprises-francaises-canadiennes/" },
         ],
       },
     ],

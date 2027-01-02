@@ -198,6 +198,25 @@ export const SERVICE_ENTITIES: Record<string, { about: LinkedEntity[]; mentions:
   },
   // Page recentrée sur les leads publicitaires le 30/12/2026 : identifiants vérifiés dans l'API Wikidata.
   // Mêmes identifiants que ceux déjà vérifiés pour les autres pages. Consent Mode et l'API Conversions n'ont pas de fiche Wikidata : page officielle de l'éditeur.
+  P07: {
+    about: [
+      e("Externalisation", "Q61515", "https://fr.wikipedia.org/wiki/Externalisation"),
+      e("Marketing numérique", "Q1323528", "https://fr.wikipedia.org/wiki/Marketing_num%C3%A9rique"),
+    ],
+    mentions: [
+      e("Tunisie", "Q948", "https://fr.wikipedia.org/wiki/Tunisie"),
+      e("France", "Q142", "https://fr.wikipedia.org/wiki/France"),
+      e("Canada", "Q16", "https://fr.wikipedia.org/wiki/Canada"),
+      e("Québec", "Q176", "https://fr.wikipedia.org/wiki/Qu%C3%A9bec"),
+      e("Hammamet", "Q339535", "https://fr.wikipedia.org/wiki/Hammamet"),
+      e("Référencement", "Q1958286", "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rencement"),
+      e("Google Ads", "Q271982", "https://fr.wikipedia.org/wiki/Google_Ads"),
+      e("Petite ou moyenne entreprise", "Q622439", "https://fr.wikipedia.org/wiki/Petite_ou_moyenne_entreprise"),
+      e("Fuseau horaire", "Q12143", "https://fr.wikipedia.org/wiki/Fuseau_horaire"),
+      e("Taxe sur la valeur ajoutée", "Q128635", "https://fr.wikipedia.org/wiki/Taxe_sur_la_valeur_ajout%C3%A9e"),
+      e("Règlement général sur la protection des données", "Q1172506", "https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es"),
+    ],
+  },
   S50: {
     about: [
       e("Suivi des conversions", "Q1129450", "https://en.wikipedia.org/wiki/Conversion_tracking"),
